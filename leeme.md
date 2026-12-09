@@ -44,6 +44,19 @@ SALIDA_FORMAL=formales/mi-sector bash formales/reproducir-ampliada.sh --corpus m
 
 Para repetir una descarga de fuente viva, usá `--refresh` y registrá el nuevo corte y las versiones. El [método de ampliación](ampliacion/README.md) indica cómo repetir una búsqueda por remisiones. El [registro de decretos](ampliacion/decretos/frontera.csv) documenta los homónimos pendientes y los candidatos de esa etapa.
 
+## Sitio público
+
+El sitio público está en https://auditoria-previsional.vercel.app.
+`armar_sitio.py` copia `index.html` y cada archivo que enlaza a `../sites/auditoria-previsional`.
+Esa carpeta es el repositorio privado `alandaitch/auditoria-previsional`.
+Vercel publica cada push a su rama `main`.
+
+Para actualizar el sitio:
+
+1. Corré `python3 actualizar_informe.py`.
+2. Corré `python3 -I armar_sitio.py`.
+3. Hacé commit y push en `../sites/auditoria-previsional`.
+
 ## Dossiers
 
 - [Acceso y PUAM](acceso.md) · [Pensiones e invalidez](sobrevivencia.md) · [Haber inicial y movilidad](movilidad.md).
