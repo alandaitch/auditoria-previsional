@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    {
+      "source": "/README.md",
+      "destination": "/leeme.md"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.(lean|md|csv|py)",
