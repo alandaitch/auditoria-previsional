@@ -1,0 +1,664 @@
+{
+  "confirmados": [
+    {
+      "id": "puam",
+      "clase": "norma",
+      "titulo": "Para evaluar la PUAM, una norma sigue apuntando a un monto que desapareció",
+      "practica": "Imaginá que pedís la Pensión Universal para el Adulto Mayor y tu consumo mensual promedio con tarjeta es de $2,6 millones. Si se usa el tope de asignaciones familiares de diciembre de 2026, pasás esa parte del filtro: el límite sería $2.674.250,40. La otra referencia, a Ganancias, ya no lleva al monto que la resolución describía. La misma evaluación se aplica a la moratoria para autónomos de la Ley 24.476.",
+      "comprobado": "En 2023, la RG Conjunta 5345, art. 2, equiparó el tope de asignaciones familiares al importe del penúltimo párrafo del art. 30(c) de Ganancias. El Decreto 194/2024 separó los topes y la reforma tributaria de 2024 eliminó la antigua referencia. Vimos la resolución y el cambio de las dos fuentes. Para saber qué límite usó ANSES en solicitudes concretas harían falta esas liquidaciones o su instrucción operativa.",
+      "correccion": "Identificar en la resolución un único tope y el mes que corresponde usar. Publicar qué criterio se aplicó durante la transición.",
+      "fuentes": [
+        [
+          "Resolución 5345/2023, art. 2",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/284174/20230410"
+        ],
+        [
+          "Decreto 194/2024",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/303997/20240226"
+        ],
+        [
+          "Ley 27.743, art. 71",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/310191/20240708"
+        ],
+        [
+          "Resolución ANSES 328/2026, art. 4",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-432770/texto"
+        ],
+        [
+          "Normas que aplican ese filtro a la PUAM y la moratoria",
+          "acceso.md"
+        ]
+      ]
+    },
+    {
+      "id": "invalidez",
+      "clase": "guia",
+      "titulo": "Con 66% de incapacidad pasás el umbral legal. Una ficha pública exige más",
+      "practica": "Si la Comisión Médica te determina exactamente 66% de incapacidad, ese número alcanza para cumplir el requisito de la ley. Si leés la ficha de Argentina.gob.ar, podrías pensar que te falta un punto y dejar el trámite ahí.",
+      "comprobado": "La ficha pide un porcentaje superior al 66% en dos lugares. La Ley 24.241, art. 48(a), y la cartilla de ANSES incluyen el 66% exacto. En Lean probamos las dos condiciones con ese valor. Los demás requisitos del retiro se evalúan por separado.",
+      "correccion": "Escribir «66% o más» en ambas menciones de la ficha.",
+      "fuentes": [
+        [
+          "Ley 24.241, art. 48",
+          "https://www.argentina.gob.ar/normativa/nacional/639/actualizacion#:~:text=Se%20presume%20que%20la%20incapacidad%20es%20total"
+        ],
+        [
+          "Ficha oficial del trámite",
+          "https://www.argentina.gob.ar/servicio/obtener-el-retiro-por-invalidez"
+        ],
+        [
+          "Cartilla de ANSES",
+          "https://www.anses.gob.ar/cartilla/retiro-por-invalidez#page=1"
+        ],
+        [
+          "Prueba en Lean",
+          "formales/Reglas.lean"
+        ]
+      ]
+    },
+    {
+      "id": "pension",
+      "clase": "norma",
+      "titulo": "Tres artículos de pensiones mandan a párrafos vetados",
+      "practica": "Si fallece alguien que cobraba una jubilación y su familia quiere entender cómo se calcula la pensión, la ley la manda a un párrafo que nunca entró en vigor. El monto se puede calcular con otras partes de la ley. Esa cita entorpece la explicación y la revisión del cálculo.",
+      "comprobado": "El Decreto 2091/1993 vetó los cuatro primeros párrafos del art. 27 de la Ley 24.241. El art. 29 conserva la cita al primero y los arts. 28(c) y 98(3) conservan citas al segundo. Los arts. 17(d), 53 y 98(3) sostienen la prestación y su cálculo. Contamos un defecto de origen para las tres citas.",
+      "correccion": "Identificar directamente la prestación y a quién le corresponde. Conservar la regla de cálculo y el tratamiento especial de las rentas vitalicias.",
+      "fuentes": [
+        [
+          "Ley 24.241 y veto original",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/texto"
+        ],
+        [
+          "Ley 24.241 actualizada",
+          "https://www.argentina.gob.ar/normativa/nacional/639/actualizacion"
+        ],
+        [
+          "Marco conceptual de ANSES, p. 62",
+          "https://www.anses.gob.ar/sites/default/files/2024-05/Marco%20Conceptual%20del%20SIPA_Edici%C3%B3n%202023_V%20Digital.pdf#page=62"
+        ],
+        [
+          "Análisis de pensiones",
+          "sobrevivencia.md"
+        ]
+      ]
+    },
+    {
+      "id": "cese-laboral-pension",
+      "clase": "guia",
+      "titulo": "Podés tener derecho a pensión aunque tu familiar ya hubiera dejado de trabajar",
+      "practica": "Si una persona fallece un mes después de dejar su trabajo y tenía 35 meses con aportes retenidos en los últimos 36, su familia podría reunir la condición de aportes. Una portada de ANSES da a entender que tenía que estar trabajando el día en que murió.",
+      "comprobado": "La Resolución SSS 23/1997, art. 1, aclara que «afiliado en actividad» incluye a quien ya había dejado de trabajar y mantenía la condición de aportante regular o irregular con derecho. El Decreto 460/1999 fija las ventanas de aportes. La portada resume únicamente el caso de quien trabajaba al fallecer.",
+      "correccion": "Explicar en la portada y en la ficha que la cobertura puede continuar después del cese si se cumplen los requisitos de aportes.",
+      "fuentes": [
+        [
+          "Portada de ANSES",
+          "https://www.argentina.gob.ar/anses/jubilados"
+        ],
+        [
+          "Resolución SSS 23/1997, art. 1",
+          "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-23-1997-42422/texto"
+        ],
+        [
+          "Decreto 460/1999",
+          "https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05"
+        ]
+      ]
+    },
+    {
+      "id": "asignacion-embarazo",
+      "clase": "guia",
+      "titulo": "Una guía habla de seis meses de asignación por embarazo. La ley prevé hasta nueve",
+      "practica": "Si cumpliste los requisitos desde el comienzo y tu embarazo llegó a término, la guía puede hacerte creer que te corresponden como máximo seis pagos. La ley contempla hasta nueve. La semana 12 indica cuándo podés solicitar el beneficio. Para calcular lo que te corresponde, se toma el embarazo desde el inicio.",
+      "comprobado": "Las preguntas frecuentes oficiales sobre trabajo infantil y adolescente dicen que el pago empieza a contarse desde la semana 12 y fijan un máximo de seis mensualidades. El art. 14 quater de la Ley 24.714 fija el inicio del embarazo y hasta nueve mensualidades. La Resolución ANSES 194/2026 reitera la distinción entre período cubierto y momento de solicitud.",
+      "correccion": "Actualizar el inicio y el máximo de períodos en las guías públicas. Indicar el trámite actual, incluido el circuito de asignación automática cuando corresponda.",
+      "fuentes": [
+        [
+          "Preguntas frecuentes, apartado sobre asignaciones",
+          "https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil"
+        ],
+        [
+          "Ley 24.714, art. 14 quater",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-24714-39880/actualizacion"
+        ],
+        [
+          "Resolución ANSES 194/2026",
+          "https://www.boletinoficial.gov.ar/detalleAviso/primera/344034/20260706"
+        ],
+        [
+          "Trámite actualizado de asignación por embarazo",
+          "https://www.argentina.gob.ar/servicio/solicitar-la-asignacion-por-embarazo-para-proteccion-social"
+        ]
+      ]
+    },
+    {
+      "id": "rehabilitacion-pnc",
+      "clase": "guia",
+      "titulo": "Una guía manda a ANSES a personas notificadas para ir a otra oficina",
+      "practica": "Si recibiste una notificación para recuperar tu pensión por invalidez laboral bajo la Resolución 3695/2026, la guía general te puede llevar a una oficina de ANSES. Para ese grupo, los canales presenciales son las sedes habilitadas de PAMI o de la Secretaría Nacional de Discapacidad. Ir a la oficina equivocada puede restarte tiempo de los 60 días que corren desde la notificación.",
+      "comprobado": "La ficha general agrupa el inicio y la rehabilitación y ofrece una oficina de ANSES como opción presencial. Para las personas individualizadas en la Resolución 3695/2026, la Resolución 3697/2026, vigente desde el 29 de octubre, sustituyó expresamente a ANSES como canal presencial. La lista actual incluye oficinas habilitadas de PAMI y de la SENADIS y conserva canales digitales.",
+      "correccion": "Incorporar a la ficha una pregunta sobre la notificación recibida y mostrar el canal especial y el plazo para ese grupo.",
+      "fuentes": [
+        [
+          "Guía general de la pensión por invalidez laboral",
+          "https://www.argentina.gob.ar/node/37299"
+        ],
+        [
+          "Resolución SENADIS 3695/2026, art. 2 original",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/349705/20261028"
+        ],
+        [
+          "Resolución SENADIS 3697/2026, art. 1",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/349786/20261029"
+        ],
+        [
+          "Análisis de pensiones no contributivas",
+          "discapacidad.md"
+        ]
+      ]
+    },
+    {
+      "id": "meses-desempleo",
+      "clase": "norma",
+      "titulo": "Los meses con seguro de desempleo cuentan para ciertos trámites. Una cita clave quedó derogada",
+      "practica": "Si cobraste el seguro de desempleo y te faltan pocos meses para cumplir un requisito previsional, necesitás saber qué períodos se pueden contar. La Ley de Empleo conserva ese cómputo, pero explica su alcance con un artículo derogado. Para retiro por invalidez y pensión por fallecimiento, un decreto todavía dice expresamente cómo contar esos meses para la condición de aportante.",
+      "comprobado": "El art. 119(d) de la Ley 24.013 remite a los incisos a y b de su art. 12. Ambos quedaron derogados en julio de 2024 por la Ley 27.742, art. 99. El Decreto 460/1999, art. 1, apartado 6 de la reglamentación del art. 95, conserva una regla específica para el trabajador dependiente. El cómputo en la jubilación ordinaria puede depender de otras reglas.",
+      "correccion": "Escribir directamente en el art. 119 cuándo el período se cuenta como tiempo de servicio, qué requisitos cubre y qué tratamiento tienen los aportes y la remuneración.",
+      "fuentes": [
+        [
+          "Ley 24.013, arts. 12 y 119",
+          "https://www.argentina.gob.ar/normativa/nacional/412/actualizacion"
+        ],
+        [
+          "Ley 27.742, art. 99",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/310189/20240708"
+        ],
+        [
+          "Decreto 460/1999, art. 1",
+          "https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05"
+        ]
+      ]
+    },
+    {
+      "id": "residencia-puam",
+      "clase": "guia",
+      "titulo": "Si naciste en Argentina, la PUAM no te exige diez años de residencia previa",
+      "practica": "Si sos argentina nativa, tenés 66 años y volvés a vivir al país después de un tiempo afuera, el resumen de ANSES te puede hacer creer que tenés que esperar otros diez años para pedir la pensión. La ley no te exige ese plazo. Sí exige mantener la residencia en el país y cumplir las demás condiciones.",
+      "comprobado": "La portada de ANSES presenta diez años de residencia previa como regla general. El art. 13(1) de la Ley 27.260 aplica ese plazo a los argentinos naturalizados. Para personas extranjeras exige 20 años de residencia acreditada, de los cuales 10 son inmediatamente anteriores a la solicitud. Para argentinos nativos o por opción, el inciso no fija un mínimo previo.",
+      "correccion": "Distinguir los requisitos de residencia según la ciudadanía y aclarar que los 65 años cumplidos están incluidos.",
+      "fuentes": [
+        [
+          "Portada de ANSES",
+          "https://www.argentina.gob.ar/anses/jubilados"
+        ],
+        [
+          "Ley 27.260, art. 13",
+          "https://www.argentina.gob.ar/normativa/nacional/263691/actualizacion"
+        ]
+      ]
+    },
+    {
+      "id": "desempleo-casas-particulares",
+      "clase": "guia",
+      "titulo": "Las trabajadoras de casas particulares siguen en una lista de excluidos que quedó vieja",
+      "practica": "Si trabajabas en una casa particular, te despidieron sin justa causa y tenés los aportes requeridos, podés solicitar el seguro por desempleo. Si empezás por las preguntas frecuentes oficiales, la lista de excluidos te dice lo contrario.",
+      "comprobado": "El Decreto 90/2023 incorporó el régimen de casas particulares al art. 112 de la Ley 24.013. La Resolución 670/2023 reglamentó su acceso y la ficha del trámite lo incluye. La exclusión persiste en las preguntas frecuentes.",
+      "correccion": "Sacar el régimen de casas particulares de la lista de excluidos y enlazar el trámite que explica sus requisitos.",
+      "fuentes": [
+        [
+          "Preguntas frecuentes oficiales",
+          "https://www.argentina.gob.ar/node/225230"
+        ],
+        [
+          "Decreto 90/2023",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-90-2023-379858/texto"
+        ],
+        [
+          "Resolución 670/2023",
+          "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-670-2023-384690/texto"
+        ],
+        [
+          "Ficha oficial del trámite",
+          "https://www.argentina.gob.ar/servicio/tramitar-la-prestacion-por-desempleo-para-trabajadores-en-relacion-de-dependencia"
+        ]
+      ]
+    },
+    {
+      "id": "certificado-art-80",
+      "clase": "guia",
+      "titulo": "Dos páginas de ARCA dan plazos distintos para el mismo certificado",
+      "practica": "Si se termina tu contrato, una página de ARCA te hace esperar el certificado en dos días hábiles desde tu pedido y menciona una indemnización de tres sueldos. La ley actual y otra página de ARCA cuentan 45 días hábiles desde que se terminó el contrato. Si estás juntando papeles para jubilarte, también existe la Certificación de Servicios y Remuneraciones. Es otro documento.",
+      "comprobado": "La página de empleadores de ARCA informa dos días hábiles desde el día siguiente a la recepción del pedido y una indemnización de tres remuneraciones. La guía de Simplificación Registral aplica los 45 días hábiles del art. 80 de la Ley de Contrato de Trabajo, sustituido por el art. 25 de la Ley 27.802. El artículo vigente tampoco incluye la indemnización que describe la página anterior. El art. 12(g) de la Ley 24.241 regula por separado la certificación previsional.",
+      "correccion": "Actualizar o redirigir la página de empleadores. Indicar desde cuándo se cuenta el plazo y enlazar por separado la certificación para trámites previsionales.",
+      "fuentes": [
+        [
+          "ARCA, página de empleadores",
+          "https://www.arca.gob.ar/relaciones-laborales/empleadores/certificados.asp"
+        ],
+        [
+          "ARCA, guía actual de certificados",
+          "https://www.arca.gob.ar/simplificacionregistral/caracterisiticas-y-utilizacion/certificados.asp"
+        ],
+        [
+          "Ley 27.802, art. 25",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto"
+        ],
+        [
+          "Ley 24.241, art. 12(g)",
+          "https://www.argentina.gob.ar/normativa/nacional/639/actualizacion"
+        ]
+      ]
+    },
+    {
+      "id": "trabajo-adolescente",
+      "clase": "norma",
+      "titulo": "La protección del trabajo adolescente cita tres artículos derogados",
+      "practica": "Si tenés 17 años y trabajás de mañana y de tarde, el artículo que trata tu descanso al mediodía te manda a una regla derogada en marzo de 2026. También quedaron rotas las citas sobre trabajo a domicilio y tareas peligrosas. Las tareas peligrosas para menores de 18 siguen reguladas por otra norma.",
+      "comprobado": "El art. 191 de la Ley de Contrato de Trabajo sigue remitiendo a los arts. 174, 175 y 176. El art. 207 de la Ley 27.802 derogó los tres. El Decreto 1117/2016 contiene un listado de tareas peligrosas prohibidas para menores de 18. Lean comprueba las tres remisiones en la instantánea.",
+      "correccion": "Escribir directamente las reglas que correspondan sobre descanso y trabajo a domicilio. Actualizar la referencia sobre tareas peligrosas.",
+      "fuentes": [
+        [
+          "Ley 20.744, art. 191",
+          "https://www.argentina.gob.ar/normativa/nacional/25552/actualizacion"
+        ],
+        [
+          "Ley 27.802, art. 207",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto"
+        ],
+        [
+          "Decreto 1117/2016, listado de tareas peligrosas",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-1117-2016-266668/texto"
+        ],
+        [
+          "Pruebas de las remisiones en Lean",
+          "formales/CasosDesempleo.lean"
+        ]
+      ]
+    },
+    {
+      "id": "incentivos-empleo-1998",
+      "clase": "norma",
+      "titulo": "Un incentivo para contratar cita una exención derogada en 1998",
+      "practica": "Si tu empresa participa en un programa de inserción y quiere contratar a alguien de un grupo protegido, la ley ofrece una exención por un año. Cuando seguís la cita para saber de cuánto es, el artículo figura como derogado. Para presupuestar la contratación tendrías que confirmar por otra vía si hay un beneficio aplicable.",
+      "comprobado": "El art. 85 de la Ley 24.013 remite al art. 46 de la misma ley. El art. 21 de la Ley 25.013 derogó ese destino en 1998. El mismo acto dejó rotas las citas del art. 97(b) al 34 y del art. 108 a los arts. 43 a 46. La Ley 27.793 ya reemplazó otra cita al 46 por una regla explícita para el supuesto distinto del art. 87. Lean verifica los seis destinos de los arts. 85, 97 y 108.",
+      "correccion": "Definir en el art. 85 el beneficio aplicable o retirar la promesa. Revisar los arts. 97 y 108 en la misma intervención.",
+      "fuentes": [
+        [
+          "Ley 24.013, arts. 85, 87, 97 y 108, biblioteca de ARCA",
+          "https://biblioteca.arca.gob.ar/dcp/LEY_C_024013_1991_11_13"
+        ],
+        [
+          "Ley 25.013, art. 21",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-25013-53159/texto"
+        ],
+        [
+          "Pruebas de las remisiones en Lean",
+          "formales/CasosDesempleo.lean"
+        ]
+      ]
+    },
+    {
+      "id": "tope-dos-sueldos",
+      "clase": "norma",
+      "titulo": "Para saber qué parte de dos sueldos cuenta, la ley manda al párrafo de otro límite",
+      "practica": "Si tuviste dos empleos al mismo tiempo y querés verificar cuánto de esos sueldos entra en el cálculo jubilatorio, la ley te hace seguir una cita que hoy habla de un mínimo. La reglamentación sí permite rastrear el tope máximo.",
+      "comprobado": "El art. 25 de la Ley 24.241 remite al segundo párrafo de su art. 9 para aplicar el máximo. En el texto original, ese párrafo trataba el cómputo de ambos límites con ingresos simultáneos. Tras la Ley 26.222, ese párrafo solo trata el límite inferior. El máximo está previsto en el art. 9 y su reglamentación precisa el tratamiento de múltiples empleadores.",
+      "correccion": "Actualizar la cita del art. 25 para que indique directamente qué tope y qué regla de cómputo se aplican.",
+      "fuentes": [
+        [
+          "Ley 24.241, arts. 9 y 25, texto actualizado",
+          "https://www.argentina.gob.ar/normativa/nacional/639/actualizacion"
+        ],
+        [
+          "Ley 24.241, texto original",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-639/texto"
+        ],
+        [
+          "Ley 26.222",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-26222-2007-126072/texto"
+        ],
+        [
+          "Reconstrucción del cálculo",
+          "movilidad.md"
+        ]
+      ]
+    },
+    {
+      "id": "fonavi",
+      "clase": "norma",
+      "titulo": "Una regla sobre deuda de autónomos cita un inciso que no existe",
+      "practica": "Si estás revisando una deuda de aportes como autónomo anterior a octubre de 1993, la ley que explica qué puede exigirse te manda a un artículo sobre viviendas en construcción. Ahí no hay ningún inciso c ni se explica ese aporte histórico.",
+      "comprobado": "El art. 1 de la Ley 24.476 remite al art. 30(c) de la Ley 21.581. El art. 30 no tiene incisos. El aporte histórico al FONAVI para autónomos estaba en el art. 3(c), citado correctamente en el art. 5 de la propia Ley 24.476 y en el Decreto 2542/1977.",
+      "correccion": "Sustituir 30(c) por 3(c) y conservar la referencia al período histórico.",
+      "fuentes": [
+        [
+          "Ley 24.476, arts. 1 y 5",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-24476-30341/actualizacion"
+        ],
+        [
+          "Ley 21.581, arts. 3 y 30",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-21581-30932/texto"
+        ],
+        [
+          "Decreto 2542/1977",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-2542-1977-263445/texto"
+        ]
+      ]
+    },
+    {
+      "id": "asignaciones-trabajo-rural",
+      "clase": "norma",
+      "titulo": "Dos decretos sobre asignaciones rurales todavía usan una categoría derogada",
+      "practica": "Si trabajaste 90 jornadas en el campo, tu relación quedó registrada como trabajo permanente discontinuo y estás entre temporadas, podés encontrar en un decreto la regla que contemplaba tu asignación durante el receso. Para definir la categoría te envía a un artículo derogado. La ley nueva sí prevé continuidad después del cese para temporarios y trabajadores de temporada. El texto deja abierta la aplicación al receso en los legajos con la categoría anterior.",
+      "comprobado": "El art. 6 del Decreto 1245/1996 y el art. 1 del Decreto 514/2021 citan el art. 18 de la Ley 26.727. La Ley 27.802 lo derogó en marzo de 2026 e incorporó el art. 34 bis. En octubre, el Decreto 1204/2026 prorrogó el Decreto 514 por otro año en cuanto resulte aplicable, sin reemplazar esa cita.",
+      "correccion": "Actualizar las dos remisiones y explicar cómo se trata el receso y cómo se migran los registros con la categoría anterior.",
+      "fuentes": [
+        [
+          "Decreto 1245/1996, art. 6",
+          "https://www.argentina.gob.ar/normativa/nacional/40271/actualizacion"
+        ],
+        [
+          "Decreto 514/2021, art. 1",
+          "https://biblioteca.arca.gob.ar/dcp/DEC_C_000514_2021_08_13"
+        ],
+        [
+          "Ley 27.802, arts. 116 y 206",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto"
+        ],
+        [
+          "Decreto 1204/2026, prórroga",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-431312/texto"
+        ]
+      ]
+    },
+    {
+      "id": "asignaciones-servicios-eventuales",
+      "clase": "norma",
+      "titulo": "La regla sobre asignaciones entre trabajos eventuales cita un decreto derogado",
+      "practica": "Si una agencia de personal te manda a trabajar por períodos y estás esperando otro destino, el reglamento de asignaciones contempla ciertos lapsos sin trabajo ni sueldo. Para saber qué suspensión cuenta, te manda a un decreto que fue reemplazado en junio de 2026.",
+      "comprobado": "El art. 6 del Decreto 1245/1996 remite al art. 5(a) del Decreto 1694/2006. El art. 22 del Decreto 407/2026 derogó el 1694 completo. El Anexo II del Decreto 407 contiene la nueva reglamentación de las empresas de servicios eventuales.",
+      "correccion": "Especificar en la regla de asignaciones qué interrupciones cubre bajo la reglamentación actual y cómo se tratan los períodos iniciados antes de su vigencia.",
+      "fuentes": [
+        [
+          "Decreto 1245/1996, art. 6",
+          "https://www.argentina.gob.ar/normativa/nacional/40271/actualizacion"
+        ],
+        [
+          "Decreto 1694/2006, ficha oficial e historial",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-1694-2006-122396"
+        ],
+        [
+          "Decreto 407/2026, art. 22 y Anexo II",
+          "https://biblioteca.arca.gob.ar/dcp/DEC_C_000407_2026_05_29"
+        ],
+        [
+          "Prueba de la cita al texto histórico",
+          "formales/CasosSeguridadLaboral.lean"
+        ]
+      ]
+    },
+    {
+      "id": "fondo-cese-construccion",
+      "clase": "guia",
+      "titulo": "El instructivo de construcción conserva un papel que el banco ya reemplazó",
+      "practica": "Si terminaste de trabajar en una obra y esperás cobrar tu Fondo de Cese Laboral, un instructivo del IERIC todavía indica preparar la Hoja Móvil en tres copias. Para que el banco transfiera el saldo, la regla vigente pide la constancia de cese de ARCA. Buscar la Hoja Móvil puede sumar una vuelta al trámite.",
+      "comprobado": "El instructivo del IERIC detalla el trámite de cese con Hoja Móvil. Desde el 30 de octubre de 2026, la Comunicación A 8498 del BCRA eliminó ese requisito bancario. La sección 3.1.6.4 indica que el empleador solicita la transferencia dentro de las 48 horas de producido el cese y presenta constancia de ARCA. El intercambio de registros entre IERIC y ARCA tiene disposiciones transitorias propias.",
+      "correccion": "Actualizar el paso de cobro y aclarar qué trámites de registro del IERIC aplican durante la transición.",
+      "fuentes": [
+        [
+          "IERIC, instructivo de cese, p. 6",
+          "https://www.ieric.org.ar/wp-content/uploads/2020/01/Sistema-de-Registro-de-Relaciones-Laborales.pdf#page=6"
+        ],
+        [
+          "BCRA, Comunicación A 8498, p. 4",
+          "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8498.pdf#page=4"
+        ],
+        [
+          "Decreto 407/2026, arts. 17 a 21",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-407-2026-426270/texto"
+        ]
+      ]
+    },
+    {
+      "id": "registracion-trabajo-adolescente",
+      "clase": "guia",
+      "titulo": "Una guía de alta laboral todavía exige un libro que la reforma dejó de pedir",
+      "practica": "Si contratás legalmente a alguien de 17 años, la guía nacional dice que, además del alta, tenés que anotarlo en el Libro Especial de Sueldos y Jornales. El alta en ARCA ya cumple el requisito de registración. Seguí declarando e ingresando los aportes que correspondan.",
+      "comprobado": "El paso 04 de la guía nacional de trabajo adolescente conserva la obligación de inscribir en el Libro Especial. El art. 52 de la Ley de Contrato de Trabajo, sustituido en marzo de 2026, considera suficiente el registro ante ARCA y ordena conservar los libros preexistentes 10 años. El Anexo I del Decreto 407/2026 confirma que llevar nuevos libros laborales, físicos o digitales, dejó de ser exigible.",
+      "correccion": "Actualizar el paso de registración. Explicar por separado el alta, la declaración mensual de aportes y la conservación de registros históricos.",
+      "fuentes": [
+        [
+          "Guía nacional de trabajo adolescente, paso 04",
+          "https://www.argentina.gob.ar/trabajo/registrotrabajoadolescente"
+        ],
+        [
+          "Ley 27.802, art. 20",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto"
+        ],
+        [
+          "Decreto 407/2026, Anexo I, art. 1",
+          "https://biblioteca.arca.gob.ar/dcp/DEC_C_000407_2026_05_29"
+        ]
+      ]
+    },
+    {
+      "id": "pronto-pago-laboral",
+      "clase": "norma",
+      "titulo": "La ley de concursos sigue listando indemnizaciones laborales derogadas",
+      "practica": "Si tu empleador entra en concurso, la ley enumera qué reclamos laborales pueden cobrarse con prioridad mediante el pronto pago. La lista todavía incluye indemnizaciones por empleo sin registrar que se derogaron en 2024. Si reclamás por hechos anteriores a la reforma, la fecha importa para determinar qué regla te alcanza.",
+      "comprobado": "El art. 16 de la Ley 24.522 enumera, entre otros, créditos de los arts. 8, 9, 10, 11 y 15 de la Ley 24.013. El art. 99 de la Ley 27.742 derogó los cinco. Lean verifica los cinco destinos. El pronto pago sigue previsto para otros créditos laborales y los reclamos anteriores requieren determinar qué ley se aplica al caso.",
+      "correccion": "Actualizar la lista de créditos y expresar qué tratamiento conservan los originados antes de cada derogación.",
+      "fuentes": [
+        [
+          "Ley 24.522, art. 16",
+          "https://www.argentina.gob.ar/normativa/nacional/25379/actualizacion"
+        ],
+        [
+          "Ley 27.742, art. 99",
+          "https://www.argentina.gob.ar/normativa/nacional/norma-401266/texto"
+        ],
+        [
+          "Pruebas de las remisiones en Lean",
+          "formales/CasosSeguridadLaboral.lean"
+        ]
+      ]
+    },
+    {
+      "id": "credito-fiscal-capacitacion",
+      "clase": "norma",
+      "etapa": "cierre de citas",
+      "titulo": "El crédito fiscal para capacitación cuenta párrafos como si un veto de 1998 no existiera",
+      "practica": "Tu pyme puede cancelar impuestos con certificados de crédito fiscal por capacitar a su personal. El tope de esos certificados está en el art. 4 de la Ley 22.317. En 2016, la Ley 27.264 quiso subir el tope mipyme del 8 % al 30 % de la masa salarial. Para eso reemplazó el segundo párrafo del artículo. Por un veto de 1998, ese párrafo es otra regla. Ordena entregar los certificados dentro de los 30 días de terminado el curso. Leída al pie de la letra, la reforma borró esa regla y dejó el tope del 8 % junto al del 30 %. El texto de ARCA no muestra el conflicto: empieza con un párrafo vetado.",
+      "comprobado": "El art. 4 original de la Ley 22.317 tiene dos párrafos: la asignación por el CONET y la entrega en 30 días. El art. 35 de la Ley 24.938 le agregó un párrafo sobre el cupo de la Secretaría PyME. El art. 38 de la Ley 25.064 sustituía el artículo entero. El art. 5 del Decreto 1507/98 vetó ese párrafo. El art. 43 de la Ley 25.300 agregó el tope mipyme del 8 %. Su art. 42 llama a ese tope «segundo párrafo del artículo 4°». El art. 36 de la Ley 27.264 sustituyó el «segundo párrafo» por el tope del 30 %. Esa numeración solo funciona si la sustitución vetada hubiera regido. Lean prueba que, con el veto, el segundo párrafo es la regla de entrega. Lean prueba también que el texto de ARCA coincide con la lectura que ignora el veto. El párrafo vetado citaba además el art. 35 de las Leyes 24.698 y 24.638. Lean prueba que esos artículos no existen. Los considerandos del Decreto 1507/98 nombran la Ley 24.938.",
+      "correccion": "Sustituir el art. 4 completo por un texto que fije la asignación, la entrega y los topes vigentes. Mientras tanto, ARCA puede marcar el párrafo vetado y explicar la numeración. Infoleg puede marcar en negrita el cuarto párrafo del art. 38 de la Ley 25.064, como hace con el tercero.",
+      "fuentes": [
+        [
+          "Ley 22.317, texto original (Boletín Oficial, 7/11/1980)",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/7082586/19801107"
+        ],
+        [
+          "Ley 22.317, texto de la Biblioteca de ARCA",
+          "https://biblioteca.afip.gob.ar/dcp/LEY_C_022317_1980_10_31"
+        ],
+        [
+          "Ley 24.938, art. 35",
+          "https://biblioteca.afip.gob.ar/dcp/LEY_C_024938_1997_12_18"
+        ],
+        [
+          "Ley 25.064, art. 38, y Decreto 1507/98, art. 5",
+          "https://biblioteca.afip.gob.ar/dcp/LEY_C_025064_1998_12_07"
+        ],
+        [
+          "Ley 25.064 en Infoleg",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-25064-55192/texto"
+        ],
+        [
+          "Ley 25.300, arts. 42 y 43",
+          "https://biblioteca.afip.gob.ar/dcp/LEY_C_025300_2000_08_16"
+        ],
+        [
+          "Ley 27.264, art. 36",
+          "https://www.argentina.gob.ar/normativa/nacional/263953/actualizacion"
+        ],
+        [
+          "Modelo de las reformas en Lean",
+          "formales/Reformas.lean"
+        ],
+        [
+          "Cierre de las citas del párrafo vetado en Lean",
+          "formales/Cierre.lean"
+        ]
+      ],
+      "evidencia_local": [
+        [
+          "ampliacion/cierre-citas/externos/ley-22317-bo/BO-1980-11-07-primera-aviso-7082586.pdf",
+          "d10db5a15eb92542afdfcacec55c9082b249215b1439e35e74cd27c3647b8b33",
+          "art. 4 original, dos párrafos"
+        ],
+        [
+          "ampliacion/cierre-citas/externos/ley-22317-bo/recorte-art4-pagina1.png",
+          "a7c74e65ecabb79d25286b04a536afa5ae556c1da3a6dacaf74142c68e421d4d",
+          "recorte del art. 4 original"
+        ],
+        [
+          "ampliacion/cierre-citas/crudos-arca/19879 (HTML de ARCA, Ley 22.317)",
+          "34827c1ffbebcd9a8986f0716033382ede75ae5e39695864453e126b63574975",
+          "art. 4 publicado por ARCA"
+        ],
+        [
+          "ampliacion/cierre-citas/externos/ley-24938/biblioteca-arca_LEY_C_024938_1997_12_18.html",
+          "f22798444e614161c576731f33915d5045ad6004b3941283acafea6f3a593e85",
+          "Ley 24.938, art. 35"
+        ],
+        [
+          "ampliacion/cierre-citas/externos/ley-25064/biblioteca-arca_LEY_C_025064_1998_12_07.html",
+          "40b96963af2eca92c0c364a0e75b082dc310eea5e0f986019e348c1921a30a3d",
+          "Ley 25.064, art. 38, y Decreto 1507/98"
+        ],
+        [
+          "ampliacion/cierre-citas/externos/ley-25064-infoleg/www-argentina-gob-ar-normativa-nacional-ley-25064-55192-texto.html",
+          "0ed24760d23fc2abc8973f8c2439c62f24c49543beee24b43d1d55c7a1ae2a78",
+          "solo el tercer párrafo en negrita"
+        ],
+        [
+          "ampliacion/cierre-citas/crudos-arca/64244 (HTML de ARCA, Ley 25.300)",
+          "8fc81c3dc5837104eaaf9ee84acef20eb1cd0796cbf9eaad38e7a00cd026be5e",
+          "Ley 25.300, arts. 42 y 43"
+        ],
+        [
+          "ampliacion/tercera-etapa/corpus.json (ficha 263953, Ley 27.264)",
+          "d68f7a208a89e6cc05953ae2b9614ed2debe7edf0f506f890379f42b7c3894cd",
+          "Ley 27.264, art. 36"
+        ]
+      ],
+      "no_consultado": "El texto actualizado de la Ley 22.317 en Infoleg no respondió al corte: argentina.gob.ar devolvió el error 500 y servicios.infoleg.gob.ar no respondió."
+    }
+  ],
+  "otras": [
+    {
+      "estado": "Guía pública marcada como borrador",
+      "titulo": "Una guía en revisión pide 76% para una pensión cuyo umbral es 66%",
+      "practica": "Si tu Certificado Médico Oficial indica una disminución del 70% de tu capacidad laboral, la guía en revisión de los Centros de Acceso a la Justicia te puede desorientar. El decreto y la ficha del trámite presumen incapacidad total desde el 66% y mantienen otros requisitos. Este caso se refiere a la pensión no contributiva por invalidez laboral.",
+      "fuentes": [
+        [
+          "Guía de los Centros de Acceso a la Justicia, p. 13",
+          "https://www.argentina.gob.ar/sites/default/files/guiadeinformacion_jubilacionesypensiones.pdf#page=13"
+        ],
+        [
+          "Decreto 432/1997, Anexo I, art. 1(a)",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-432-1997-43325/actualizacion"
+        ],
+        [
+          "Ficha de la pensión no contributiva por invalidez laboral",
+          "https://www.argentina.gob.ar/node/37299"
+        ]
+      ]
+    },
+    {
+      "estado": "Requisito omitido en dos guías",
+      "titulo": "Las fichas omiten un plazo de residencia para quienes se naturalizaron",
+      "practica": "Si sos argentino naturalizado, volviste al país hace dos años y querés pedir la pensión no contributiva por invalidez laboral, dos fichas oficiales pueden dejarte la impresión de que basta con residir acá. El decreto exige tres años continuos en el país antes de la solicitud.",
+      "fuentes": [
+        [
+          "Fichas de Discapacidad",
+          "https://www.argentina.gob.ar/node/37299"
+        ],
+        [
+          "Decreto 432/1997, Anexo I, art. 1(d)",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-432-1997-43325/actualizacion"
+        ],
+        [
+          "Análisis de pensiones no contributivas",
+          "discapacidad.md"
+        ]
+      ]
+    },
+    {
+      "estado": "Omisión comprobada en una guía",
+      "titulo": "La ficha de pensión deja afuera una fecha que puede servir para probar la incapacidad",
+      "practica": "Una hija adulta que estaba a cargo de su padre y tiene documentación de que ya estaba incapacitada para trabajar a los 18 puede preparar el trámite con esa prueba. La ficha directa pide documentos a la fecha de la muerte. El art. 53 contempla las dos fechas y también prevé situaciones en las que se puede optar por una prestación.",
+      "fuentes": [
+        [
+          "Ficha oficial",
+          "https://www.argentina.gob.ar/servicio/solicitar-la-pension-por-fallecimiento-de-un-trabajador"
+        ],
+        [
+          "Ley 24.241, art. 53 y análisis",
+          "sobrevivencia.md"
+        ]
+      ]
+    },
+    {
+      "estado": "Omisión comprobada en una guía",
+      "titulo": "En tareas discontinuas podés cumplir con menos meses de aportes recientes",
+      "practica": "Un trabajador de actividad naturalmente discontinua con diez meses con retenciones en 36 y remuneraciones suficientes puede entrar por una vía especial. La ficha general de pensiones enumera los requisitos comunes. La cartilla de invalidez también debería explicar cuándo se computa una licencia por maternidad.",
+      "fuentes": [
+        [
+          "Decreto 460/1999",
+          "https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05"
+        ],
+        [
+          "Análisis de tareas discontinuas y licencia",
+          "sobrevivencia.md"
+        ]
+      ]
+    },
+    {
+      "estado": "Diferencia textual con aplicación por verificar",
+      "titulo": "Dejás de trabajar en noviembre y pedís la jubilación en diciembre. ¿Qué fecha cuenta?",
+      "practica": "Un decreto toma el primer hecho. Una resolución toma el último. El mes elegido podría cambiar el índice y el tope que afectan el primer haber. La instrucción de ANSES de diciembre distingue si seguías trabajando al pedirlo. Hace falta un expediente de este tipo para establecer cómo se ordenaron estas reglas en una liquidación real.",
+      "fuentes": [
+        [
+          "Decreto 679/1995",
+          "https://biblioteca.afip.gob.ar/dcp/DEC_C_000679_1995_05_11"
+        ],
+        [
+          "Resolución SSS 3/2021, art. 4",
+          "https://www.boletinoficial.gob.ar/detalleAviso/primera/241052/20210222?anexos=1"
+        ],
+        [
+          "Caso de cálculo y alcance",
+          "movilidad.md"
+        ]
+      ]
+    },
+    {
+      "estado": "Diferencia textual con aplicación por verificar",
+      "titulo": "A los 17 años, una guía del IAF y la regla general dan edades distintas",
+      "practica": "Una familia con un estudiante de 17 años y certificado puede leer que quedó afuera del pago automático de ayuda escolar. El decreto general incluye los 17 y la misma página del IAF habla más abajo de menores de 18 para el alcance general. Para saber si el IAF usa un criterio especial para el adelanto, hay que verificar su instrucción operativa.",
+      "fuentes": [
+        [
+          "Página del IAF",
+          "https://www.argentina.gob.ar/iaf/retiros-y-pensiones/asignaciones-familiares/pago-de-ayuda-escolar"
+        ],
+        [
+          "Decreto 433/2015, art. 2",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-433-2015-245114/texto"
+        ],
+        [
+          "Análisis de asignaciones",
+          "asignaciones-familiares.md"
+        ]
+      ]
+    }
+  ]
+}

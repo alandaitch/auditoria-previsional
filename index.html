@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Una auditoría documental y formal de reglas de acceso, pensiones, invalidez y haberes del sistema previsional argentino.">
+<title>Dónde falla la letra previsional | Auditoría documental</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f9f6ee;
+  --ink: #222924;
+  --muted: #535d57;
+  --line: #c8c6b9;
+  --blue: #234e63;
+  --blue-paper: #e5eced;
+  --rust: #983d2a;
+  --dark: #163845;
+  --sans: "Gill Sans", "Trebuchet MS", sans-serif;
+  --serif: Georgia, "Iowan Old Style", serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --gutter: clamp(1.15rem, 5vw, 4.4rem);
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.075rem/1.68 var(--serif); }
+a { color: var(--blue); text-underline-offset: .19em; }
+a:hover { color: var(--rust); }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
+button, a, summary { -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+.wrap { width: min(100%, 86rem); margin-inline: auto; padding-inline: var(--gutter); }
+.skip { position: absolute; z-index: 2; left: 1rem; top: .5rem; padding: .5rem .75rem; background: var(--paper); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.masthead { padding-top: 1.2rem; }
+.mastbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1.5rem; padding: .8rem 0; border-block: 1px solid var(--ink); }
+.mastbar a { font: 700 1rem var(--sans); letter-spacing: .07em; text-transform: uppercase; text-decoration: none; color: var(--ink); }
+.mastbar a::before { content: ""; display: inline-block; vertical-align: .1em; width: .55em; height: .55em; background: var(--blue); margin-right: .5rem; }
+.eyebrow, .date, .folio, .micro, .label, .refs, summary { font: 700 .76rem/1.5 var(--sans); letter-spacing: .105em; text-transform: uppercase; }
+.date { color: var(--muted); }
+.hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(1.5rem, 5.6vw, 5.4rem); align-items: center; padding-block: clamp(2.7rem, 8vw, 7.6rem) clamp(2.65rem, 6vw, 5.8rem); }
+.hero .eyebrow { margin: 0 0 1.2rem; color: var(--blue); }
+h1, h2, h3, p, figure { margin: 0; }
+h1 { font-size: clamp(3.5rem, 7.1vw, 7.3rem); font-weight: 400; line-height: .96; letter-spacing: -.071em; }
+h1 em { color: var(--blue); font-weight: 400; }
+.deck { max-width: 34rem; margin-top: clamp(1.25rem, 3vw, 2.1rem); font-size: clamp(1.08rem, 1.65vw, 1.34rem); line-height: 1.52; }
+.acceso-hallazgos { display: inline-block; margin-top: 1.1rem; font: 700 .95rem/1.4 var(--sans); }
+.hero-note { display: grid; gap: .9rem; padding: clamp(1.25rem, 2.7vw, 2.6rem); border: 1px solid #a9bcc0; background: var(--blue-paper); color: var(--dark); }
+.hero-note .micro { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
+.threshold { display: grid; grid-template-columns: 1fr 1fr; border-block: 1px solid #a0b7bd; }
+.threshold > div { min-width: 0; padding: clamp(.65rem, 1.45vw, 1.2rem) 0; }
+.threshold > div + div { padding-left: clamp(.6rem, 1.8vw, 1.4rem); border-left: 1px solid #a0b7bd; }
+.threshold strong { display: block; font-size: clamp(1.85rem, 4vw, 3.8rem); line-height: 1.15; font-weight: 400; letter-spacing: -.09em; white-space: nowrap; }
+.threshold div + div strong { color: var(--rust); }
+.hero-note figcaption { font-size: .98rem; line-height: 1.42; }
+.jump { padding-block: .75rem; border-block: 1px solid var(--ink); }
+.jump ul { display: flex; flex-wrap: wrap; gap: .5rem clamp(1rem, 3vw, 3rem); padding: 0; margin: 0; list-style: none; }
+.jump a { font: 700 .84rem/1.5 var(--sans); text-decoration: none; }
+.jump a:hover { text-decoration: underline; }
+.layout { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: clamp(1.4rem, 7vw, 7.5rem); align-items: start; padding-block: clamp(2.8rem, 6vw, 5rem); }
+.scope { margin-top: .45rem; padding-block: .75rem; border-block: 1px solid var(--line); }
+.scope .eyebrow { color: var(--blue); }
+.scope strong { display: block; margin: .4rem 0 .18rem; font-size: clamp(2.25rem, 4.5vw, 3.7rem); font-weight: 400; line-height: 1; letter-spacing: -.095em; }
+.scope p { font-size: .91rem; line-height: 1.45; }
+.scope p + p { margin-top: .72rem; }
+.chapter { max-width: 58rem; }
+.chapter + .chapter { margin-top: clamp(2.75rem, 7vw, 6rem); }
+.section-header { padding-top: .75rem; border-top: 2px solid var(--ink); }
+.section-header .eyebrow { color: var(--blue); margin-bottom: .55rem; }
+h2 { font-size: clamp(2.18rem, 4.45vw, 4.2rem); line-height: 1.01; font-weight: 400; letter-spacing: -.055em; text-wrap: balance; }
+h3 { font-size: clamp(1.65rem, 3.25vw, 2.9rem); line-height: 1.06; font-weight: 400; letter-spacing: -.046em; text-wrap: balance; }
+.prose { max-width: 46rem; }
+.prose p + p { margin-top: 1rem; }
+.prose > :first-child { margin-top: 1rem; }
+.hallazgo { padding-top: 1.25rem; }
+.hallazgo + .hallazgo { margin-top: 2.35rem; border-top: 1px solid var(--line); }
+.folio { margin-bottom: .4rem; color: var(--blue); }
+.folio .number { color: var(--rust); margin-right: .5rem; }
+.trace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 1.35rem 0; border-block: 1px solid var(--line); }
+.trace > div { padding: .78rem .75rem .78rem 0; }
+.trace > div + div { border-left: 1px solid var(--line); padding-left: 1rem; }
+.trace dt { font: 700 .76rem/1.4 var(--sans); color: var(--blue); letter-spacing: .085em; text-transform: uppercase; }
+.trace dd { margin: .2rem 0 0; line-height: 1.42; font-size: .97rem; }
+.callout { margin: 1.2rem 0; padding: .85rem 1.15rem; border-left: 3px solid var(--blue); background: var(--blue-paper); font-size: 1rem; line-height: 1.5; }
+.refs { margin-top: 1rem; color: var(--muted); font-size: .78rem; letter-spacing: .02em; text-transform: none; }
+.refs a { display: inline-block; margin: .15rem .7rem .15rem 0; }
+.refs .label { margin-right: .5rem; }
+.lab { margin-top: 1.4rem; border: 1px solid var(--dark); }
+.labhead { background: var(--dark); color: #fff; padding: .7rem 1rem; }
+.labbody { padding: clamp(1rem, 3.5vw, 1.8rem); background: var(--blue-paper); color: var(--dark); }
+fieldset { margin: 0; border: 0; padding: 0; }
+legend { padding: 0; margin-bottom: .6rem; }
+.choices { display: flex; flex-wrap: wrap; gap: .45rem .6rem; }
+.choices label { display: flex; gap: .45rem; align-items: center; padding: .45rem .7rem; background: var(--paper); border: 1px solid #9aafb5; font: 700 .92rem/1.45 var(--sans); cursor: pointer; }
+.choices label:has(:checked) { border-color: var(--dark); box-shadow: inset 0 -2px var(--dark); }
+input[type="radio"] { accent-color: var(--dark); margin: 0; }
+button { padding: .54rem .82rem; margin-top: .72rem; border: 1px solid var(--dark); background: var(--dark); color: #fff; font: 700 .92rem/1.4 var(--sans); cursor: pointer; }
+button:hover { background: var(--blue); }
+.lab pre { margin: 1rem 0 .45rem; padding: .9rem 1rem; min-height: 6.5rem; white-space: pre-wrap; overflow-wrap: anywhere; font: .9rem/1.55 var(--mono); background: var(--paper); border-left: 3px solid var(--line); }
+.lab pre[data-result="collision"] { border-left-color: var(--rust); }
+.lab pre[data-result="clear"] { border-left-color: var(--blue); }
+#lab-note { min-height: 3rem; font-size: .95rem; line-height: 1.45; }
+.labdetails { padding: .72rem 1rem; border-top: 1px solid var(--dark); }
+details summary { cursor: pointer; color: var(--blue); }
+details p { padding: .45rem 0; }
+.workflow { list-style: none; padding: 0; margin: 1.3rem 0; display: grid; grid-template-columns: 1fr 1fr; }
+.workflow li { border-top: 1px solid var(--line); padding: .65rem 1rem .8rem 0; font-size: .96rem; line-height: 1.45; }
+.workflow li:nth-child(even) { padding: .65rem 0 .8rem 1rem; border-left: 1px solid var(--line); }
+.workflow strong { display: block; margin-bottom: .3rem; font: 700 .81rem/1.5 var(--sans); color: var(--blue); text-transform: uppercase; letter-spacing: .08em; }
+.files { list-style: none; padding: 0; margin: 1.3rem 0 0; border-top: 1px solid var(--line); }
+.files li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: .3rem 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line); line-height: 1.38; }
+.files li span { color: var(--muted); font-size: .92rem; }
+footer { border-top: 1px solid var(--ink); padding: 1.35rem 0 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .7rem; }
+@media (max-width: 850px) {
+  .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem; }
+  .layout { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: 2.25rem; }
+}
+@media (max-width: 650px) {
+  .hero, .layout { grid-template-columns: minmax(0, 1fr); }
+  .hero { gap: 1.55rem; }
+  .hero-note { max-width: 27rem; }
+  .threshold strong { font-size: clamp(2.2rem, 10vw, 3.4rem); }
+  .layout { gap: 2rem; }
+  .scope { display: grid; grid-template-columns: 1fr; }
+  .scope p + p { margin-top: .4rem; }
+}
+@media (max-width: 380px) {
+  .files li { grid-template-columns: minmax(0, 1fr); }
+  .jump ul { column-gap: .75rem; }
+  .trace > div + div { padding-left: .7rem; }
+}
+
+.coverage { width: 100%; margin: 1rem 0; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .93rem; }
+.coverage caption { text-align: left; font: 700 .75rem/1.5 var(--sans); color: var(--blue); text-transform: uppercase; letter-spacing: .08em; padding-bottom: .55rem; }
+.coverage th, .coverage td { border-top: 1px solid var(--line); padding: .55rem .3rem; text-align: right; vertical-align: top; }
+.coverage :is(th, td):first-child { text-align: left; }
+.coverage thead { font: 700 .75rem/1.3 var(--sans); }
+.coverage tfoot { background: var(--blue-paper); font-weight: 700; }
+
+
+.hallazgos-cuenta { margin: .4rem 0; font-size: 1.2rem; }
+.nota-alcance { margin: 0 0 1.1rem; color: var(--ink); font-size: 1rem; }
+.indice { margin-bottom: 1.4rem; padding: .65rem .9rem; background: var(--blue-paper); }
+.indice ol { margin: .65rem 0 0; padding-left: 1.4rem; }
+.indice li { padding: .15rem 0; }
+.consecuencia { margin: .7rem 0 1rem; max-width: 66ch; }
+.evidencia { padding: .65rem .85rem; border-left: 2px solid var(--line); }
+.evidencia summary { color: var(--blue); cursor: pointer; font: 700 .9rem/1.45 var(--sans); }
+.evidencia p { margin: .6rem 0 .25rem; }
+.caso-adicional { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 1.2rem; }
+.caso-adicional h3 { margin: .25rem 0 .5rem; }
+
+@media print {
+  body, .hero-note, .callout, .labbody { background: white; }
+  .wrap { width: auto; padding: 0; }
+  .jump, .skip, .lab form, footer { display: none !important; }
+  #lab-static[hidden] { display: block !important; }
+  .hero, .layout { display: block; }
+  .hero-note, .scope { margin-block: 1rem; }
+  h2, h3 { break-after: avoid; }
+}
+</style>
+</head>
+<body id="arriba">
+<a class="skip" href="#contenido">Saltar al informe</a>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mastbar">
+      <a href="#arriba">Auditoría previsional</a>
+      <span class="date">Argentina · <time datetime="2026-12-08">8 de diciembre de 2026</time></span>
+    </div>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Investigación documental y verificación formal</p>
+        <h1>Dónde falla la letra <em>previsional</em></h1>
+        <p class="deck">Una ficha puede hacerte creer que te falta un punto para pedir un retiro. Una ley puede mandarte a un artículo que ya se derogó. Revisamos jubilaciones, pensiones, asignaciones familiares y desempleo para ver dónde pasa y cómo te puede afectar.</p>
+        <!-- ACCESO_HALLAZGOS_INICIO -->
+<a class="acceso-hallazgos" href="#hallazgos">Ver los 20 problemas comprobados ↓</a>
+<!-- ACCESO_HALLAZGOS_FIN -->
+      </div>
+      <figure class="hero-note">
+        <div class="micro"><span>Retiro por invalidez</span><span>Artículo 48</span></div>
+        <div class="threshold">
+          <div><span class="micro">La ley</span><strong><span aria-hidden="true">≥ 66 %</span><span class="sr-only">66 % o más</span></strong></div>
+          <div><span class="micro">La ficha</span><strong><span aria-hidden="true">&gt; 66 %</span><span class="sr-only">Más de 66 %</span></strong></div>
+        </div>
+        <figcaption>Con exactamente 66 % de incapacidad, la ley incluye ese porcentaje. La ficha pública lo excluye.</figcaption>
+      </figure>
+    </div>
+  </header>
+  <nav class="jump" aria-label="Contenido del informe">
+    <ul>
+      <li><a href="#hallazgos">Problemas comprobados</a></li>
+      <li><a href="#proyecto">Prueba de un proyecto</a></li>
+      <li><a href="#metodo">Método y alcance</a></li>
+      <li><a href="#pendientes">Otros casos</a></li>
+      <li><a href="#archivos">Archivos y fuentes</a></li>
+    </ul>
+  </nav>
+
+  <main class="layout" id="contenido">
+    <aside class="scope" aria-label="Escala del sistema previsional">
+      <h2 class="eyebrow">En contexto</h2>
+      <strong>6,1 millones</strong>
+      <p>Beneficiarios no suspendidos del sistema previsional contributivo en septiembre de 2026. El total informado es de 6.255.584 personas.</p>
+      <p>Estas cifras describen el tamaño del sistema. La auditoría carece de una estimación de personas afectadas.</p>
+      <p><a href="https://www.argentina.gob.ar/sites/default/files/estadisticas_de_seguridad_social_pasivos_09-2026.xlsx">BESS, cuadro 2.1.1, celdas G30 y B30</a></p>
+    </aside>
+
+    <article aria-label="Informe de la auditoría previsional">
+      <section class="chapter" id="hallazgos" aria-labelledby="hallazgos-titulo">
+        <header class="section-header">
+          <p class="eyebrow">Normas y trámites</p>
+          <h2 id="hallazgos-titulo">Qué encontramos y cómo te puede afectar</h2>
+        </header>
+        <!-- HALLAZGOS_INICIO -->
+<p class="deck hallazgos-cuenta"><strong>20 problemas comprobados</strong> en esta revisión. 11 están en normas y 9 en guías y páginas oficiales.</p><p class="nota-alcance">Contamos una vez cada problema de origen, aunque aparezca en varias citas o páginas. Los ejemplos muestran cómo te puede afectar. Para saber si estos problemas cambiaron un trámite o un pago haría falta revisar los expedientes y las liquidaciones.</p>
+<details class="indice"><summary>Ir a un caso</summary><ol><li><a href="#puam">Para evaluar la PUAM, una norma sigue apuntando a un monto que desapareció</a></li>
+<li><a href="#invalidez">Con 66% de incapacidad pasás el umbral legal. Una ficha pública exige más</a></li>
+<li><a href="#pension">Tres artículos de pensiones mandan a párrafos vetados</a></li>
+<li><a href="#cese-laboral-pension">Podés tener derecho a pensión aunque tu familiar ya hubiera dejado de trabajar</a></li>
+<li><a href="#asignacion-embarazo">Una guía habla de seis meses de asignación por embarazo. La ley prevé hasta nueve</a></li>
+<li><a href="#rehabilitacion-pnc">Una guía manda a ANSES a personas notificadas para ir a otra oficina</a></li>
+<li><a href="#meses-desempleo">Los meses con seguro de desempleo cuentan para ciertos trámites. Una cita clave quedó derogada</a></li>
+<li><a href="#residencia-puam">Si naciste en Argentina, la PUAM no te exige diez años de residencia previa</a></li>
+<li><a href="#desempleo-casas-particulares">Las trabajadoras de casas particulares siguen en una lista de excluidos que quedó vieja</a></li>
+<li><a href="#certificado-art-80">Dos páginas de ARCA dan plazos distintos para el mismo certificado</a></li>
+<li><a href="#trabajo-adolescente">La protección del trabajo adolescente cita tres artículos derogados</a></li>
+<li><a href="#incentivos-empleo-1998">Un incentivo para contratar cita una exención derogada en 1998</a></li>
+<li><a href="#tope-dos-sueldos">Para saber qué parte de dos sueldos cuenta, la ley manda al párrafo de otro límite</a></li>
+<li><a href="#fonavi">Una regla sobre deuda de autónomos cita un inciso que no existe</a></li>
+<li><a href="#asignaciones-trabajo-rural">Dos decretos sobre asignaciones rurales todavía usan una categoría derogada</a></li>
+<li><a href="#asignaciones-servicios-eventuales">La regla sobre asignaciones entre trabajos eventuales cita un decreto derogado</a></li>
+<li><a href="#fondo-cese-construccion">El instructivo de construcción conserva un papel que el banco ya reemplazó</a></li>
+<li><a href="#registracion-trabajo-adolescente">Una guía de alta laboral todavía exige un libro que la reforma dejó de pedir</a></li>
+<li><a href="#pronto-pago-laboral">La ley de concursos sigue listando indemnizaciones laborales derogadas</a></li>
+<li><a href="#credito-fiscal-capacitacion">El crédito fiscal para capacitación cuenta párrafos como si un veto de 1998 no existiera</a></li></ol></details>
+<section class="hallazgo" aria-labelledby="puam">
+          <p class="folio"><span class="number">01</span> En una norma</p>
+          <h3 id="puam">Para evaluar la PUAM, una norma sigue apuntando a un monto que desapareció</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Imaginá que pedís la Pensión Universal para el Adulto Mayor y tu consumo mensual promedio con tarjeta es de $2,6 millones. Si se usa el tope de asignaciones familiares de diciembre de 2026, pasás esa parte del filtro: el límite sería $2.674.250,40. La otra referencia, a Ganancias, ya no lleva al monto que la resolución describía. La misma evaluación se aplica a la moratoria para autónomos de la Ley 24.476.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>En 2023, la RG Conjunta 5345, art. 2, equiparó el tope de asignaciones familiares al importe del penúltimo párrafo del art. 30(c) de Ganancias. El Decreto 194/2024 separó los topes y la reforma tributaria de 2024 eliminó la antigua referencia. Vimos la resolución y el cambio de las dos fuentes. Para saber qué límite usó ANSES en solicitudes concretas harían falta esas liquidaciones o su instrucción operativa.</p>
+            <p><strong>Corrección.</strong> Identificar en la resolución un único tope y el mes que corresponde usar. Publicar qué criterio se aplicó durante la transición.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/284174/20230410">Resolución 5345/2023, art. 2</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/303997/20240226">Decreto 194/2024</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/310191/20240708">Ley 27.743, art. 71</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-432770/texto">Resolución ANSES 328/2026, art. 4</a> <a href="acceso.md">Normas que aplican ese filtro a la PUAM y la moratoria</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="invalidez">
+          <p class="folio"><span class="number">02</span> En información oficial</p>
+          <h3 id="invalidez">Con 66% de incapacidad pasás el umbral legal. Una ficha pública exige más</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si la Comisión Médica te determina exactamente 66% de incapacidad, ese número alcanza para cumplir el requisito de la ley. Si leés la ficha de Argentina.gob.ar, podrías pensar que te falta un punto y dejar el trámite ahí.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>La ficha pide un porcentaje superior al 66% en dos lugares. La Ley 24.241, art. 48(a), y la cartilla de ANSES incluyen el 66% exacto. En Lean probamos las dos condiciones con ese valor. Los demás requisitos del retiro se evalúan por separado.</p>
+            <p><strong>Corrección.</strong> Escribir «66% o más» en ambas menciones de la ficha.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/639/actualizacion#:~:text=Se%20presume%20que%20la%20incapacidad%20es%20total">Ley 24.241, art. 48</a> <a href="https://www.argentina.gob.ar/servicio/obtener-el-retiro-por-invalidez">Ficha oficial del trámite</a> <a href="https://www.anses.gob.ar/cartilla/retiro-por-invalidez#page=1">Cartilla de ANSES</a> <a href="formales/Reglas.lean">Prueba en Lean</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="pension">
+          <p class="folio"><span class="number">03</span> En una norma</p>
+          <h3 id="pension">Tres artículos de pensiones mandan a párrafos vetados</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si fallece alguien que cobraba una jubilación y su familia quiere entender cómo se calcula la pensión, la ley la manda a un párrafo que nunca entró en vigor. El monto se puede calcular con otras partes de la ley. Esa cita entorpece la explicación y la revisión del cálculo.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El Decreto 2091/1993 vetó los cuatro primeros párrafos del art. 27 de la Ley 24.241. El art. 29 conserva la cita al primero y los arts. 28(c) y 98(3) conservan citas al segundo. Los arts. 17(d), 53 y 98(3) sostienen la prestación y su cálculo. Contamos un defecto de origen para las tres citas.</p>
+            <p><strong>Corrección.</strong> Identificar directamente la prestación y a quién le corresponde. Conservar la regla de cálculo y el tratamiento especial de las rentas vitalicias.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/texto">Ley 24.241 y veto original</a> <a href="https://www.argentina.gob.ar/normativa/nacional/639/actualizacion">Ley 24.241 actualizada</a> <a href="https://www.anses.gob.ar/sites/default/files/2024-05/Marco%20Conceptual%20del%20SIPA_Edici%C3%B3n%202023_V%20Digital.pdf#page=62">Marco conceptual de ANSES, p. 62</a> <a href="sobrevivencia.md">Análisis de pensiones</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="cese-laboral-pension">
+          <p class="folio"><span class="number">04</span> En información oficial</p>
+          <h3 id="cese-laboral-pension">Podés tener derecho a pensión aunque tu familiar ya hubiera dejado de trabajar</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si una persona fallece un mes después de dejar su trabajo y tenía 35 meses con aportes retenidos en los últimos 36, su familia podría reunir la condición de aportes. Una portada de ANSES da a entender que tenía que estar trabajando el día en que murió.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>La Resolución SSS 23/1997, art. 1, aclara que «afiliado en actividad» incluye a quien ya había dejado de trabajar y mantenía la condición de aportante regular o irregular con derecho. El Decreto 460/1999 fija las ventanas de aportes. La portada resume únicamente el caso de quien trabajaba al fallecer.</p>
+            <p><strong>Corrección.</strong> Explicar en la portada y en la ficha que la cobertura puede continuar después del cese si se cumplen los requisitos de aportes.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/anses/jubilados">Portada de ANSES</a> <a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-23-1997-42422/texto">Resolución SSS 23/1997, art. 1</a> <a href="https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05">Decreto 460/1999</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="asignacion-embarazo">
+          <p class="folio"><span class="number">05</span> En información oficial</p>
+          <h3 id="asignacion-embarazo">Una guía habla de seis meses de asignación por embarazo. La ley prevé hasta nueve</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si cumpliste los requisitos desde el comienzo y tu embarazo llegó a término, la guía puede hacerte creer que te corresponden como máximo seis pagos. La ley contempla hasta nueve. La semana 12 indica cuándo podés solicitar el beneficio. Para calcular lo que te corresponde, se toma el embarazo desde el inicio.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>Las preguntas frecuentes oficiales sobre trabajo infantil y adolescente dicen que el pago empieza a contarse desde la semana 12 y fijan un máximo de seis mensualidades. El art. 14 quater de la Ley 24.714 fija el inicio del embarazo y hasta nueve mensualidades. La Resolución ANSES 194/2026 reitera la distinción entre período cubierto y momento de solicitud.</p>
+            <p><strong>Corrección.</strong> Actualizar el inicio y el máximo de períodos en las guías públicas. Indicar el trámite actual, incluido el circuito de asignación automática cuando corresponda.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil">Preguntas frecuentes, apartado sobre asignaciones</a> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-24714-39880/actualizacion">Ley 24.714, art. 14 quater</a> <a href="https://www.boletinoficial.gov.ar/detalleAviso/primera/344034/20260706">Resolución ANSES 194/2026</a> <a href="https://www.argentina.gob.ar/servicio/solicitar-la-asignacion-por-embarazo-para-proteccion-social">Trámite actualizado de asignación por embarazo</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="rehabilitacion-pnc">
+          <p class="folio"><span class="number">06</span> En información oficial</p>
+          <h3 id="rehabilitacion-pnc">Una guía manda a ANSES a personas notificadas para ir a otra oficina</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si recibiste una notificación para recuperar tu pensión por invalidez laboral bajo la Resolución 3695/2026, la guía general te puede llevar a una oficina de ANSES. Para ese grupo, los canales presenciales son las sedes habilitadas de PAMI o de la Secretaría Nacional de Discapacidad. Ir a la oficina equivocada puede restarte tiempo de los 60 días que corren desde la notificación.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>La ficha general agrupa el inicio y la rehabilitación y ofrece una oficina de ANSES como opción presencial. Para las personas individualizadas en la Resolución 3695/2026, la Resolución 3697/2026, vigente desde el 29 de octubre, sustituyó expresamente a ANSES como canal presencial. La lista actual incluye oficinas habilitadas de PAMI y de la SENADIS y conserva canales digitales.</p>
+            <p><strong>Corrección.</strong> Incorporar a la ficha una pregunta sobre la notificación recibida y mostrar el canal especial y el plazo para ese grupo.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/node/37299">Guía general de la pensión por invalidez laboral</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/349705/20261028">Resolución SENADIS 3695/2026, art. 2 original</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/349786/20261029">Resolución SENADIS 3697/2026, art. 1</a> <a href="discapacidad.md">Análisis de pensiones no contributivas</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="meses-desempleo">
+          <p class="folio"><span class="number">07</span> En una norma</p>
+          <h3 id="meses-desempleo">Los meses con seguro de desempleo cuentan para ciertos trámites. Una cita clave quedó derogada</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si cobraste el seguro de desempleo y te faltan pocos meses para cumplir un requisito previsional, necesitás saber qué períodos se pueden contar. La Ley de Empleo conserva ese cómputo, pero explica su alcance con un artículo derogado. Para retiro por invalidez y pensión por fallecimiento, un decreto todavía dice expresamente cómo contar esos meses para la condición de aportante.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 119(d) de la Ley 24.013 remite a los incisos a y b de su art. 12. Ambos quedaron derogados en julio de 2024 por la Ley 27.742, art. 99. El Decreto 460/1999, art. 1, apartado 6 de la reglamentación del art. 95, conserva una regla específica para el trabajador dependiente. El cómputo en la jubilación ordinaria puede depender de otras reglas.</p>
+            <p><strong>Corrección.</strong> Escribir directamente en el art. 119 cuándo el período se cuenta como tiempo de servicio, qué requisitos cubre y qué tratamiento tienen los aportes y la remuneración.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/412/actualizacion">Ley 24.013, arts. 12 y 119</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/310189/20240708">Ley 27.742, art. 99</a> <a href="https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05">Decreto 460/1999, art. 1</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="residencia-puam">
+          <p class="folio"><span class="number">08</span> En información oficial</p>
+          <h3 id="residencia-puam">Si naciste en Argentina, la PUAM no te exige diez años de residencia previa</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si sos argentina nativa, tenés 66 años y volvés a vivir al país después de un tiempo afuera, el resumen de ANSES te puede hacer creer que tenés que esperar otros diez años para pedir la pensión. La ley no te exige ese plazo. Sí exige mantener la residencia en el país y cumplir las demás condiciones.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>La portada de ANSES presenta diez años de residencia previa como regla general. El art. 13(1) de la Ley 27.260 aplica ese plazo a los argentinos naturalizados. Para personas extranjeras exige 20 años de residencia acreditada, de los cuales 10 son inmediatamente anteriores a la solicitud. Para argentinos nativos o por opción, el inciso no fija un mínimo previo.</p>
+            <p><strong>Corrección.</strong> Distinguir los requisitos de residencia según la ciudadanía y aclarar que los 65 años cumplidos están incluidos.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/anses/jubilados">Portada de ANSES</a> <a href="https://www.argentina.gob.ar/normativa/nacional/263691/actualizacion">Ley 27.260, art. 13</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="desempleo-casas-particulares">
+          <p class="folio"><span class="number">09</span> En información oficial</p>
+          <h3 id="desempleo-casas-particulares">Las trabajadoras de casas particulares siguen en una lista de excluidos que quedó vieja</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si trabajabas en una casa particular, te despidieron sin justa causa y tenés los aportes requeridos, podés solicitar el seguro por desempleo. Si empezás por las preguntas frecuentes oficiales, la lista de excluidos te dice lo contrario.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El Decreto 90/2023 incorporó el régimen de casas particulares al art. 112 de la Ley 24.013. La Resolución 670/2023 reglamentó su acceso y la ficha del trámite lo incluye. La exclusión persiste en las preguntas frecuentes.</p>
+            <p><strong>Corrección.</strong> Sacar el régimen de casas particulares de la lista de excluidos y enlazar el trámite que explica sus requisitos.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/node/225230">Preguntas frecuentes oficiales</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-90-2023-379858/texto">Decreto 90/2023</a> <a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-670-2023-384690/texto">Resolución 670/2023</a> <a href="https://www.argentina.gob.ar/servicio/tramitar-la-prestacion-por-desempleo-para-trabajadores-en-relacion-de-dependencia">Ficha oficial del trámite</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="certificado-art-80">
+          <p class="folio"><span class="number">10</span> En información oficial</p>
+          <h3 id="certificado-art-80">Dos páginas de ARCA dan plazos distintos para el mismo certificado</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si se termina tu contrato, una página de ARCA te hace esperar el certificado en dos días hábiles desde tu pedido y menciona una indemnización de tres sueldos. La ley actual y otra página de ARCA cuentan 45 días hábiles desde que se terminó el contrato. Si estás juntando papeles para jubilarte, también existe la Certificación de Servicios y Remuneraciones. Es otro documento.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>La página de empleadores de ARCA informa dos días hábiles desde el día siguiente a la recepción del pedido y una indemnización de tres remuneraciones. La guía de Simplificación Registral aplica los 45 días hábiles del art. 80 de la Ley de Contrato de Trabajo, sustituido por el art. 25 de la Ley 27.802. El artículo vigente tampoco incluye la indemnización que describe la página anterior. El art. 12(g) de la Ley 24.241 regula por separado la certificación previsional.</p>
+            <p><strong>Corrección.</strong> Actualizar o redirigir la página de empleadores. Indicar desde cuándo se cuenta el plazo y enlazar por separado la certificación para trámites previsionales.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.arca.gob.ar/relaciones-laborales/empleadores/certificados.asp">ARCA, página de empleadores</a> <a href="https://www.arca.gob.ar/simplificacionregistral/caracterisiticas-y-utilizacion/certificados.asp">ARCA, guía actual de certificados</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto">Ley 27.802, art. 25</a> <a href="https://www.argentina.gob.ar/normativa/nacional/639/actualizacion">Ley 24.241, art. 12(g)</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="trabajo-adolescente">
+          <p class="folio"><span class="number">11</span> En una norma</p>
+          <h3 id="trabajo-adolescente">La protección del trabajo adolescente cita tres artículos derogados</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si tenés 17 años y trabajás de mañana y de tarde, el artículo que trata tu descanso al mediodía te manda a una regla derogada en marzo de 2026. También quedaron rotas las citas sobre trabajo a domicilio y tareas peligrosas. Las tareas peligrosas para menores de 18 siguen reguladas por otra norma.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 191 de la Ley de Contrato de Trabajo sigue remitiendo a los arts. 174, 175 y 176. El art. 207 de la Ley 27.802 derogó los tres. El Decreto 1117/2016 contiene un listado de tareas peligrosas prohibidas para menores de 18. Lean comprueba las tres remisiones en la instantánea.</p>
+            <p><strong>Corrección.</strong> Escribir directamente las reglas que correspondan sobre descanso y trabajo a domicilio. Actualizar la referencia sobre tareas peligrosas.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/25552/actualizacion">Ley 20.744, art. 191</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto">Ley 27.802, art. 207</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-1117-2016-266668/texto">Decreto 1117/2016, listado de tareas peligrosas</a> <a href="formales/CasosDesempleo.lean">Pruebas de las remisiones en Lean</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="incentivos-empleo-1998">
+          <p class="folio"><span class="number">12</span> En una norma</p>
+          <h3 id="incentivos-empleo-1998">Un incentivo para contratar cita una exención derogada en 1998</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si tu empresa participa en un programa de inserción y quiere contratar a alguien de un grupo protegido, la ley ofrece una exención por un año. Cuando seguís la cita para saber de cuánto es, el artículo figura como derogado. Para presupuestar la contratación tendrías que confirmar por otra vía si hay un beneficio aplicable.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 85 de la Ley 24.013 remite al art. 46 de la misma ley. El art. 21 de la Ley 25.013 derogó ese destino en 1998. El mismo acto dejó rotas las citas del art. 97(b) al 34 y del art. 108 a los arts. 43 a 46. La Ley 27.793 ya reemplazó otra cita al 46 por una regla explícita para el supuesto distinto del art. 87. Lean verifica los seis destinos de los arts. 85, 97 y 108.</p>
+            <p><strong>Corrección.</strong> Definir en el art. 85 el beneficio aplicable o retirar la promesa. Revisar los arts. 97 y 108 en la misma intervención.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://biblioteca.arca.gob.ar/dcp/LEY_C_024013_1991_11_13">Ley 24.013, arts. 85, 87, 97 y 108, biblioteca de ARCA</a> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-25013-53159/texto">Ley 25.013, art. 21</a> <a href="formales/CasosDesempleo.lean">Pruebas de las remisiones en Lean</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="tope-dos-sueldos">
+          <p class="folio"><span class="number">13</span> En una norma</p>
+          <h3 id="tope-dos-sueldos">Para saber qué parte de dos sueldos cuenta, la ley manda al párrafo de otro límite</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si tuviste dos empleos al mismo tiempo y querés verificar cuánto de esos sueldos entra en el cálculo jubilatorio, la ley te hace seguir una cita que hoy habla de un mínimo. La reglamentación sí permite rastrear el tope máximo.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 25 de la Ley 24.241 remite al segundo párrafo de su art. 9 para aplicar el máximo. En el texto original, ese párrafo trataba el cómputo de ambos límites con ingresos simultáneos. Tras la Ley 26.222, ese párrafo solo trata el límite inferior. El máximo está previsto en el art. 9 y su reglamentación precisa el tratamiento de múltiples empleadores.</p>
+            <p><strong>Corrección.</strong> Actualizar la cita del art. 25 para que indique directamente qué tope y qué regla de cómputo se aplican.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/639/actualizacion">Ley 24.241, arts. 9 y 25, texto actualizado</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-639/texto">Ley 24.241, texto original</a> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-26222-2007-126072/texto">Ley 26.222</a> <a href="movilidad.md">Reconstrucción del cálculo</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="fonavi">
+          <p class="folio"><span class="number">14</span> En una norma</p>
+          <h3 id="fonavi">Una regla sobre deuda de autónomos cita un inciso que no existe</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si estás revisando una deuda de aportes como autónomo anterior a octubre de 1993, la ley que explica qué puede exigirse te manda a un artículo sobre viviendas en construcción. Ahí no hay ningún inciso c ni se explica ese aporte histórico.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 1 de la Ley 24.476 remite al art. 30(c) de la Ley 21.581. El art. 30 no tiene incisos. El aporte histórico al FONAVI para autónomos estaba en el art. 3(c), citado correctamente en el art. 5 de la propia Ley 24.476 y en el Decreto 2542/1977.</p>
+            <p><strong>Corrección.</strong> Sustituir 30(c) por 3(c) y conservar la referencia al período histórico.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-24476-30341/actualizacion">Ley 24.476, arts. 1 y 5</a> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-21581-30932/texto">Ley 21.581, arts. 3 y 30</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-2542-1977-263445/texto">Decreto 2542/1977</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="asignaciones-trabajo-rural">
+          <p class="folio"><span class="number">15</span> En una norma</p>
+          <h3 id="asignaciones-trabajo-rural">Dos decretos sobre asignaciones rurales todavía usan una categoría derogada</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si trabajaste 90 jornadas en el campo, tu relación quedó registrada como trabajo permanente discontinuo y estás entre temporadas, podés encontrar en un decreto la regla que contemplaba tu asignación durante el receso. Para definir la categoría te envía a un artículo derogado. La ley nueva sí prevé continuidad después del cese para temporarios y trabajadores de temporada. El texto deja abierta la aplicación al receso en los legajos con la categoría anterior.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 6 del Decreto 1245/1996 y el art. 1 del Decreto 514/2021 citan el art. 18 de la Ley 26.727. La Ley 27.802 lo derogó en marzo de 2026 e incorporó el art. 34 bis. En octubre, el Decreto 1204/2026 prorrogó el Decreto 514 por otro año en cuanto resulte aplicable, sin reemplazar esa cita.</p>
+            <p><strong>Corrección.</strong> Actualizar las dos remisiones y explicar cómo se trata el receso y cómo se migran los registros con la categoría anterior.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/40271/actualizacion">Decreto 1245/1996, art. 6</a> <a href="https://biblioteca.arca.gob.ar/dcp/DEC_C_000514_2021_08_13">Decreto 514/2021, art. 1</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto">Ley 27.802, arts. 116 y 206</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-431312/texto">Decreto 1204/2026, prórroga</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="asignaciones-servicios-eventuales">
+          <p class="folio"><span class="number">16</span> En una norma</p>
+          <h3 id="asignaciones-servicios-eventuales">La regla sobre asignaciones entre trabajos eventuales cita un decreto derogado</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si una agencia de personal te manda a trabajar por períodos y estás esperando otro destino, el reglamento de asignaciones contempla ciertos lapsos sin trabajo ni sueldo. Para saber qué suspensión cuenta, te manda a un decreto que fue reemplazado en junio de 2026.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 6 del Decreto 1245/1996 remite al art. 5(a) del Decreto 1694/2006. El art. 22 del Decreto 407/2026 derogó el 1694 completo. El Anexo II del Decreto 407 contiene la nueva reglamentación de las empresas de servicios eventuales.</p>
+            <p><strong>Corrección.</strong> Especificar en la regla de asignaciones qué interrupciones cubre bajo la reglamentación actual y cómo se tratan los períodos iniciados antes de su vigencia.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/40271/actualizacion">Decreto 1245/1996, art. 6</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-1694-2006-122396">Decreto 1694/2006, ficha oficial e historial</a> <a href="https://biblioteca.arca.gob.ar/dcp/DEC_C_000407_2026_05_29">Decreto 407/2026, art. 22 y Anexo II</a> <a href="formales/CasosSeguridadLaboral.lean">Prueba de la cita al texto histórico</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="fondo-cese-construccion">
+          <p class="folio"><span class="number">17</span> En información oficial</p>
+          <h3 id="fondo-cese-construccion">El instructivo de construcción conserva un papel que el banco ya reemplazó</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si terminaste de trabajar en una obra y esperás cobrar tu Fondo de Cese Laboral, un instructivo del IERIC todavía indica preparar la Hoja Móvil en tres copias. Para que el banco transfiera el saldo, la regla vigente pide la constancia de cese de ARCA. Buscar la Hoja Móvil puede sumar una vuelta al trámite.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El instructivo del IERIC detalla el trámite de cese con Hoja Móvil. Desde el 30 de octubre de 2026, la Comunicación A 8498 del BCRA eliminó ese requisito bancario. La sección 3.1.6.4 indica que el empleador solicita la transferencia dentro de las 48 horas de producido el cese y presenta constancia de ARCA. El intercambio de registros entre IERIC y ARCA tiene disposiciones transitorias propias.</p>
+            <p><strong>Corrección.</strong> Actualizar el paso de cobro y aclarar qué trámites de registro del IERIC aplican durante la transición.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.ieric.org.ar/wp-content/uploads/2020/01/Sistema-de-Registro-de-Relaciones-Laborales.pdf#page=6">IERIC, instructivo de cese, p. 6</a> <a href="https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8498.pdf#page=4">BCRA, Comunicación A 8498, p. 4</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-407-2026-426270/texto">Decreto 407/2026, arts. 17 a 21</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="registracion-trabajo-adolescente">
+          <p class="folio"><span class="number">18</span> En información oficial</p>
+          <h3 id="registracion-trabajo-adolescente">Una guía de alta laboral todavía exige un libro que la reforma dejó de pedir</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si contratás legalmente a alguien de 17 años, la guía nacional dice que, además del alta, tenés que anotarlo en el Libro Especial de Sueldos y Jornales. El alta en ARCA ya cumple el requisito de registración. Seguí declarando e ingresando los aportes que correspondan.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El paso 04 de la guía nacional de trabajo adolescente conserva la obligación de inscribir en el Libro Especial. El art. 52 de la Ley de Contrato de Trabajo, sustituido en marzo de 2026, considera suficiente el registro ante ARCA y ordena conservar los libros preexistentes 10 años. El Anexo I del Decreto 407/2026 confirma que llevar nuevos libros laborales, físicos o digitales, dejó de ser exigible.</p>
+            <p><strong>Corrección.</strong> Actualizar el paso de registración. Explicar por separado el alta, la declaración mensual de aportes y la conservación de registros históricos.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/trabajo/registrotrabajoadolescente">Guía nacional de trabajo adolescente, paso 04</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto">Ley 27.802, art. 20</a> <a href="https://biblioteca.arca.gob.ar/dcp/DEC_C_000407_2026_05_29">Decreto 407/2026, Anexo I, art. 1</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="pronto-pago-laboral">
+          <p class="folio"><span class="number">19</span> En una norma</p>
+          <h3 id="pronto-pago-laboral">La ley de concursos sigue listando indemnizaciones laborales derogadas</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Si tu empleador entra en concurso, la ley enumera qué reclamos laborales pueden cobrarse con prioridad mediante el pronto pago. La lista todavía incluye indemnizaciones por empleo sin registrar que se derogaron en 2024. Si reclamás por hechos anteriores a la reforma, la fecha importa para determinar qué regla te alcanza.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 16 de la Ley 24.522 enumera, entre otros, créditos de los arts. 8, 9, 10, 11 y 15 de la Ley 24.013. El art. 99 de la Ley 27.742 derogó los cinco. Lean verifica los cinco destinos. El pronto pago sigue previsto para otros créditos laborales y los reclamos anteriores requieren determinar qué ley se aplica al caso.</p>
+            <p><strong>Corrección.</strong> Actualizar la lista de créditos y expresar qué tratamiento conservan los originados antes de cada derogación.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/normativa/nacional/25379/actualizacion">Ley 24.522, art. 16</a> <a href="https://www.argentina.gob.ar/normativa/nacional/norma-401266/texto">Ley 27.742, art. 99</a> <a href="formales/CasosSeguridadLaboral.lean">Pruebas de las remisiones en Lean</a></p>
+          </details>
+        </section>
+<section class="hallazgo" aria-labelledby="credito-fiscal-capacitacion">
+          <p class="folio"><span class="number">20</span> En una norma</p>
+          <h3 id="credito-fiscal-capacitacion">El crédito fiscal para capacitación cuenta párrafos como si un veto de 1998 no existiera</h3>
+          <p class="consecuencia"><strong>Cómo te afecta.</strong> Tu pyme puede cancelar impuestos con certificados de crédito fiscal por capacitar a su personal. El tope de esos certificados está en el art. 4 de la Ley 22.317. En 2016, la Ley 27.264 quiso subir el tope mipyme del 8 % al 30 % de la masa salarial. Para eso reemplazó el segundo párrafo del artículo. Por un veto de 1998, ese párrafo es otra regla. Ordena entregar los certificados dentro de los 30 días de terminado el curso. Leída al pie de la letra, la reforma borró esa regla y dejó el tope del 8 % junto al del 30 %. El texto de ARCA no muestra el conflicto: empieza con un párrafo vetado.</p>
+          <details class="evidencia">
+            <summary>Qué comprobamos y cómo se puede corregir</summary>
+            <p>El art. 4 original de la Ley 22.317 tiene dos párrafos: la asignación por el CONET y la entrega en 30 días. El art. 35 de la Ley 24.938 le agregó un párrafo sobre el cupo de la Secretaría PyME. El art. 38 de la Ley 25.064 sustituía el artículo entero. El art. 5 del Decreto 1507/98 vetó ese párrafo. El art. 43 de la Ley 25.300 agregó el tope mipyme del 8 %. Su art. 42 llama a ese tope «segundo párrafo del artículo 4°». El art. 36 de la Ley 27.264 sustituyó el «segundo párrafo» por el tope del 30 %. Esa numeración solo funciona si la sustitución vetada hubiera regido. Lean prueba que, con el veto, el segundo párrafo es la regla de entrega. Lean prueba también que el texto de ARCA coincide con la lectura que ignora el veto. El párrafo vetado citaba además el art. 35 de las Leyes 24.698 y 24.638. Lean prueba que esos artículos no existen. Los considerandos del Decreto 1507/98 nombran la Ley 24.938.</p>
+            <p><strong>Corrección.</strong> Sustituir el art. 4 completo por un texto que fije la asignación, la entrega y los topes vigentes. Mientras tanto, ARCA puede marcar el párrafo vetado y explicar la numeración. Infoleg puede marcar en negrita el cuarto párrafo del art. 38 de la Ley 25.064, como hace con el tercero.</p>
+            <p class="refs"><span class="label">Fuentes</span> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/7082586/19801107">Ley 22.317, texto original (Boletín Oficial, 7/11/1980)</a> <a href="https://biblioteca.afip.gob.ar/dcp/LEY_C_022317_1980_10_31">Ley 22.317, texto de la Biblioteca de ARCA</a> <a href="https://biblioteca.afip.gob.ar/dcp/LEY_C_024938_1997_12_18">Ley 24.938, art. 35</a> <a href="https://biblioteca.afip.gob.ar/dcp/LEY_C_025064_1998_12_07">Ley 25.064, art. 38, y Decreto 1507/98, art. 5</a> <a href="https://www.argentina.gob.ar/normativa/nacional/ley-25064-55192/texto">Ley 25.064 en Infoleg</a> <a href="https://biblioteca.afip.gob.ar/dcp/LEY_C_025300_2000_08_16">Ley 25.300, arts. 42 y 43</a> <a href="https://www.argentina.gob.ar/normativa/nacional/263953/actualizacion">Ley 27.264, art. 36</a> <a href="formales/Reformas.lean">Modelo de las reformas en Lean</a> <a href="formales/Cierre.lean">Cierre de las citas del párrafo vetado en Lean</a></p>
+          </details>
+        </section>
+<!-- HALLAZGOS_FIN -->
+      </section>
+
+      <section class="chapter" id="proyecto" aria-labelledby="proyecto-titulo">
+        <header class="section-header">
+          <p class="eyebrow">Simulación legislativa</p>
+          <h2 id="proyecto-titulo">Qué pasa si aplicás una reforma antes de votarla</h2>
+        </header>
+        <div class="prose">
+          <p>El proyecto 0746-D-2025 propone crear una Prestación Proporcional por Vejez y agregarla como inciso <em>f</em> del artículo 17 de la Ley 24.241. Ese inciso ya designa la Prestación por Edad Avanzada. Como la instrucción dice agregar, las dos prestaciones quedarían con el mismo identificador.</p>
+          <p>Probá la instrucción original y comparala con una corrección local que mantiene la prestación existente. El navegador reproduce el control de incisos repetidos. El archivo Lean contiene las pruebas de ambos resultados.</p>
+        </div>
+        <div class="lab">
+          <div class="labhead micro">Proyecto 0746-D-2025 · Ley 24.241, artículo 17</div>
+          <div class="labbody">
+            <form id="probar-incisos" hidden>
+              <fieldset>
+                <legend class="label">Elegí qué versión aplicar</legend>
+                <div class="choices">
+                  <label><input type="radio" name="version" value="f" checked> Original · agregar f</label>
+                  <label><input type="radio" name="version" value="g"> Corrección · agregar g</label>
+                </div>
+              </fieldset>
+              <button type="submit">Aplicar cambio</button>
+              <div role="status" aria-live="polite" aria-atomic="true">
+                <pre id="lab-output">Incisos existentes: a, b, c, d, e, f</pre>
+                <p id="lab-note">Elegí una versión para comprobar si el artículo queda con alguna letra repetida.</p>
+              </div>
+            </form>
+            <div id="lab-static">
+              <p>Incisos existentes: a, b, c, d, e, f.</p>
+              <p>Proyecto original, agregar f. Incisos repetidos: <code>["f"]</code>.</p>
+              <p>Corrección local, agregar g. Incisos repetidos: <code>[]</code>.</p>
+            </div>
+          </div>
+          <details class="labdetails">
+            <summary>Qué más mostró la revisión del proyecto</summary>
+            <p>El proyecto también reutiliza la etiqueta histórica «30 bis». Y la redacción del piso de la prestación admite dos bases. El 80 % del haber mínimo da 80 %. El 80 % de la PUAM, que ya equivale al 80 % del haber mínimo, da 64 % del haber mínimo.</p>
+            <p>El control del inciso <em>g</em> resuelve solo esa colisión. La prueba usa el proyecto individual publicado como antecedente, sin efectos sobre pagos reales. <a href="proyecto-0746-D-2025.md">Ver la simulación completa</a>.</p>
+          </details>
+        </div>
+        <p class="refs"><span class="label">Fuentes</span>
+          <a href="https://www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-143/143-791.pdf#page=20">Texto del proyecto en Diputados, pp. 20–21</a>
+          <a href="https://www.argentina.gob.ar/normativa/nacional/639/actualizacion">Ley 24.241, art. 17</a>
+          <a href="Verificacion.lean">Código y resultados</a>
+        </p>
+      </section>
+
+      <section class="chapter" id="metodo" aria-labelledby="metodo-titulo">
+        <header class="section-header">
+          <p class="eyebrow">Método y alcance</p>
+          <h2 id="metodo-titulo">El programa señala dónde leer</h2>
+        </header>
+        <div class="prose">
+          <p>Una remisión es una cita de un artículo a otro. Si un texto dice «según el artículo 12» y todavía nos falta incorporar la ley citada, Lean indica que el destino quedó fuera de la colección. Para decir que esa cita está rota, tenemos que recuperar el texto y comprobar a dónde apuntaba.</p>
+        </div>
+        <!-- COBERTURA_INICIO -->
+<table class="coverage">
+      <caption>Alcance del barrido en Lean</caption>
+      <thead><tr><th scope="col">Etapa</th><th scope="col">Normas</th><th scope="col">Con texto</th><th scope="col">Citas revisadas</th></tr></thead>
+      <tbody><tr><th scope="row">Piloto anterior</th><td>183</td><td>115</td><td>1.240</td></tr></tbody>
+      <tfoot><tr><th scope="row">Auditoría ampliada</th><td>1.615</td><td>1.485</td><td>15.269</td></tr></tfoot>
+    </table>
+    <p class="callout"><strong>Qué pasó con las 473 citas a normas que faltaban en el piloto.</strong> 402 ya llevan a un artículo indexado. En 0 se identificó la norma y falta incorporar el texto. Otras 29 tienen un destino sin artículo localizable, ambiguo o marcado como derogado. Para 42 no hay una coincidencia exacta con el extractor actual. Las citas que reaparecen ya tienen una ficha en el catálogo.</p>
+    <p><strong>Qué queda por cubrir.</strong> En el conjunto ampliado hay 83 citas que todavía apuntan fuera de la colección. Muchas aparecieron al leer el material nuevo o cuando empezamos a reconocer citas a decretos. Además, 1.478 citas tienen otros estados de revisión, como destinos ambiguos, sin texto o marcados como derogados. El cómputo describe el alcance del barrido. Los problemas comprobados están documentados arriba, caso por caso.</p>
+<!-- COBERTURA_FIN -->
+        <!-- CIERRE_INICIO -->
+<h3 id="cierre-citas">Cierre de las citas pendientes</h3>
+    <p class="deck">La corrida de partida tenía 7.492 citas en 533 normas. 392 normas tenían texto. Quedaban 1.139 citas pendientes: 738 a normas fuera del catálogo y 401 a normas sin texto. <strong>Cerramos 1.139 de esas 1.139 citas. Siguen abiertas 0.</strong></p>
+    <p>Una cita cerrada tiene la norma identificada, una versión oficial que corresponde al caso y el artículo o inciso verificado. Si el destino está derogado o no existe, el cierre guarda la evidencia oficial. Lean prueba cada cierre con ruta única contra la instantánea de fuentes: el teorema recorre 8.724 citas y 8.887 rutas.</p>
+    <p class="callout"><strong>Sistema previsional.</strong> El alcance toma las fichas de la partida y las normas con tema previsional en el catálogo. En ese alcance hay 2.547 citas. <strong>Cerramos 2.547. Siguen abiertas 0.</strong> Lean prueba 2.520 de los cierres. Otros 27 son cierres documentados: la ruta no es única en el texto, la versión sale de la norma de origen o la fuente es un facsímil o una ley extranjera. Cada corrida comprueba el fragmento o la huella de esos cierres. Fuera del sistema previsional hay 6.586 citas, 382 abiertas. No seguimos sus cadenas de citas.</p>
+    <table class="coverage">
+      <caption>Cierres documentados según la regla aplicada</caption>
+      <thead><tr><th scope="col">Regla</th><th scope="col">Citas</th></tr></thead>
+      <tbody><tr><td>coordenada repetida: la otra copia transcribe otra norma</td><td>5</td></tr><tr><td>artículo leído a ojo en un facsímil del Boletín Oficial</td><td>5</td></tr><tr><td>inciso con marca «a.»: el extractor reconoce solo «a)»</td><td>3</td></tr><tr><td>inciso en la versión que fija la propia norma de origen</td><td>3</td></tr><tr><td>artículo presente: los artículos sin número incorporados a continuación repiten el rótulo 165</td><td>3</td></tr><tr><td>norma extranjera: artículo verificado en la fuente oficial de Chile</td><td>1</td></tr><tr><td>«presente ley» dentro de un texto que se incorpora a otra ley</td><td>1</td></tr><tr><td>destino derogado: el artículo integra un título derogado</td><td>1</td></tr><tr><td>inciso de un apartado: la letra se repite en otro apartado</td><td>1</td></tr><tr><td>encabezado «Art 5°-» sin punto: el extractor no separa el artículo</td><td>1</td></tr><tr><td>inciso por orden: el texto oficial marca los ítems con guiones</td><td>1</td></tr><tr><td>artículo incorporado después del texto original: está en el texto actualizado</td><td>1</td></tr><tr><td>destino derogado: el artículo integra un capítulo derogado</td><td>1</td></tr></tbody>
+    </table>
+    <table class="coverage">
+      <caption>Citas iniciales según el resultado del cierre</caption>
+      <thead><tr><th scope="col">Resultado</th><th scope="col">Citas</th></tr></thead>
+      <tbody><tr><th scope="row" colspan="2">Cerradas</th></tr><tr><td>artículo verificado</td><td>1.059</td></tr><tr><td>destino derogado según el texto oficial</td><td>39</td></tr><tr><td>artículo e inciso verificados</td><td>29</td></tr><tr><td>artículo localizado en un anexo</td><td>4</td></tr><tr><td>artículo verificado en el texto al que remite la norma</td><td>3</td></tr><tr><td>artículo verificado en el texto aprobado por la norma</td><td>2</td></tr><tr><td>destino inexistente según el texto oficial</td><td>2</td></tr><tr><td>cierre documentado: norma extranjera: artículo verificado en la fuente oficial de Chile</td><td>1</td></tr>
+      <tr><th scope="row" colspan="2">Abiertas</th></tr></tbody>
+    </table>
+    <p class="callout"><strong>Citas que aparecieron con los textos nuevos.</strong> Los textos incorporados y los textos que volvimos a extraer agregaron 7.784 citas: 7.576 salen de normas incorporadas en esta etapa y 208 de normas que ya estaban y ahora se leen completas. Cerramos 7.402. Siguen abiertas 382.</p>
+    <p class="callout"><strong>Citas de la partida con la norma de destino corregida.</strong> Dentro de un texto transcripto, «el artículo 8 de la presente ley» nombra a la ley modificada, no a la que transcribe. La partida atribuía 210 citas así a la norma equivocada. De ellas, 148 figuraban como destino indexado. Con el destino corregido cerramos 210. Siguen abiertas 0.</p>
+    <p><strong>Problemas jurídicos y alertas del extractor.</strong> Los contamos por separado. Esta etapa comprobó 1 problema jurídico: <a href="#credito-fiscal-capacitacion">El crédito fiscal para capacitación cuenta párrafos como si un veto de 1998 no existiera</a>. Las alertas del extractor describen límites del programa, no errores de las normas:</p>
+    <ul class="alertas"><li>citas dentro de notas editoriales de Infoleg: 1.642</li><li>artículos transcriptos que el extractor separaba del cuerpo: 906</li><li>artículos de textos agregados tras la fórmula de cierre: 954</li><li>citas que atribuyen a la norma modificatoria el artículo que incorpora: 17</li><li>coordenadas repetidas en el texto: 110</li><li>autorreferencias a artículos que el texto no tiene: 15</li><li>citas a normas extranjeras: 0</li><li>citas sin norma nombrada dentro de un texto transcripto: 398</li><li>citas de la partida con la norma de destino corregida: 210</li></ul>
+    <p>Cada cita abierta conserva su origen, el destino buscado, las fuentes consultadas y el bloqueo concreto. <a href="ampliacion/cierre-citas/README.md">Ver el método y los archivos del cierre</a>.</p>
+<!-- CIERRE_FIN -->
+        <ol class="workflow">
+          <li><strong>1. Inventario oficial</strong>Se identificaron normas y versiones en las fuentes oficiales. Para reconstruir un cambio se consulta también el texto original y el acto que lo modificó.</li>
+          <li><strong>2. Extracción</strong>Un script identifica artículos y citas explícitas. El resultado conserva alertas para destinos ausentes del índice, referencias ambiguas y texto marcado como derogado.</li>
+          <li><strong>3. Prueba formal</strong>El mismo motor busca cada cita por documento y coordenada, contrasta el fragmento con el párrafo de origen y comprueba el estado devuelto. Un módulo adicional compara umbrales bajo el mismo supuesto, fecha y unidad.</li>
+          <li><strong>4. Lectura jurídica</strong>Se contrastan las alertas con norma, reglamentación y guías públicas. Una alerta puede resolverse al reconstruir la vigencia o identificar el alcance de cada disposición.</li>
+        </ol>
+        <div class="prose">
+          <p>Un ejemplo de ese límite aparece en el haber inicial. El Decreto 679/1995 toma el primero de dos hechos, el cese o la solicitud. La Resolución SSS 3/2021 toma el último. Si ocurren a ambos lados del cambio de índice, la lectura literal puede cambiar el cálculo. La aplicación efectiva requiere revisar un expediente con esas fechas. <a href="movilidad.md">Ver el análisis de haber inicial y movilidad</a>.</p>
+          <p>El estudio trabaja con una parte de la normativa nacional y con fuentes públicas. La fecha de corte del corpus es el 7 de diciembre de 2026. La verificación formal certifica propiedades de los datos modelados. La selección, la transcripción y la interpretación jurídica se pueden revisar con los archivos y las fuentes. Las liquidaciones internas y los expedientes individuales quedaron fuera del alcance.</p>
+        </div>
+      </section>
+
+      <section class="chapter" id="pendientes" aria-labelledby="pendientes-titulo">
+        <header class="section-header">
+          <p class="eyebrow">Otros casos</p>
+          <h2 id="pendientes-titulo">Lo que una guía omite o falta probar en la práctica</h2>
+        </header>
+        <p>En algunos casos pudimos verificar una omisión. En otros, las fuentes dicen cosas distintas y todavía falta ver cómo se resuelve al pagar o tramitar. El recuento principal abarca las referencias rotas y las indicaciones oficiales que se contradicen de forma comprobable.</p>
+        <!-- OTROS_INICIO -->
+<section class="caso-adicional">
+      <p class="micro">Guía pública marcada como borrador</p>
+      <h3>Una guía en revisión pide 76% para una pensión cuyo umbral es 66%</h3>
+      <p>Si tu Certificado Médico Oficial indica una disminución del 70% de tu capacidad laboral, la guía en revisión de los Centros de Acceso a la Justicia te puede desorientar. El decreto y la ficha del trámite presumen incapacidad total desde el 66% y mantienen otros requisitos. Este caso se refiere a la pensión no contributiva por invalidez laboral.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/sites/default/files/guiadeinformacion_jubilacionesypensiones.pdf#page=13">Guía de los Centros de Acceso a la Justicia, p. 13</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-432-1997-43325/actualizacion">Decreto 432/1997, Anexo I, art. 1(a)</a> <a href="https://www.argentina.gob.ar/node/37299">Ficha de la pensión no contributiva por invalidez laboral</a></p>
+    </section>
+<section class="caso-adicional">
+      <p class="micro">Requisito omitido en dos guías</p>
+      <h3>Las fichas omiten un plazo de residencia para quienes se naturalizaron</h3>
+      <p>Si sos argentino naturalizado, volviste al país hace dos años y querés pedir la pensión no contributiva por invalidez laboral, dos fichas oficiales pueden dejarte la impresión de que basta con residir acá. El decreto exige tres años continuos en el país antes de la solicitud.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/node/37299">Fichas de Discapacidad</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-432-1997-43325/actualizacion">Decreto 432/1997, Anexo I, art. 1(d)</a> <a href="discapacidad.md">Análisis de pensiones no contributivas</a></p>
+    </section>
+<section class="caso-adicional">
+      <p class="micro">Omisión comprobada en una guía</p>
+      <h3>La ficha de pensión deja afuera una fecha que puede servir para probar la incapacidad</h3>
+      <p>Una hija adulta que estaba a cargo de su padre y tiene documentación de que ya estaba incapacitada para trabajar a los 18 puede preparar el trámite con esa prueba. La ficha directa pide documentos a la fecha de la muerte. El art. 53 contempla las dos fechas y también prevé situaciones en las que se puede optar por una prestación.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/servicio/solicitar-la-pension-por-fallecimiento-de-un-trabajador">Ficha oficial</a> <a href="sobrevivencia.md">Ley 24.241, art. 53 y análisis</a></p>
+    </section>
+<section class="caso-adicional">
+      <p class="micro">Omisión comprobada en una guía</p>
+      <h3>En tareas discontinuas podés cumplir con menos meses de aportes recientes</h3>
+      <p>Un trabajador de actividad naturalmente discontinua con diez meses con retenciones en 36 y remuneraciones suficientes puede entrar por una vía especial. La ficha general de pensiones enumera los requisitos comunes. La cartilla de invalidez también debería explicar cuándo se computa una licencia por maternidad.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://biblioteca.afip.gob.ar/dcp/DEC_C_000460_1999_05_05">Decreto 460/1999</a> <a href="sobrevivencia.md">Análisis de tareas discontinuas y licencia</a></p>
+    </section>
+<section class="caso-adicional">
+      <p class="micro">Diferencia textual con aplicación por verificar</p>
+      <h3>Dejás de trabajar en noviembre y pedís la jubilación en diciembre. ¿Qué fecha cuenta?</h3>
+      <p>Un decreto toma el primer hecho. Una resolución toma el último. El mes elegido podría cambiar el índice y el tope que afectan el primer haber. La instrucción de ANSES de diciembre distingue si seguías trabajando al pedirlo. Hace falta un expediente de este tipo para establecer cómo se ordenaron estas reglas en una liquidación real.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://biblioteca.afip.gob.ar/dcp/DEC_C_000679_1995_05_11">Decreto 679/1995</a> <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/241052/20210222?anexos=1">Resolución SSS 3/2021, art. 4</a> <a href="movilidad.md">Caso de cálculo y alcance</a></p>
+    </section>
+<section class="caso-adicional">
+      <p class="micro">Diferencia textual con aplicación por verificar</p>
+      <h3>A los 17 años, una guía del IAF y la regla general dan edades distintas</h3>
+      <p>Una familia con un estudiante de 17 años y certificado puede leer que quedó afuera del pago automático de ayuda escolar. El decreto general incluye los 17 y la misma página del IAF habla más abajo de menores de 18 para el alcance general. Para saber si el IAF usa un criterio especial para el adelanto, hay que verificar su instrucción operativa.</p>
+      <p class="refs"><span class="label">Fuentes</span> <a href="https://www.argentina.gob.ar/iaf/retiros-y-pensiones/asignaciones-familiares/pago-de-ayuda-escolar">Página del IAF</a> <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-433-2015-245114/texto">Decreto 433/2015, art. 2</a> <a href="asignaciones-familiares.md">Análisis de asignaciones</a></p>
+    </section>
+<!-- OTROS_FIN -->
+        <div class="callout">
+          <strong>Un caso judicial documentado.</strong> En <em>Maccio</em>, la persona fallecida tenía 38 años y 16 años y tres meses de aportes reconocidos. La Cámara Federal de Córdoba confirmó la pensión en 2022 al tomar en cuenta qué proporción de su vida laboral había aportado. Ese fallo se refiere a un expediente concreto. <a href="https://www.cij.gov.ar/scp/d/sentencia-SGU-ca375e5d-99ef-419e-88f6-de8c66484f7a.pdf#page=3">Sentencia, págs. 3–4</a>.
+        </div>
+      </section>
+
+      <section class="chapter" id="archivos" aria-labelledby="archivos-titulo">
+        <header class="section-header">
+          <p class="eyebrow">Documentación</p>
+          <h2 id="archivos-titulo">Archivos y fuentes</h2>
+        </header>
+        <ul class="files">
+          <li><a href="README.md">Informe y reproducción</a><span>Resumen técnico e instrucciones para repetir la auditoría.</span></li>
+          <li><a href="hallazgos.json">Registro de hallazgos</a><span>Problemas comprobados, casos, correcciones y fuentes.</span></li>
+          <li><a href="formales/ampliada/referencias-lean.csv">Resultados de Lean</a><span>Reporte completo de citas con la ampliación.</span></li>
+          <li><a href="formales/ampliada/cobertura.json">Comparación con el piloto</a><span>Qué pasó con cada grupo de citas que quedaba pendiente.</span></li>
+          <li><a href="ampliacion/cierre-citas/README.md">Cierre de citas pendientes</a><span>Criterios, rondas, adaptadores, bloqueos y reproducción.</span></li>
+          <li><a href="ampliacion/cierre-citas/cierre.csv">Citas iniciales cerradas y abiertas</a><span>Una fila por cita, con la versión oficial, la ruta verificada o el bloqueo.</span></li>
+          <li><a href="ampliacion/cierre-citas/cierre-nuevas.csv">Citas nuevas</a><span>Las citas que aparecieron con los textos incorporados y su resultado.</span></li>
+          <li><a href="ampliacion/cierre-citas/externos/fuentes.json">Textos fuera de Infoleg</a><span>Artículos leídos en el Boletín Oficial y la Biblioteca ARCA, con su huella.</span></li>
+          <li><a href="formales/Cierre.lean">Prueba del cierre</a><span>Lean comprueba cada cita cerrada contra la instantánea.</span></li>
+          <li><a href="acceso.md">Acceso a jubilación y PUAM</a><span>Requisitos, moratorias, incompatibilidades y evaluación socioeconómica.</span></li>
+          <li><a href="sobrevivencia.md">Pensiones e invalidez</a><span>Derechohabientes, requisitos contributivos y guías oficiales.</span></li>
+          <li><a href="discapacidad.md">Pensiones no contributivas</a><span>Requisitos, canales de rehabilitación y régimen de discapacidad.</span></li>
+          <li><a href="movilidad.md">Haber inicial y movilidad</a><span>Fechas de corte, topes y transiciones entre fórmulas.</span></li>
+          <li><a href="proyecto-0746-D-2025.md">Proyecto 0746-D-2025</a><span>Instrucciones, problemas al aplicarlas y correcciones propuestas.</span></li>
+          <li><a href="formales/ampliada/instantanea.json">Instantánea de fuentes</a><span>Identificadores, textos, versiones y referencias verificadas en la ampliación.</span></li>
+          <li><a href="formales/Motor.lean">Motor de Lean</a><span>Modelo de documentos y verificación de remisiones.</span></li>
+          <li><a href="formales/Reglas.lean">Pruebas de umbrales</a><span>Reglas reutilizables para identificar casos de borde.</span></li>
+          <li><a href="formales/reglas.json">Datos de los umbrales</a><span>Valores, fechas, fuentes y ejemplos que ejecuta Lean.</span></li>
+          <li><a href="Verificacion.lean">Prueba del proyecto</a><span>Colisión en el inciso f y corrección local.</span></li>
+          <li><a href="https://lexifina.com/blog/logical-errors-in-us-law">Auditoría de referencia de Lexifina</a><span>Control formal de normas federales de Estados Unidos.</span></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <span class="eyebrow">Auditoría previsional argentina</span>
+    <a href="#arriba" class="eyebrow">Volver arriba ↑</a>
+  </footer>
+</div>
+<script>
+const form = document.querySelector("#probar-incisos");
+const output = document.querySelector("#lab-output");
+const note = document.querySelector("#lab-note");
+const previousLabels = ["a", "b", "c", "d", "e", "f"];
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const addedLabels = [new FormData(form).get("version")];
+  const duplicates = addedLabels.filter((label) => previousLabels.includes(label));
+  const hasCollision = duplicates.length > 0;
+  const versionName = addedLabels.includes("f") ? "versión original" : "corrección";
+  output.dataset.result = hasCollision ? "collision" : "clear";
+  output.textContent = [
+    "Incisos tras aplicar la " + versionName + ":",
+    previousLabels.concat(addedLabels).join(", "),
+    "Incisos repetidos: " + JSON.stringify(duplicates)
+  ].join("\n");
+  note.textContent = hasCollision
+    ? "El inciso f queda asignado a dos prestaciones."
+    : "El inciso g queda libre para la nueva prestación. El inciso f sigue designando la Prestación por Edad Avanzada.";
+});
+
+form.hidden = false;
+document.querySelector("#lab-static").hidden = true;
+</script>
+</body>
+</html>

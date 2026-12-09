@@ -1,0 +1,222 @@
+{
+  "sector": "Asignaciones familiares y sus dependencias",
+  "corte": "2026-12-07",
+  "normas": [
+    {
+      "id_norma": "39880",
+      "tipo_norma": "Ley",
+      "numero_norma": "24714",
+      "fecha_boletin": "",
+      "titulo_resumido": "Asignaciones familiares",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "40271",
+      "tipo_norma": "Decreto",
+      "numero_norma": "1245",
+      "fecha_boletin": "",
+      "titulo_resumido": "Reglamentación de la Ley 24.714",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "93930",
+      "tipo_norma": "Decreto",
+      "numero_norma": "368",
+      "fecha_boletin": "",
+      "titulo_resumido": "Remuneraciones y topes AAFF",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "159466",
+      "tipo_norma": "Decreto",
+      "numero_norma": "1602",
+      "fecha_boletin": "",
+      "titulo_resumido": "Creación de la AUH",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "202004",
+      "tipo_norma": "Decreto",
+      "numero_norma": "1667",
+      "fecha_boletin": "",
+      "titulo_resumido": "Grupo familiar y tope por integrante",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "202005",
+      "tipo_norma": "Decreto",
+      "numero_norma": "1668",
+      "fecha_boletin": "",
+      "titulo_resumido": "Rangos, topes y montos",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "215701",
+      "tipo_norma": "Decreto",
+      "numero_norma": "614",
+      "fecha_boletin": "",
+      "titulo_resumido": "Asignaciones según grupos y zonas",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "245114",
+      "tipo_norma": "Decreto",
+      "numero_norma": "433",
+      "fecha_boletin": "",
+      "titulo_resumido": "Ayuda escolar anual",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "249221",
+      "tipo_norma": "Ley",
+      "numero_norma": "27160",
+      "fecha_boletin": "",
+      "titulo_resumido": "Movilidad de las asignaciones",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "260573",
+      "tipo_norma": "Decreto",
+      "numero_norma": "593",
+      "fecha_boletin": "",
+      "titulo_resumido": "Extensión del régimen a monotributistas",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "326006",
+      "tipo_norma": "Resolución",
+      "numero_norma": "11",
+      "fecha_boletin": "",
+      "titulo_resumido": "Normas complementarias y aclaratorias",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "326524",
+      "tipo_norma": "Resolución",
+      "numero_norma": "203",
+      "fecha_boletin": "",
+      "titulo_resumido": "Sistema CUNA",
+      "texto_actualizado": "preferido"
+    },
+    {
+      "id_norma": "343905",
+      "tipo_norma": "Decreto",
+      "numero_norma": "840",
+      "fecha_boletin": "",
+      "titulo_resumido": "Reforma de asignaciones universales",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "353032",
+      "tipo_norma": "Decreto",
+      "numero_norma": "514",
+      "fecha_boletin": "",
+      "titulo_resumido": "Continuidad de asignaciones de trabajadores rurales",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "379626",
+      "tipo_norma": "Resolución",
+      "numero_norma": "19",
+      "fecha_boletin": "",
+      "titulo_resumido": "Ayuda escolar anual",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "380077",
+      "tipo_norma": "Decreto",
+      "numero_norma": "101",
+      "fecha_boletin": "",
+      "titulo_resumido": "Tope AAFF referenciado a Ganancias",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "391048",
+      "tipo_norma": "Ley",
+      "numero_norma": "27725",
+      "fecha_boletin": "",
+      "titulo_resumido": "Reforma de Ganancias de 2023",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "396857",
+      "tipo_norma": "Decreto",
+      "numero_norma": "194",
+      "fecha_boletin": "",
+      "titulo_resumido": "Nuevo mecanismo de topes AAFF",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "401268",
+      "tipo_norma": "Ley",
+      "numero_norma": "27743",
+      "fecha_boletin": "",
+      "titulo_resumido": "Reforma de Ganancias de 2024",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "406487",
+      "tipo_norma": "Decreto",
+      "numero_norma": "1039",
+      "fecha_boletin": "",
+      "titulo_resumido": "Cambios a las asignaciones familiares",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "421545",
+      "tipo_norma": "Resolución",
+      "numero_norma": "1170",
+      "fecha_boletin": "",
+      "titulo_resumido": "Acreditación sanitaria AUH inicial",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "423425",
+      "tipo_norma": "Decreto",
+      "numero_norma": "115",
+      "fecha_boletin": "",
+      "titulo_resumido": "Refuerzo de ayuda escolar 2026",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "423689",
+      "tipo_norma": "Resolución",
+      "numero_norma": "56",
+      "fecha_boletin": "",
+      "titulo_resumido": "Procedimiento de acreditación sanitaria AUH",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "424570",
+      "tipo_norma": "Resolución",
+      "numero_norma": "78",
+      "fecha_boletin": "",
+      "titulo_resumido": "Aplicación del refuerzo de ayuda escolar 2026",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "430200",
+      "tipo_norma": "Resolución",
+      "numero_norma": "508",
+      "fecha_boletin": "",
+      "titulo_resumido": "Acreditación automática salud y educación AUH",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "430671",
+      "tipo_norma": "Resolución",
+      "numero_norma": "290",
+      "fecha_boletin": "",
+      "titulo_resumido": "Procedimiento de acreditación educativa AUH",
+      "texto_actualizado": ""
+    },
+    {
+      "id_norma": "432770",
+      "tipo_norma": "Resolución",
+      "numero_norma": "328",
+      "fecha_boletin": "",
+      "titulo_resumido": "Topes AAFF de diciembre 2026",
+      "texto_actualizado": ""
+    }
+  ]
+}

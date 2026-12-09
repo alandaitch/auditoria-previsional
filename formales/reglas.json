@@ -1,0 +1,118 @@
+[
+  {
+    "id": "retiro-invalidez",
+    "fecha": 20261208,
+    "norma": {
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/639/actualizacion",
+      "objeto": "umbral del retiro por invalidez",
+      "grupo": "SIPA",
+      "unidad": "%",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "desde",
+      "valor": 66
+    },
+    "guia": {
+      "fuente": "https://www.argentina.gob.ar/servicio/obtener-el-retiro-por-invalidez",
+      "objeto": "umbral del retiro por invalidez",
+      "grupo": "SIPA",
+      "unidad": "%",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "mayor",
+      "valor": 66
+    },
+    "ejemplos": [
+      66
+    ],
+    "alcance": "Retiro contributivo. Solo se compara el porcentaje de incapacidad laboral."
+  },
+  {
+    "id": "ayuda-escolar-iaf",
+    "fecha": 20261208,
+    "norma": {
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/decreto-433-2015-245114/texto",
+      "objeto": "edad para la liquidación inicial de ayuda escolar",
+      "grupo": "estudiantes del régimen general",
+      "unidad": "años",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "aLoSumo",
+      "valor": 17
+    },
+    "guia": {
+      "fuente": "https://www.argentina.gob.ar/iaf/retiros-y-pensiones/asignaciones-familiares/pago-de-ayuda-escolar",
+      "objeto": "edad para la liquidación inicial de ayuda escolar",
+      "grupo": "estudiantes del régimen general",
+      "unidad": "años",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "aLoSumo",
+      "valor": 16
+    },
+    "ejemplos": [
+      17
+    ],
+    "alcance": "Supuesto de comparación. Falta verificar si el IAF aplica una instrucción especial al adelanto."
+  },
+  {
+    "id": "asignacion-embarazo",
+    "fecha": 20261208,
+    "norma": {
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/ley-24714-39880/actualizacion",
+      "objeto": "tope de períodos de la asignación por embarazo",
+      "grupo": "personas gestantes elegibles",
+      "unidad": "meses",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "aLoSumo",
+      "valor": 9
+    },
+    "guia": {
+      "fuente": "https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil",
+      "objeto": "tope de períodos de la asignación por embarazo",
+      "grupo": "personas gestantes elegibles",
+      "unidad": "meses",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "aLoSumo",
+      "valor": 6
+    },
+    "ejemplos": [
+      7,
+      8,
+      9
+    ],
+    "alcance": "Se compara el número de mensualidades comprendidas. El trámite y el período cubierto tienen fechas distintas."
+  },
+  {
+    "id": "pnc-invalidez-guia-en-revision",
+    "fecha": 20261208,
+    "norma": {
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/decreto-432-1997-43325/actualizacion",
+      "objeto": "umbral de la pensión no contributiva por invalidez laboral",
+      "grupo": "solicitantes de PNC por invalidez laboral",
+      "unidad": "%",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "desde",
+      "valor": 66
+    },
+    "guia": {
+      "fuente": "https://www.argentina.gob.ar/sites/default/files/guiadeinformacion_jubilacionesypensiones.pdf#page=13",
+      "objeto": "umbral de la pensión no contributiva por invalidez laboral",
+      "grupo": "solicitantes de PNC por invalidez laboral",
+      "unidad": "%",
+      "desdeFecha": 20261208,
+      "hastaExclusiva": null,
+      "operador": "desde",
+      "valor": 76
+    },
+    "ejemplos": [
+      66,
+      70,
+      75
+    ],
+    "alcance": "El folleto figura en revisión. La norma presume incapacidad total desde el porcentaje indicado."
+  }
+]

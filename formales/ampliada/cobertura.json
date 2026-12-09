@@ -1,0 +1,30 @@
+{
+  "piloto": {
+    "fichas": 183,
+    "conTexto": 115,
+    "citas": 1240,
+    "fueraDelCatalogo": 473
+  },
+  "ampliada": {
+    "fichas": 1615,
+    "conTexto": 1485,
+    "citas": 15269,
+    "porEstado": {
+      "destino indexado": 13708,
+      "destino con marca de derogación": 827,
+      "documento catalogado sin texto indexado": 121,
+      "coordenada ambigua en el texto": 110,
+      "documento fuera del catálogo": 83,
+      "coordenada no indexada en el texto": 373,
+      "autorreferencia": 47
+    },
+    "destinosDistintosFueraDelCatalogo": 45
+  },
+  "estadosDeLasCitasQueEstabanFuera": {
+    "destino indexado": 402,
+    "sin coincidencia exacta": 42,
+    "destino con marca de derogación": 18,
+    "coordenada no indexada en el texto": 10,
+    "coordenada ambigua en el texto": 1
+  }
+}

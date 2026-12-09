@@ -1,0 +1,1732 @@
+[
+ {
+  "alias": "AR:nacional:Ley:11278",
+  "id_norma": "194119",
+  "numero": "11278",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19250814",
+  "version": "Boletín Oficial del 14/08/1925, texto original (facsímil)",
+  "archivo": "ley-11278/boletin-oficial_primera_19250814.pdf",
+  "sha256": "349d58088bfbb49f7de068af5d90f769e9925d9b4265effdbca23f54b258ad24",
+  "articulos": [
+   {
+    "articulo": "4",
+    "lectura": "imagen de la página 1, cotejada con OCR; el texto sigue en la columna siguiente",
+    "texto": [
+     "En ningún caso podrá deducirse, retenerse o compensarse suma alguna que rebaje el monto de los salarios o sueldos, ni demorar su pago. Quedan comprendidos especialmente en esta prohibición los descuentos, retenciones o compensaciones por concepto de multas, entrega de mercaderías, [...]"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.argentina.gob.ar/normativa/nacional/ley-11278-194119 → ficha sin texto",
+   "https://servicios.infoleg.gob.ar/infolegInternet/anexos/190000-194999/194119/norma.htm → 502",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_011278_1923_10_30 → sin resultados",
+   "https://www.boletinoficial.gob.ar/seccion/primera/19250814 → PDF de 48 páginas; artículo 4 en la página 1"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:13925",
+  "id_norma": "189046",
+  "numero": "13925",
+  "url": "https://biblioteca.afip.gob.ar/pdfp/Ley13925.pdf",
+  "version": "Biblioteca ARCA, facsímil del texto publicado en el Boletín Oficial del 18/08/1950",
+  "archivo": "ley-13925/Ley13925.pdf",
+  "sha256": "27fe7dc5aac61a2a37ebcf21f26c5270ea14c3b4e87d468060df9633272d6f9f",
+  "articulos": [
+   {
+    "articulo": "15",
+    "lectura": "imagen de la página 3, cotejada con OCR; la ley termina en el artículo 18",
+    "texto": [
+     "Autorízase al Poder Ejecutivo para eximir del pago de todo impuesto nacional a los organismos de servicios públicos a cargo del Estado."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_013925_1950_08_11 → 200",
+   "https://biblioteca.afip.gob.ar/pdfp/Ley13925.pdf → 200, 3 páginas"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:14390",
+  "id_norma": "296683",
+  "numero": "14390",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19541215",
+  "version": "Boletín Oficial del 15/12/1954, texto original (facsímil)",
+  "archivo": "ley-14390/boletin-oficial_primera_19541215.pdf",
+  "sha256": "b4181c290249b9f393bbf0bc6a0533577225e3d97cff942703985573482c60b7",
+  "articulos": [
+   {
+    "articulo": "6",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Quedan excluidos del régimen de unificación los impuestos internos nacionales cuyo producido se halle afectado a la realización de inversiones y obras de interés nacional."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_014390_1954_12_08 → sin resultados",
+   "https://servicios.infoleg.gob.ar/infolegInternet/anexos/295000-299999/296683/norma.htm → timeout",
+   "https://www.boletinoficial.gob.ar/seccion/primera/19541215 → PDF de 8 páginas; artículo 6 en la página 1"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:14789",
+  "id_norma": "298043",
+  "numero": "14789",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19590115",
+  "version": "Boletín Oficial del 15/01/1959, texto original (facsímil)",
+  "archivo": "ley-14789/boletin-oficial_primera_19590115.pdf",
+  "sha256": "95d54904beb7950e41ac677b3231d15d0042c908e855e8111c49238962af8a2f",
+  "articulos": [
+   {
+    "articulo": "11",
+    "lectura": "imagen de la página 2, cotejada con OCR; el texto sigue en la página 3 y no se leyó",
+    "texto": [
+     "Agrégase, a partir del 1º de [...]"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_014789_1959_01_10 → sin resultados",
+   "https://servicios.infoleg.gob.ar/infolegInternet/anexos/295000-299999/298043/norma.htm → timeout",
+   "https://www.boletinoficial.gob.ar/seccion/primera/19590115 → PDF de 8 páginas; artículo 11 en la página 2"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:14535/44",
+  "id_norma": "294929",
+  "numero": "14535",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7021247/19440701",
+  "version": "Boletín Oficial del 01/07/1944, texto original del decreto-ley (facsímil)",
+  "archivo": "decreto-14535-1944/BO-1944-07-01-primera-aviso-7021247.pdf",
+  "sha256": "9d144dbcfbb7daba1cbd11c5ee61d8ceafbe401e770c54d523679ed7beba0572",
+  "articulos": [
+   {
+    "articulo": "7",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "El capital de la Caja se formará con las sumas que existan o se recauden por los siguientes conceptos:",
+     "a) Con los fondos acumulados por la Caja creada por imperio de la ley básica;",
+     "b) Con el descuento obligatorio mensual del 7½ % sobre el sueldo o remuneración, cualquiera sea su índole, de las personas mayores de 18 años comprendidas en el artículo 5.º de este Decreto-Ley, hasta un máximo de un mil pesos moneda nacional de sueldo o remuneración mensual;",
+     "c) Con la contribución obligatoria de los empleadores igual al 3½ % del sueldo o remuneración, cualquiera sea su índole, de cada una de las personas de su dependencia comprendidas en este Decreto-Ley, con la misma limitación establecida en el inciso anterior respecto a las remuneraciones superiores a Un mil pesos mensuales;",
+     "d) Con la contribución adicional obligatoria de los empleadores del 2½ % calculada en la misma forma que en el inciso anterior, destinada a cubrir el triple aporte correspondiente a los servicios prestados con anterioridad a la vigencia de la Ley 12.581, cuyo cómputo se solicite por el afiliado;",
+     "e) Con la contribución obligatoria del Estado igual al 5 % de los sueldos y remuneraciones, cualquiera sea su índole, de las personas comprendidas en este Decreto-Ley, considerando al efecto, que el máximo de aquéllos para su percepción es de Un mil pesos moneda nacional mensuales;",
+     "f) Con el ingreso de la contribución establecida en el artículo 8.º;",
+     "g) Con los intereses moratorios previstos en el artículo 102;",
+     "h) Con el producido de las multas en que incurrieran los empleadores, sean éstas cuales fueren, cuando no tengan ellas otro destino por ley;",
+     "i) Con las sumas que se le transfieran en virtud de lo dispuesto en el artículo 58.º;",
+     "j) Con las donaciones, subsidios o legados que se destinen a su fondo;",
+     "k) Con los intereses y beneficios provenientes de la colocación de los fondos de la Caja."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.argentina.gob.ar/normativa/nacional/decreto_ley-14535-1944-294929/texto → 404",
+   "https://servicios.infoleg.gob.ar/infolegInternet/anexos/290000-294999/294929/norma.htm → sin texto",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (14535/1944) → aviso 7021247 del 01/07/1944",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7021247/19440701 → PDF de 6 páginas"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:30656/44",
+  "id_norma": "295034",
+  "numero": "30656",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/11016624/19441127",
+  "version": "Boletín Oficial del 27/11/1944, texto original del decreto-ley (facsímil)",
+  "archivo": "decreto-30656-1944/BO-1944-11-27-primera-aviso-11016624.pdf",
+  "sha256": "01fc1427a39cbf271c81d26c61768446c17fdb038a485bfb3892f071062a9caa",
+  "articulos": [
+   {
+    "articulo": "25",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "A los efectos de costear el examen establecido por el artículo 8º de este decreto-ley, cada examinado deberá satisfacer un derecho anual de dos pesos moneda nacional, que percibirá el Instituto Nacional de Previsión Social de acuerdo a la reglamentación respectiva."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (30656/1944) → aviso 11016624 del 27/11/1944",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/11016624/19441127 → PDF de 2 páginas",
+   "servicios.infoleg.gob.ar → 502 o timeout"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:2091/1993",
+  "id_norma": "17727",
+  "numero": "2091",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7138234/19931018",
+  "version": "Boletín Oficial del 18/10/1993, texto original (facsímil)",
+  "archivo": "decreto-2091-1993/BO-1993-10-18-primera-aviso-7138234.pdf",
+  "sha256": "e5da2bc1e8d7776a9afb7f5070ddf32ac79ed5f8fca627e00816ab26e5abe31b",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvanse los párrafos 1, 2, 3 y 4 del artículo 27 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 36 del proyecto de Ley registrado bajo el número 24.241 donde dice: así como la recaudación de la Contribución Única de la Seguridad Social (CUSS), la que además de los conceptos que constituyen recursos del Régimen de Reparto, incluirá el aporte personal de los trabajadores, que se orientará al Régimen de Capitalización."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 36, incisos a), b), c), d) y e) del proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "4",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 36, penúltimo párrafo que dice: “En el ejercicio de sus atribuciones podrá recabar el auxilio de la fuerza pública, iniciar acciones judiciales, denunciar delitos y constituirse en parte querellante” del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "5",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvanse los incisos o), p) y q) del artículo 74 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "6",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el inciso g) del artículo 76 del Proyecto de Ley registrado bajo el número 24.241 en cuanto se refiere al inciso p) del artículo 74."
+    ]
+   },
+   {
+    "articulo": "7",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el párrafo 3° del artículo 125 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "8",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 163 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "9",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 164 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "10",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Obsérvase el artículo 189 del Proyecto de Ley registrado bajo el número 24.241."
+    ]
+   },
+   {
+    "articulo": "11",
+    "lectura": "OCR de la página 2 del aviso",
+    "texto": [
+     "Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/17727/norma.htm → «No se pudo acceder al archivo solicitado»",
+   "https://www.argentina.gob.ar/normativa/nacional/norma-17727/texto → 404",
+   "https://biblioteca.afip.gob.ar/dcp/DEC_C_002091_1993_10_13 → nodisponible",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (2091/1993) → aviso 7138234 del 18/10/1993",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7138234/19931018 → PDF de 2 páginas"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:176/86",
+  "numero": "176",
+  "ficha": {
+   "id": "BO-7097582",
+   "tipo_norma": "Decreto",
+   "numero_norma": "176/1986",
+   "fecha_sancion": "1986-02-06",
+   "fecha_boletin": "1986-02-11",
+   "titulo_resumido": "EXPORTACIONES - REGIMEN DE PROGRAMAS ESPECIALES DE EXPORTACION"
+  },
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7097582/19860211",
+  "version": "Boletín Oficial del 11/02/1986, texto original (facsímil)",
+  "archivo": "decreto-176-1986/BO-1986-02-11-primera-aviso-7097582.pdf",
+  "sha256": "87e3d7e63798226d4e4a484a9cf56987f262654262835e84f614e7e1029c63f0",
+  "articulos": [
+   {
+    "articulo": "10",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "En virtud del presente régimen podrán instrumentarse las siguientes medidas promocionales:",
+     "a) sobre la base de lo establecido en el Artículo 16 de la Ley Nº 23.101, otorgamiento de un beneficio de hasta el quince por ciento (15%) sobre el valor FOB correspondiente al incremento de las exportaciones previstas en el Programa,",
+     "b) beneficio adicional al expresado en el inciso a), de hasta el cinco por ciento (5%) sobre el incremento comprometido de las exportaciones, cuando se trate de un nuevo mercado o el recupero de un mercado perdido, y",
+     "c) prefinanciación por Programa a ser instrumentado por circular del Banco Central de la República Argentina.",
+     "Las medidas previstas en los incisos a) y b) del presente Artículo serán instrumentadas a través de un “Certificado de Promoción Especial de Exportación”, que emitirá la Secretaría de Industria y Comercio Exterior."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "Catálogo de Infoleg al corte → sin ficha del Decreto 176/1986",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (176/1986) → aviso 7097582 del 11/02/1986 (Decreto 176/1986)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7097582/19860211 → PDF de 2 páginas; «DECRETO Nº 176, Bs. As., 6/2/86»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:16576",
+  "id_norma": "300094",
+  "numero": "16576",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19641119",
+  "version": "Boletín Oficial del 19/11/1964, texto original (facsímil)",
+  "archivo": "ley-16576/boletin-oficial_primera_19641119.pdf",
+  "sha256": "8af21ba224bb8a984b55bf8d30ca72b2bf02236154e60915567291b60151dc64",
+  "articulos": [
+   {
+    "articulo": "7",
+    "lectura": "imagen de la página 1, cotejada con la capa de texto y con OCR",
+    "texto": [
+     "Los infractores a las disposiciones de esta ley serán sancionados con multas de quinientos pesos ($ 500) a cinco mil pesos (pesos 5.000) por cada persona o infracción. En casos de reincidencia, la multa podrá elevarse hasta la suma de diez mil pesos ($ 10.000)."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_016576_1964_10_29 → página de error de ARCA",
+   "https://www.boletinoficial.gob.ar/seccion/primera/19641119 + POST /pdf/download_section → PDF de 16 páginas; «LEY Nº 16.576», «Registrada bajo el Nº 16.576», artículo 7 en la página 1"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:16882",
+  "id_norma": "46494",
+  "numero": "16882",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19660614",
+  "version": "Boletín Oficial del 14/06/1966, texto original (facsímil)",
+  "archivo": "ley-16882/boletin-oficial_primera_19660614.pdf",
+  "sha256": "634f447f374f0977c6396a1739e323ae0d97f8651fbc2dd74145444e56cb6a73",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 1, cotejada con OCR; se transcriben las fuentes 1 a 9",
+    "texto": [
+     "Créase un fondo denominado \"Complejo El Chocón - Cerros Colorados\", con cuyos recursos Agua y Energía Eléctrica financiará la totalidad de las inversiones en moneda nacional necesaria para la ejecución de las referidas obras y reintegrará los adelantos a que se refiere el artículo 3º. El fondo se integrará con los importes provenientes de las siguientes fuentes:",
+     "1. Un recargo por kwh, establecido sobre el precio de venta de la electricidad, de un 2 % de la tarifa vigente en cada período y en cada zona, aplicada al consumidor final;",
+     "2. Un recargo del 3 % sobre el petróleo crudo que se elabore en el país, aplicado sobre los valores fijados por la Secretaría de Energía y Combustibles para los crudos nacionales y el valor CIF para los importados;",
+     "3. Asignaciones anuales del \"Fondo Nacional de la Energía Eléctrica\" no superiores al 20 % de lo recaudado para cada año;",
+     "4. Asignaciones anuales que fije el Poder Ejecutivo de los sobrantes brutos de explotación de los servicios a cargo de Agua y Energía Eléctrica, las cuales no excederán del 6 % de la tarifa media de Agua y Energía Eléctrica, excluida la venta en block a las provincias;",
+     "5. Los recursos provenientes de la emisión de obligaciones de que trata el artículo 5º;",
+     "6. Las sumas que el Poder Ejecutivo convendrá para ser aportadas por las provincias y municipios comprendidos en la Región del Comahue;",
+     "7. Los préstamos de instituciones bancarias y de organizaciones de crédito públicas y privadas;",
+     "8. Los créditos adicionales de los proveedores de maquinarias y demás elementos de importación, para ser invertidos en obras civiles;",
+     "9. Los créditos de los proveedores locales y de aquellos a quienes el régimen bancario nacional haya otorgado préstamos para posibilitar la fabricación de elementos en el país; [...]"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19660614 + POST /pdf/download_section → PDF de 64 páginas; «LEY Nº 16.882, Sancionada: mayo 19 de 1966», artículo 2 en la página 1",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_016882_1966_05_19 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:18062",
+  "id_norma": "301072",
+  "numero": "18062",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19690128",
+  "version": "Boletín Oficial del 28/01/1969, texto original (facsímil)",
+  "archivo": "ley-18062/boletin-oficial_primera_19690128.pdf",
+  "sha256": "3c055212534f133e75ddad19cd5dcfebec9e56327f0fd973f7be35454eeba160",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Créase una Cuenta Especial denominada \"Secretaría de Estado de Trabajo — Registro Nacional de la Industria de la Construcción\", con fondos provenientes de los aranceles a que se refiere el artículo 9º \"in fine\" de la Ley 17.258 y el artículo 4º del Decreto número 5.905/67, y de los que establezca el Registro Nacional."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19690128 + POST /pdf/download_section → PDF de 32 páginas; «LEY Nº 18.062, Buenos Aires, 16 de enero de 1969», artículo 2 en la página 1",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_018062_1969_01_16 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:18299",
+  "id_norma": "28189",
+  "numero": "18299",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19690808",
+  "version": "Boletín Oficial del 08/08/1969, texto original (facsímil)",
+  "archivo": "ley-18299/boletin-oficial_primera_19690808.pdf",
+  "sha256": "9cb127d71a7afb1f4e246b5971e7ac9dff981adc912934d6edb2de541204f231",
+  "articulos": [
+   {
+    "articulo": "4",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "La Administración del Instituto estará a cargo de un Consejo de Administración, el que será integrado por: un (1) Presidente, seis (6) Vocales en representación de las asociaciones del personal de la industria del vidrio y sus actividades afines, cinco (5) de los cuales provendrán del Sindicato Obrero y uno (1) por el Sindicato de Empleados, y dos (2) Vocales en representación de los empleadores que serán propuestos por entidades suficientemente representativas de la industria del vidrio y afines. El Presidente será designado por el Poder Ejecutivo a propuesta del Consejo de Administración, y los representantes sindicales, por las asociaciones profesionales con personería gremial de trabajadores de la industria del vidrio y sus actividades afines. Los vocales podrán ser reemplazados por sus representados, en cuyo caso el nuevo vocal ejercerá su mandato hasta la finalización del período que le correspondía al sustituido."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19690808 + POST /pdf/download_section → PDF de 16 páginas; «LEY Nº 18.299, Buenos Aires, 30 de julio de 1969», artículo 4 en la página 1; un primer intento devolvió la edición del día tras un 429 y se descartó",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_018299_1969_07_30 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:18499",
+  "id_norma": "301421",
+  "numero": "18499",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19700107",
+  "version": "Boletín Oficial del 07/01/1970, texto original (facsímil)",
+  "archivo": "ley-18499/boletin-oficial_primera_19700107.pdf",
+  "sha256": "50de9ec20eb3f7b416e462056ebf0f0f9491794cd1fbe1ea26e087e0b6242cea",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 3, cotejada con OCR; el encabezado impreso se lee «19.499»; la fecha 24/12/69, la edición del 7/1/1970 y el contenido coinciden con la ficha 301421",
+    "texto": [
+     "Las resoluciones que en materia previsional dicte el Intendente Municipal de la Ciudad de Buenos Aires como consecuencia de recursos interpuestos contra decisiones del Instituto Municipal de Previsión Social, serán apelables ante la Cámara Nacional de Apelaciones del Trabajo de la Capital Federal, en los plazos y con los alcances establecidos en el artículo 14 de la Ley 14.236."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 3, cotejada con OCR",
+    "texto": [
+     "Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19700107 + POST /pdf/download_section → PDF de 8 páginas; ley del 24/12/69 en la página 3, sección Municipalidad de la Ciudad de Buenos Aires; el sumario y el encabezado imprimen «19.499», número que corresponde a 1972; la ficha 301421 de Infoleg fija la sanción el 24/12/1969 y la publicación el 7/1/1970",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_018499_1969_12_24 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:19929",
+  "id_norma": "263460",
+  "numero": "19929",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19721113",
+  "version": "Boletín Oficial del 13/11/1972, texto original (facsímil)",
+  "archivo": "ley-19929/boletin-oficial_primera_19721113.pdf",
+  "sha256": "12718c0293800f3f899abccde9c6a6cf54676b2393d7628a73a2b0a453ffd480",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 3, cotejada con OCR",
+    "texto": [
+     "El Fondo Nacional de la Vivienda se integrará con:",
+     "a) Los recursos que a tal fin han destinado las Leyes 19.876 y 19.986;",
+     "b) Los recursos provenientes de donaciones y legados que efectúen las personas físicas o jurídicas, privadas o públicas, nacionales, provinciales o municipales en favor del Fondo;",
+     "c) Los recursos provenientes de cualquier régimen de aportes que se dicte en el futuro;",
+     "d) Los recursos provenientes de sanciones económicas o convenios resarcitorios que se apliquen o se celebren con las personas comprendidas en el régimen de la presente ley;",
+     "e) Los recursos provenientes de la recuperación de las inversiones efectuadas, sus intereses y reajustes;",
+     "f) Un aporte del 2,5 % sobre las remuneraciones a cargo del empleador;"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19721113 + POST /pdf/download_section → PDF de 16 páginas; «LEY Nº 19.929, Bs. As., 3/11/72», artículo 2 en la página 3",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_019929_1972_11_03 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:20132",
+  "id_norma": "302582",
+  "numero": "20132",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19730207",
+  "version": "Boletín Oficial del 07/02/1973, texto original (facsímil)",
+  "archivo": "ley-20132/boletin-oficial_primera_19730207.pdf",
+  "sha256": "a65e82e2bc735d4bc71bdd849db956f31358eb51278e0e2445abbd4b681be908",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 7, cotejada con OCR",
+    "texto": [
+     "Agrégase como segundo párrafo del Artículo 44 de la Ley número 19.800, el siguiente:",
+     "La aplicación, percepción y fiscalización del sobreprecio y adicionales establecidos, se regirá por las disposiciones de la Ley 11.683 (t. o. en 1968 y sus modificaciones), a cuyo efecto las facultades y poderes que le acuerda dicho ordenamiento a la Dirección General Impositiva, deberán entenderse como referidas al órgano de aplicación de la presente ley."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 7, cotejada con OCR",
+    "texto": [
+     "Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19730207 + POST /pdf/download_section → PDF de 32 páginas; «LEY Nº 20.132, Bs. As., 31/1/73» en la página 7, después del mensaje de elevación",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_020132_1973_01_31 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:21807",
+  "id_norma": "94051",
+  "numero": "21807",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19780605",
+  "version": "Boletín Oficial del 05/06/1978, texto original (facsímil)",
+  "archivo": "ley-21807/boletin-oficial_primera_19780605.pdf",
+  "sha256": "d373dc0b061830ac4ff20a78aa2a8181f2d378fd7be5e658e2dd678e80859ba7",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "Sustitúyese el inciso f) del artículo 5º —Capítulo I— Sección IV de la Ley Nº 17.671, por el siguiente:",
+     "f) Proponer al Ministerio de Defensa las tasas para el cobro de los servicios que preste el organismo."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "Sustitúyese el artículo 29 - Capítulo IX - Sección I de la Ley Nº 17.671, por el siguiente:",
+     "Artículo 29. — El Registro Nacional de las Personas percibirá por la expedición de documentos, certificados, testimonios, reproducciones, etcétera, las tasas que correspondan.",
+     "Las recaudaciones que se obtengan por tales conceptos integrarán el fondo acumulativo de recursos propios del organismo, los que se destinarán a satisfacer necesidades planificadas del mismo y a abonar los distintos servicios que presten las oficinas seccionales o aquellas que cumplan funciones como tales. A tal fin el Registro Nacional de las Personas celebrará los acuerdos necesarios para establecer y abonar los servicios que prestarán dichas oficinas.",
+     "El Registro Nacional de las Personas propondrá al Ministerio de Defensa, para su resolución, la actualización de las tasas vigentes así como la inclusión o eliminación de determinados conceptos."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19780605 + POST /pdf/download_section → PDF de 24 páginas; «LEY Nº 21.807», artículos 1 a 3 en la página 2",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_021807_1978_05_17 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:22262",
+  "id_norma": "32636",
+  "numero": "22262",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19800806",
+  "version": "Boletín Oficial del 06/08/1980, texto original (facsímil)",
+  "archivo": "ley-22262/boletin-oficial_primera_19800806.pdf",
+  "sha256": "88ab13a045e8053c4d653a46dcd264712009dd209ff458e464397ccb56f3c284",
+  "articulos": [
+   {
+    "articulo": "5",
+    "lectura": "imagen de la página 3, cotejada con OCR; el texto sigue en la columna siguiente",
+    "texto": [
+     "Quedan excluidos del artículo 1º los actos y conductas que se atengan a normas generales o particulares o a disposiciones administrativas dictadas en virtud de aquéllas."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19800806 + POST /pdf/download_section → PDF de 16 páginas; «LEY Nº 22.262», Ley de Defensa de la Competencia, artículo 5 en la página 3",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_022262_1980_08_01 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:23808",
+  "id_norma": "209",
+  "numero": "23808",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19900917",
+  "version": "Boletín Oficial del 17/09/1990, texto original (facsímil)",
+  "archivo": "ley-23808/boletin-oficial_primera_19900917.pdf",
+  "sha256": "f4e59a053593d2dcd8f64510fe34146dbdf5297d6eae4b0aa1ce229df07b11cd",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Incorpórase como inciso f), del artículo 6º de la Ley de facto 22.248, el siguiente texto:",
+     "f) Al trabajador ocupado en tareas de cosecha y/o empaque de frutas, el que se regirá por el régimen de contrato de trabajo aprobado por Ley 20.744."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 1 para el comienzo; el final sale del OCR",
+    "texto": [
+     "Sustitúyese el artículo 77 de la Ley de facto 22.248 por el siguiente:",
+     "Artículo 77. — El presente título se aplicará al contrato de trabajo agrario celebrado por necesidades de la explotación de carácter cíclico o estacional, o por procesos temporales propios de la actividad pecuaria, forestal o de las restantes actividades reguladas por esta ley, así como las que se realizaren en ferias y remates de hacienda. Sus disposiciones también alcanzarán al trabajador contratado para la realización de tareas ocasionales accidentales o supletorias."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19900917 + POST /pdf/download_section → PDF de 16 páginas tras varios 429; «Ley Nº 23.808, Sancionada: Agosto 22 de 1990», artículos 1 a 4 en la página 1",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_023808_1990_08_22 → página de error de ARCA"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:24638",
+  "id_norma": "36885",
+  "numero": "24638",
+  "url": "https://www.boletinoficial.gob.ar/seccion/primera/19960513",
+  "version": "Boletín Oficial del 13/05/1996, texto original (facsímil)",
+  "archivo": "ley-24638/boletin-oficial_primera_19960513.pdf",
+  "sha256": "f42f27331eb038f4f8f99938c2ccba250ada32d06dd3084c9c537ee9b1be80c4",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Declárase de interés nacional, cultural, educativo y legislativo, la Realización de la VIII Asamblea del Consejo Mundial de Pueblos Indígenas a realizarse durante el transcurso del año 1997 en la República Argentina."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "El Poder Ejecutivo, por intermedio del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto promocionará por intermedio de las representaciones argentinas en el exterior dicha asamblea y por intermedio del Ministerio del Interior comunicará a los gobiernos provinciales y municipios de la Nación la ley nacional adoptada por el Congreso Nacional; asimismo los invitará a adoptar normas similares en sus jurisdicciones."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Comuníquese al Poder Ejecutivo Nacional."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/seccion/primera/19960513 + POST /pdf/download_section → PDF de 40 páginas tras un 429; «Ley 24.638, Sancionada: Abril 17 de 1996, Promulgada de Hecho: Mayo 9 de 1996»; la ley tiene 3 artículos y termina con la fórmula de comunicación",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_024638_1996_04_17 → página de error de ARCA",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_025064_1998_12_07 → art. 38 de la Ley 25.064 y considerandos del Decreto 1507/98, que nombran el artículo 35 de la Ley 24.938",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_024938_1997_12_18 → art. 35 de la Ley 24.938: cupo de la Ley 22.317 y párrafo agregado a su artículo 4"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1109/2000",
+  "id_norma": "65189",
+  "numero": "1109",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7210177/20001130",
+  "version": "Boletín Oficial del 30/11/2000, texto original (facsímil)",
+  "archivo": "decreto-1109-2000/BO-2000-11-30-primera-aviso-7210177.pdf",
+  "sha256": "017f861ff2ce5f2711274df401e5db8690861c6ca270cbeedb8ecf7174dfcd5a",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "capa de texto del PDF, página 13 de la edición",
+    "texto": [
+     "Derógase el Decreto Nro. 26 del 10 de enero de 1997 y su modificatorio 940 del 15 de setiembre de 1997."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "capa de texto del PDF",
+    "texto": [
+     "Modifícase el Anexo I —Organigrama— del Decreto N° 402 del 12 de mayo de 2000, en la parte correspondiente a los organismos desconcentrados, de conformidad con el detalle obrante en la planilla que como Anexo I integra el presente Decreto."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "capa de texto del PDF",
+    "texto": [
+     "El Instituto Nacionalizado por el Decreto derogado por el artículo 1°, pasará al régimen y denominación previa al de su constitución como Instituto Nacional, estableciéndose el plazo hasta el 30 de diciembre de 2000 para adoptar las modificaciones organizativas correspondientes, vencido el cual perderá su carácter de Instituto Nacional."
+    ]
+   },
+   {
+    "articulo": "4",
+    "lectura": "capa de texto del PDF",
+    "texto": [
+     "Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1109/2000) → aviso 7210177 del 30/11/2000",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7210177/20001130 → PDF de 1 página; «Decreto 1109/2000, Bs. As., 27/11/2000»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1301/73",
+  "id_norma": "94008",
+  "numero": "1301",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7058165/19730924",
+  "version": "Boletín Oficial del 24/09/1973, texto original (facsímil)",
+  "archivo": "decreto-1301-1973/BO-1973-09-24-primera-aviso-7058165.pdf",
+  "sha256": "fc6523fc75bda237ad42166fe9a2afffb8fa525a3f5983a49f7bf6747bb47e1a",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "La etapa de actualización de datos dispuesta en el inciso b) del artículo 10 del Decreto-Ley Nº 17.671/68 se llevará a cabo al cumplir la persona los dieciséis años de edad."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "La disposición precedente se aplicará a partir del 1º de enero de 1974."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "Suprímese la actualización prevista en el inciso a) del citado artículo."
+    ]
+   },
+   {
+    "articulo": "4",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "Comuníquese, publíquese, dése a la Dirección Nacional del Registro Oficial y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1301/1973) → aviso 7058165 del 24/09/1973",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7058165/19730924 → PDF de 1 página sin capa de texto; «DECRETO Nº 1.301, Bs. As., 18/9/73», Potencial Humano Nacional"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1919/92",
+  "id_norma": "10431",
+  "numero": "1919",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7130993/19921021",
+  "version": "Boletín Oficial del 21/10/1992, texto original (facsímil)",
+  "archivo": "decreto-1919-1992/BO-1992-10-21-primera-aviso-7130993.pdf",
+  "sha256": "5dc87e1d5040b3c7cfee269ec129ce7af09774c345da8996231d5b20f00e351c",
+  "completo": true,
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "Decláranse remitidas las deudas que el INSTITUTO NACIONAL DE REASEGUROS SOCIEDAD DEL ESTADO (INdeR) - (en liquidación), tuviere pendientes con la DIRECCION GENERAL IMPOSITIVA, por sus obligaciones fiscales devengadas hasta el 31 de marzo de 1992."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "Considéranse compensados con la remisión dispuesta en el artículo anterior, los montos que la DIRECCION GENERAL IMPOSITIVA pudiere adeudar al INSTITUTO NACIONAL DE REASEGUROS SOCIEDAD DEL ESTADO (INdeR) - (en liquidación), originados en devoluciones o recursos de repetición de impuestos, a los que este último tuviere derecho."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "imagen de la página, cotejada con OCR",
+    "texto": [
+     "Exímese al INSTITUTO NACIONAL DE REASEGUROS SOCIEDAD DEL ESTADO (INdeR) - (en liquidación), a partir del 31 de marzo de 1992, de todos los tributos cuya aplicación, percepción y fiscalización tenga a su cargo la DIRECCION GENERAL IMPOSITIVA, incluidos los comprendidos en la Ley de Impuestos Internos, texto ordenado en 1979 y sus modificaciones."
+    ]
+   },
+   {
+    "articulo": "4",
+    "lectura": "OCR de la página",
+    "texto": [
+     "Las disposiciones del presente decreto entrarán en vigencia el día de su publicación en el Boletín Oficial."
+    ]
+   },
+   {
+    "articulo": "5",
+    "lectura": "OCR de la página",
+    "texto": [
+     "Comuníquese, publíquese, dése a la DIRECCION NACIONAL DEL REGISTRO OFICIAL y archívese."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1919/1992) → aviso 7130993 del 21/10/1992",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7130993/19921021 → PDF de 1 página sin capa de texto; «Decreto 1919/92, Bs. As., 19/10/92», Instituto Nacional de Reaseguros"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:2043/1980",
+  "id_norma": "33111",
+  "numero": "2043",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7082429/19801009",
+  "version": "Boletín Oficial del 09/10/1980, texto original (facsímil)",
+  "archivo": "decreto-2043-1980/BO-1980-10-09-primera-aviso-7082429.pdf",
+  "sha256": "c952735b2c413e914adc531c2ca45bbcb39c639c0477ef727997e4e07b0c737b",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 1, cotejada con OCR",
+    "texto": [
+     "Apruébanse las normas reglamentarias del artículo 47 del Régimen Jurídico Básico de la Función Pública aprobado por la Ley Nº 22.140, que como anexo forman parte del presente Decreto."
+    ]
+   },
+   {
+    "articulo": "14",
+    "zona": "ANEXO I",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "Los agentes que al término del lapso de disponibilidad no hubieren sido reubicados, serán dados de baja por el organismo del cual dependan y percibirán por cada año o fracción no inferior a seis (6) meses de antigüedad de servicios, una indemnización con arreglo a la siguiente escala acumulativa:",
+     "a) Más de un (1) año y hasta diez (10) años, el cien por ciento (100 por ciento) de la asignación mensual de la categoría o su equivalente cuando la misma tenga otra denominación.",
+     "b) Por los servicios que excedan los diez (10) años y hasta veinte (20) años, el setenta y cinco por ciento (75 %) de la asignación mensual de la categoría o su equivalente cuando la misma tenga otra denominación.",
+     "c) Por los servicios que excedan los veinte (20) años, el cincuenta por ciento (50 %) de la asignación mensual de la categoría o su equivalente cuando la misma tenga otra denominación.",
+     "A los efectos de la determinación de la antigüedad sujeta a indemnización se computarán los servicios prestados hasta el momento de su pase a disponibilidad en organismos del Estado Nacional, Provincial y Municipal, excluidos aquellos que hayan generado con anterioridad un beneficio de pasividad o indemnización por prescindibilidad, despido o similar.",
+     "Esta indemnización excluye toda otra que pudiere corresponder por baja y se abonará en una sola vez dentro de los treinta (30) días corridos subsiguientes a la fecha de cese, salvo el caso de agentes sumariados, en el cual el pago quedará condicionado a la resolución de las actuaciones."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (2043/1980) → aviso 7082429 del 09/10/1980",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7082429/19801009 → PDF de 2 páginas; «DECRETO Nº 2.043, Bs. As., 23/9/80»; el artículo 1 aprueba las normas del Anexo I; el artículo 14 del Anexo I está en la página 2; la cita lo fecha el 22 de setiembre, y el decreto y la ficha 33111 dicen 23"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:2089/92",
+  "id_norma": "10619",
+  "numero": "2089",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7131531/19921120",
+  "version": "Boletín Oficial del 20/11/1992, texto original (facsímil)",
+  "archivo": "decreto-2089-1992/BO-1992-11-20-primera-aviso-7131531.pdf",
+  "sha256": "ed4ec537572fd1e103500f6a4d53f5828c39c53e78d4e82a21a903eb92e66762",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "En la Jurisdicción 30 - MINISTERIO DEL INTERIOR funcionará la cuenta especial \"FONDO PARTIDARIO PERMANENTE\", con el siguiente régimen:",
+     "a) Se acreditará con el ingreso de:",
+     "I Las contribuciones que prevea la Ley de presupuesto general de la ADMINISTRACION NACIONAL para los fines que determina el art. 46 de la Ley Nro. 23.298 (Orgánica de los Partidos Políticos).",
+     "II Las multas a que se refiere el artículo 43 del mencionado cuerpo legal.",
+     "III El producto de las liquidaciones de los bienes que pertenecieran a los partidos políticos extinguidos, en el caso previsto por el art. 54 de la citada ley.",
+     "IV Los legados y donaciones que se efectúen con ese destino al Estado Nacional.",
+     "V Los reintegros que efectúen los partidos políticos, confederaciones y alianzas.",
+     "b) Se debitará con el pago de:",
+     "I Los aportes a los partidos, confederaciones y alianzas.",
+     "II Los servicios que constituyen franquicias permanentes o transitorias a favor de los partidos, confederaciones y alianzas.",
+     "c) La cuenta especial será administrada directamente por el MINISTERIO DEL INTERIOR con la obligación de comunicar mensualmente a la CONTADURIA GENERAL DE LA NACION, el movimiento que se registre."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (2089/1992) → aviso 7131531 del 20/11/1992",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7131531/19921120 → PDF de 2 páginas sin capa de texto; «Decreto 2089/92, Bs. As., 16/11/92», «Modifícase el Régimen del Fondo Partidario Permanente»; artículo 1 en la página 2"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:360/1995",
+  "id_norma": "15626",
+  "numero": "360",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7149730/19950322",
+  "version": "Boletín Oficial del 22/03/1995, texto original (facsímil)",
+  "archivo": "decreto-360-1995/BO-1995-03-22-primera-aviso-7149730.pdf",
+  "sha256": "3b896e6e9e2a5ee5210f5bc0f482fe7825f4b98bcc1b7a2267d8c26f07f8a85c",
+  "articulos": [
+   {
+    "articulo": "8",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "Para la determinación de la base de cálculo y pago de la tasa prevista por el artículo 6º, apartado IV, de la Ley Nº 11.672 Complementaria Permanente de Presupuesto (T. O. 1994), se entenderá por cuota comercial a la sumatoria de la cuota pura o alícuota y la carga o gasto administrativo que la entidad tuviere autorizado.",
+     "En los casos en que por la normativa legal o contractual aplicable no correspondiere la percepción de dicho gasto o carga, se considerará cuota comercial al monto de la cuota pura."
+    ]
+   },
+   {
+    "articulo": "9",
+    "lectura": "imagen de la página 2 para el comienzo; el resto sale del OCR",
+    "texto": [
+     "Dentro de los CINCO (5) días de vencido el plazo para el pago de la tasa a que se refiere el artículo anterior, la entidad obligada deberá presentar a la INSPECCION GENERAL DE JUSTICIA una declaración jurada que consigne el monto de las cuotas comerciales recaudadas en el trimestre a que correspondiere el pago y el comprobante de dicho pago. Este deberá efectuarse en la cuenta Nº 1414/50 de la INSPECCION GENERAL DE JUSTICIA en el BANCO DE LA NACION ARGENTINA, o en aquella que la sustituyere.",
+     "A las entidades que no cumplieren con lo dispuesto en el párrafo precedente o que hubieren liquidado y abonado la tasa por importes inferiores a los que procederían por aplicación del artículo 8º, en tanto no regularicen su situación, no les serán autorizadas la iniciación de nuevos trámites de aprobación de bases técnicas, planes o contratos, o modificación de las existentes, aprobación de convenios de provisión de bienes, sus prórrogas o modificaciones, ni la aprobación de la transferencia total o parcial de carteras contractuales; los trámites que se hallaren en curso quedarán paralizados."
+    ]
+   },
+   {
+    "articulo": "12",
+    "lectura": "imagen de la página 2, cotejada con OCR",
+    "texto": [
+     "El incumplimiento de las disposiciones de este decreto y de las que se dictaren en su consecuencia, hará pasible a las infractoras de las sanciones previstas en los artículos 302 de la Ley Nº 19.550 (T. O. 1984) y 14 de la Ley Nº 22.315.",
+     "La sanción de multa por omisión o mora en el pago de las tasas, se hará extensiva a los administradores y síndicos de las respectivas sociedades, salvo que acreditaren en forma fehaciente haber procurado las medidas necesarias para el correcto cumplimiento de las obligaciones tributarias."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (360/1995) → aviso 7149730 del 22/03/1995",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7149730/19950322 → PDF de 2 páginas sin capa de texto; «Decreto 360/95, Bs. As., 14/3/95», tasas y multas de la Inspección General de Justicia; artículos 8 a 12 en la página 2"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:20631",
+  "numero": "20631",
+  "id_norma": "62459",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7075475/19780113",
+  "version": "Boletín Oficial del 13/01/1978, texto ordenado en 1977 (Decreto 3984/77, Anexo II)",
+  "archivo": "ley-20631-to-1977/BO-1978-01-13-primera-aviso-7075475.pdf",
+  "sha256": "15e57dc9a8f5f6c906680736a0da7e96d93dd56fd25d80461a3fbe3034165080",
+  "articulos": [
+   {
+    "articulo": "16",
+    "lectura": "imagen de la página 4 del PDF (página 6 del Boletín), recorte ampliado",
+    "texto": [
+     "El impuesto resultante por aplicación de lo dispuesto en los artículos 7° a 13 se liquidará y abonará —sobre la base de declaración jurada efectuada en formulario oficial— por ejercicio comercial si se llevan anotaciones y se practican balances comerciales anuales, y por año calendario cuando no se den las citadas circunstancias. En el caso de importaciones definitivas, el impuesto se liquidará y abonará juntamente con la liquidación y pago de los derechos de importación.",
+     "La Dirección General Impositiva podrá exigir el ingreso de importes a cuenta del impuesto que se deba ingresar por el período fiscal, los que se determinarán sobre la base de las compras y ventas realizadas en el mismo, atendiendo, en su caso, los plazos medios usuales de cobranza."
+    ]
+   },
+   {
+    "articulo": "19",
+    "lectura": "imagen de la página 4 del PDF (página 6 del Boletín), recorte ampliado",
+    "texto": [
+     "Los responsables inscriptos que efectúen ventas, locaciones o prestaciones de servicios gravadas a otros responsables inscriptos, deberán discriminar en la factura o documento equivalente el gravamen que recae sobre la operación, el cual se calculará aplicando sobre el precio neto indicado en el artículo 6° la alícuota correspondiente.",
+     "En estos casos se deberá dejar constancia en la factura o documento equivalente de los respectivos números de inscripción de los responsables intervinientes en la operación."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "Catálogo de Infoleg al corte → ficha 62459 (Ley 20.631) sin texto; ficha 196204 (Decreto 3984/1977, textos ordenados 1977, BO 13/01/1978)",
+   "https://biblioteca.afip.gob.ar/dcp/TOR_C_020631_1977_12_29 → ficha sin texto",
+   "https://www.argentina.gob.ar/normativa/nacional/196204/texto → 404",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (3984/1977) → avisos 7075475 (13/01/1978) y 7076120 (fe de erratas, 04/04/1978)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7075475/19780113 → PDF de 21 páginas; art. 2 del Decreto 3984/77: Anexo II, «Impuesto al valor agregado (Texto ordenado en 1977)»",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7076120/19780404 → externos/ley-20631-to-1977/BO-1978-04-04-primera-aviso-7076120.pdf, sha256 a809e643d0e5731962aa397562b9bc8a541e778a8bb04e8105cd7b036873dcc2; la fe de erratas corrige solo el Anexo V"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:12143",
+  "numero": "12143",
+  "id_norma": "194184",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/10925817/19470904",
+  "version": "Boletín Oficial del 04/09/1947, texto ordenado en 1947 (Decreto 24.727/47)",
+  "archivo": "ley-12143-to-1947/BO-1947-09-04-primera-aviso-10925817.pdf",
+  "sha256": "9a441ae60a27ae0ad55aad1c551c0932552fad483c31fdc467d34e2206de10b7",
+  "articulos": [
+   {
+    "articulo": "6",
+    "lectura": "imagen de la página 1, columnas 3 y 4, recortes ampliados; se transcriben el encabezado y el inciso a)",
+    "texto": [
+     "(Ley 12.143, artículo 5° y Decreto N° 24.671/45, artículo 4°, ratificado por Ley 12.922). Son responsables directos del ingreso del impuesto:",
+     "a) Los productores e industriales nacionales por el impuesto correspondiente a las ventas de frutos, productos o mercaderías de su propia producción, elaboración, fabricación o manufactura, en todos los casos en que, aportando la materia prima principal, ejecuten trabajos por cuenta propia o de terceros, así como, también en los casos en que éstos los ejecuten por cuenta de aquéllos.",
+     "Se entiende por mercaderías de su propia producción, elaboración, fabricación o manufactura, todas aquellas que son vendidas en un estado distinto al de su adquisición."
+    ]
+   },
+   {
+    "articulo": "10",
+    "lectura": "imagen de la página 2, columna 1, recortes ampliados; se transcriben el encabezado y los incisos a) y b)",
+    "texto": [
+     "(Ley 12.143, artículo 9°; Ley 12.345, artículo 46 y Decreto 24.671/45, artículo 6°, ratificado por Ley 12.922). Quedan eximidas del impuesto:",
+     "a) Las ventas en el mercado interno de las siguientes mercaderías de producción nacional: ganados, aves y huevos; carne fresca; frutos del país; leña, carbón vegetal, carbonilla y tierra de carbón vegetal; tabacos, cigarros y cigarrillos; cereales y oleaginosos; hortalizas, legumbres y frutas frescas; semillas y bulbos; harina de trigo y de maíz; fideos, afrecho y afrechillo; pan, galleta común y productos similares de panadería; azúcar de caña y de remolacha; vinos genuinos; cerveza genuina elaborada con malta nacional y lúpulo; alcohol desnaturalizado para combustibles; productos frescos de la pesca; jabones, dentífricos, sueros y vacunas; ladrillos, cal, arena; sal fina y sal gruesa; hielo común; leche fresca o pasteurizada, crema, manteca y queso; productos de granja elaborados dentro de un régimen de trabajo familiar y en general, los productos de la ganadería y de la agricultura en tanto no hayan sufrido elaboración o tratamiento no indispensable para su conservación en estado natural o acondicionamiento y la manutención preparada para animales;",
+     "b) Las ventas de carbón mineral nacional o importado;"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "Catálogo de Infoleg al corte → ficha 194184 (Ley 12.143) sin texto; sin ficha del Decreto 24.727/47",
+   "https://biblioteca.afip.gob.ar/dcp/TOR_C_012143_1947_04_16 → nodisponible.aspx",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_012143_1934_12_28 → nodisponible.aspx",
+   "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=2&id=194184 → 7 normas vinculadas; no figura el Decreto 24.727/47",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (texto «ventas», 1947-1948) → aviso 10925817 (Decreto 24727/1947)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/10925817/19470904 → PDF de 2 páginas; art. 1 del decreto: «LEY Nº 12.143 ... TEXTO ORDENADO EN 1947»; firma del 20 de agosto de 1947"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:4104/43",
+  "numero": "4104",
+  "id_norma": "294759",
+  "criterio": "cierre de citas, copia local del texto oficial de Infoleg",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/290000-294999/294759/texact.htm",
+  "version": "Infoleg, texto actualizado (copia local del 8/12/2026)",
+  "archivo": "decreto-4103-4104-1943/infoleg-294759-texact.htm",
+  "sha256": "307eec70d71fccc1c215ad94fd9eaf774fd6b8bbb4d59195fb8d6a9d74e690cb",
+  "alias_por_decision": [
+   "AR:nacional:Decreto:4103/43"
+  ],
+  "articulos": [
+   {
+    "articulo": "14",
+    "lectura": "texto HTML de Infoleg, cotejado con el art. 3 del Decreto 17.631/45 (Boletín Oficial del 04/09/1945, pág. 7)",
+    "texto": [
+     "A los fines de la organización y mantenimiento de la defensa antiaérea territorial, créase el \"Fondo para la Defensa Antiaérea Territorial\" bajo la dependencia del Ministerio de Guerra (Comando de Defensa Antiaérea del Interior) organismo que atenderá los gastos que demanden las medidas, previsiones y adquisiciones de materiales, equipos y armamentos antiaéreos, a los efectos de la defensa antiaérea territorial.",
+     "El saldo que resultare al terminar un ejercicio pasará al siguiente."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=294759 → externos/decreto-4103-4104-1943/infoleg-294759-ficha.html, sha256 9e0507de56e001bdbbb0d21c65a204f3bf963705bddf03f10df14c2784397298; «Decreto/Ley 4104/1943», «RATIFICADO POR LEY 12913 BO 3/6/47»",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7027950/19450904 → externos/decreto-4103-4104-1943/BO-1945-09-04-primera-aviso-7027950.pdf, sha256 0a6b5583a2147f77f23f06dd0e4422ce2c7a68bec3fd8918c98c01996562edbb; Decreto 17.631/45: «Decreto N.° 4.104 de fecha 30 de Julio de 1943, inserto en B. M. R. N.° 2.020»; art. 3 reemplaza el art. 14",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/11175359/19431014 → externos/decreto-4103-4104-1943/BO-1943-10-14-primera-aviso-11175359.pdf, sha256 b1442f33d8ac2e1736535b5908fa82f2d5f039ea1817abb877f3c60dc4f2ec8e; Decreto 9.440/43 cita el «Decreto N.° 4104» sobre defensa antiaérea territorial",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/11002596/19460903 → externos/decreto-4103-4104-1943/BO-1946-09-03-primera-aviso-11002596.pdf, sha256 a8a702505c5a825076b40f9ff8cbc8f2dfd1433b9f63d5a08ba4a7c223cf4bc8; Decreto 1.216/46 cita el «Decreto N° 4104, de fecha 30 de Julio de 1943»",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (4103/1943 y 4104/1943) → 0 avisos; (texto «antiaérea», 1943-1947) → 21 avisos",
+   "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do (4103/1943) → 0 normas; (4104/1943) → ficha 294759",
+   "https://www.argentina.gob.ar/normativa/nacional/294759/texto → 500"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:900/97",
+  "numero": "900",
+  "id_norma": "45897",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7170908/19970923",
+  "version": "Boletín Oficial del 23/09/1997, aviso 7170908",
+  "archivo": "bo-45897/BO-1997-09-23-primera-aviso-7170908.pdf",
+  "sha256": "250dd21674ba44b65e4388e76dc2e0f78f140530d492d7a8231671bd6346be65",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 1 del Boletín)",
+    "texto": [
+     "Sustitúyese el inciso e) del artículo 38 de la Ley Nº 22.285, el que quedará redactado de la siguiente forma: “e) Los provenientes de la contratación de publicidad que realice, al margen de lo establecido en el inciso c)”."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (900/1997) → 2 resultados; Decreto 900/1997: aviso 7170908 (23/09/1997)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7170908/19970923 → PDF de 1 página (página 1 del Boletín); «Decreto 900/97», «Bs. As., 8/9/97»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1059/1998",
+  "numero": "1059",
+  "id_norma": "52952",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7184678/19980915",
+  "version": "Boletín Oficial del 15/09/1998, aviso 7184678",
+  "archivo": "bo-52952/BO-1998-09-15-primera-aviso-7184678.pdf",
+  "sha256": "9504401d54d770a7f4f2aa2af4175b09d32f56e110e134998a1439480d35b120",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 2 del Boletín)",
+    "texto": [
+     "Sustitúyese el artículo 48 del Decreto Nº 924 del 11 de setiembre de 1997, el que quedará redactado de la siguiente manera:",
+     "“ARTICULO 48. — El Comité Ejecutivo del Fideicomiso de Asistencia estará integrado por los Secretarios de Coordinación y de Obras Públicas del MINISTERIO DE ECONOMIA Y OBRAS Y SERVICIOS PUBLICOS, y el Secretario de Control Estratégico de la JEFATURA DE GABINETE DE MINISTROS.”",
+     "“El Agente Fiduciario del Fideicomiso de Asistencia será el BANCO DE LA NACION ARGENTINA.”",
+     "“La propiedad fiduciaria de las acciones del BANCO HIPOTECARIO SOCIEDAD ANONIMA será transferida por el FONDO al fiduciario del Fideicomiso de Asistencia en las cantidades, oportunidades y demás modalidades que establezca el Consejo de Administración.”"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1059/1998) → 3 resultados; Decreto 1059/1998: aviso 7184678 (15/09/1998)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7184678/19980915 → PDF de 1 página (página 2 del Boletín); «Decreto 1059/98», «Bs. As., 10/9/98»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1084/1998",
+  "numero": "1084",
+  "id_norma": "53024",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7184899/19980917",
+  "version": "Boletín Oficial del 17/09/1998, aviso 7184899",
+  "archivo": "bo-53024/BO-1998-09-17-primera-aviso-7184899.pdf",
+  "sha256": "8caa05905c8b5edb1cb86663ea0a6933dd1fbec9731e67ab835fc21132947526",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "texto del PDF, página 1 (página 3 del Boletín); la «Planilla Anexa al Art. 2º» sigue después de las firmas, en la misma página",
+    "texto": [
+     "Fíjanse, a partir del 1º del mes siguiente de la fecha del presente decreto, las remuneraciones mensuales que percibirán por todo concepto y de acuerdo con el detalle obrante en la planilla anexa al presente artículo, los integrantes de la Curia Castrense u Oficina Central del Obispado Castrense a que se refiere el artículo anterior."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1084/1998) → 3 resultados; Decreto 1084/1998: aviso 7184899 (17/09/1998)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7184899/19980917 → PDF de 1 página (página 3 del Boletín); «Decreto 1084/98», «Bs. As., 14/9/98»",
+   "https://www.boletinoficial.gob.ar/pdf/download_section (17/09/1998, páginas 3 a 4) → externos/bo-53024/BO-1998-09-17-primera-paginas-3-4.pdf, sha256 1e4d1852edc1290672b4eaceffbd0b701b77e4c663cdcf98d3c7aaf23c5265fd; no hace falta: el PDF del aviso ya trae el artículo citado"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1293/1998",
+  "numero": "1293",
+  "id_norma": "54155",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7188026/19981110",
+  "version": "Boletín Oficial del 10/11/1998, aviso 7188026",
+  "archivo": "bo-54155/BO-1998-11-10-primera-aviso-7188026.pdf",
+  "sha256": "55888c4e398bf506317ec6e0a54c02c1a74564f589739638087cf65f62067c73",
+  "articulos": [
+   {
+    "articulo": "4",
+    "lectura": "texto del PDF, página 1 (página 4 del Boletín)",
+    "texto": [
+     "La SECRETARIA DE COMUNICACIONES de la PRESIDENCIA DE LA NACION será la Autoridad de Aplicación del presente decreto y dictará las normas necesarias para el cumplimiento de los objetivos fijados por el presente."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1293/1998) → 1 resultado; Decreto 1293/1998: aviso 7188026 (10/11/1998)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7188026/19981110 → PDF de 1 página (página 4 del Boletín); «Decreto 1293/98», «Bs. As., 4/11/98»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:25089",
+  "numero": "25089",
+  "id_norma": "57554",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7195065/19990514",
+  "version": "Boletín Oficial del 14/05/1999, aviso 7195065",
+  "archivo": "bo-57554/BO-1999-05-14-primera-aviso-7195065.pdf",
+  "sha256": "97925e964e284a540249382ed0cfd35c823619e3146ea8e19bc84ab41cce59a0",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 2 del Boletín); el último párrafo va en negrita; la nota del aviso dice que el texto en negrita fue observado (Decreto 499/99, art. 1, en la misma página)",
+    "texto": [
+     "Modifícase el artículo 1º de la Ley 24.485, agregándose como últimos párrafos los siguientes:",
+     "Cuando el Banco Central de la República Argentina dispusiera la suspensión total o parcial de las operaciones o la revocación de la autorización para funcionar de una entidad financiera, el Sistema de Seguro de Garantía de los Depósitos deberá disponer el reintegro a sus titulares de las sumas depositadas en las cuentas especiales para la acreditación de remuneraciones, habilitadas en virtud de las disposiciones contenidas en el artículo 124 de la Ley 20.744 (texto ordenado en 1976), en un plazo no mayor de cinco (5) días hábiles desde la fecha de la suspensión o revocación de la autorización para funcionar.",
+     "La garantía alcanzará a la totalidad de la última remuneración acreditada en la cuenta por el empleador."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25089/1999) → 1 resultado; Ley 25089: aviso 7195065 (14/05/1999)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7195065/19990514 → PDF de 1 página (página 2 del Boletín); «Ley 25.089», «Sancionada: Abril 21 de 1999»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:25393",
+  "numero": "25393",
+  "id_norma": "65722",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7211258/20010110",
+  "version": "Boletín Oficial del 10/01/2001, aviso 7211258",
+  "archivo": "bo-65722/BO-2001-01-10-primera-aviso-7211258.pdf",
+  "sha256": "9d365b19e1ab6eb1bcf27d0e44fdd03a3884af410d108f22cd9bc3224757779e",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 4 del Boletín)",
+    "texto": [
+     "Modifícase el artículo 6° de la ley 23.985, que pasa a tener el siguiente texto:",
+     "Artículo 6°: Las contrataciones deberán efectuarse mediante el sistema de subasta o licitación pública, según resulte más conveniente. Cuando una provincia, municipio o comuna en los que se encuentran ubicados los inmuebles, o un organismo centralizado o descentralizado del Estado nacional, participe en la subasta o licitación con oferentes privados, resultarán adjudicatarios si igualan la mejor oferta. Cuando la oferta de la provincia, municipio, comuna o de un organismo centralizado o descentralizado del Estado nacional, respecto a la mejor, sea inferior hasta no más de un veinte por ciento (20%), en el acto de la subasta o apertura de la licitación o dentro de las cuarenta y ocho horas hábiles posteriores, deberán manifestar su intención de igualarla. Cuando compitan estas tres jurisdicciones entre sí, a igualdad de oferta, tendrá prioridad, en primer lugar el municipio o comuna y, en segundo término, la provincia.",
+     "Con carácter excepcional podrán efectuarse por contratación directa cuando el adquirente fuera una provincia, un municipio, una comuna o un organismo centralizado o descentralizado del Estado nacional. En este caso se deberá establecer un plazo no inferior a los diez (10) años, a contar desde que se realice la escritura traslativa del dominio a nombre del comprador, plazo en el cual el bien no podrá ser destinado a un fin distinto al indicado por el comprador en los documentos de venta."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25393/2000) → 0 resultados",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25393/2001) → 1 resultado; Ley 25393: aviso 7211258 (10/01/2001)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7211258/20010110 → PDF de 1 página (página 4 del Boletín); «Ley 25.393», «Sancionada: Noviembre 30 de 2000»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1526/2001",
+  "numero": "1526",
+  "id_norma": "70177",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7220297/20011128",
+  "version": "Boletín Oficial del 28/11/2001, aviso 7220297",
+  "archivo": "bo-70177/BO-2001-11-28-primera-aviso-7220297.pdf",
+  "sha256": "1351c3ee60aef63bc3178d85e5eda942b1c21e6ee12d551355c4bde297236874",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 2 (página 3 del Boletín)",
+    "texto": [
+     "Sustitúyese el Artículo 1º del Decreto Nº 1523 del 23 de noviembre de 2001, que quedará redactado del siguiente modo:",
+     "“ARTICULO 1º — Sustitúyese el Artículo 17 de la Carta Orgánica del BANCO CENTRAL DE LA REPUBLICA ARGENTINA, aprobada por la Ley Nº 24.144, por el siguiente:",
+     "“ARTICULO 17. — El banco está facultado para realizar las siguientes operaciones:",
+     "a) Emitir billetes y monedas conforme a la delegación de facultades realizada por el HONORABLE CONGRESO DE LA NACION.",
+     "b) Otorgar redescuentos a las entidades financieras por razones de iliquidez transitoria, que no excedan los TREINTA (30) días corridos, hasta un máximo por entidad equivalente al patrimonio de ésta.",
+     "c) Otorgar adelantos en cuenta a las entidades financieras por iliquidez transitoria, que no excedan los TREINTA (30) días corridos, con caución de títulos públicos u otros valores, o con garantía o afectación especial o general sobre activos determinados, siempre y cuando la suma de los redescuentos y adelantos concedidos a una misma entidad no supere, en ninguna circunstancia, el límite fijado en el inciso anterior.",
+     "Cuando sea necesario dotar de adecuada liquidez al sistema financiero, o cuando circunstancias generales y extraordinarias lo hicieran aconsejable a juicio de la mayoría absoluta del Directorio, podrán excederse los plazos y máximos por entidad previstos por el inciso b) precedente y en el primer párrafo de este inciso, sin que en ningún caso puedan comprometerse para ello las reservas de libre disponibilidad que respaldan la base monetaria. Cuando se otorgue este financiamiento extraordinario, además de las garantías que se constituirán con activos de la entidad, los socios prendarán como mínimo el capital social de control de la entidad y prestarán conformidad con la eventual aplicación ulterior del procedimiento previsto en el Artículo 35 bis de la Ley de Entidades Financieras. Podrá exceptuarse de este requisito a los bancos oficiales.",
+     "d) Las derivadas de convenios internacionales en materia de pagos, y la toma de préstamos de organismos multilaterales u oficiales extranjeros, bancos centrales o entes de los cuales sólo el Banco pueda ser prestatario, por sí o por cuenta del Tesoro Nacional como Agente Financiero de la República, sin que en ningún caso pueda comprometer las reservas de libre disponibilidad que respaldan la base monetaria.",
+     "e) Ceder, transferir o vender los créditos que hubiere adquirido de las entidades financieras afectadas de problemas de liquidez.",
+     "f) Otorgar adelantos a las entidades financieras con caución, cesión en garantía, prenda o afectación especial de créditos u otros activos financieros cuyo deudor o garante sea el Estado Nacional, o títulos de deuda o certificados de participación emitidos por fideicomisos financieros cuyo activo esté compuesto por créditos u otros activos financieros cuyo deudor o garante sea el Estado Nacional. En estos casos no regirán las restricciones establecidas en los incisos b) y c) precedentes, con excepción del límite de las reservas de libre disponibilidad que respaldan la base monetaria.",
+     "Los recursos que se proporcionen a las entidades financieras a través de los regímenes previstos en los incisos b) y c) precedentes, bajo ninguna circunstancia podrán carecer de garantías o ser otorgados en forma de descubierto en cuenta corriente. Los valores que en primer lugar se deberán afectar como garantía de estas operaciones serán aquéllos que tengan oferta pública y serán valorados según su cotización de mercado.",
+     "Los recursos que se proporcionen a las entidades financieras a través de los regímenes previstos en los incisos b) y c) precedentes, podrán ser renovados luego de transcurrido un período de CUARENTA Y CINCO (45) días desde su cancelación.”"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1526/2001) → 2 resultados; Decreto 1526/2001: aviso 7220297 (28/11/2001)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7220297/20011128 → PDF de 2 páginas (páginas 2 y 3 del Boletín); «Decreto 1526/2001», «Bs. As., 27/11/2001»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:25659",
+  "numero": "25659",
+  "id_norma": "78762",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7228585/20021017",
+  "version": "Boletín Oficial del 17/10/2002, aviso 7228585",
+  "archivo": "bo-78762/BO-2002-10-17-primera-aviso-7228585.pdf",
+  "sha256": "720f10b096041d86172f4e6674894bcd40aaf89e56d6de71d0077ebeaa63f26f",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, páginas 1 y 2 (páginas 1 y 2 del Boletín)",
+    "texto": [
+     "Sustitúyense los textos de los artículos 26, 35, 36, 37 y 48 de la Ley 22.919 de la siguiente manera:",
+     "Artículo 26: Facúltase al instituto a otorgar créditos hipotecarios en primer grado para casa habitación en favor del personal militar de las Fuerzas Armadas y del personal de Gendarmería Nacional con estado militar de gendarme, que se encuentren en actividad o en situación de retiro y a sus pensionistas.",
+     "Artículo 35: El servicio mensual inicial de los créditos no podrá exceder del cuarenta por ciento (40%) del sueldo y demás conceptos que concurran a la determinación del haber de retiro conforme con lo que establezca la normativa de aplicación, o del haber de retiro o pensión de que goce el prestatario al momento de concertar el crédito.",
+     "En su actualización periódica el servicio mensual de la deuda no superará el porcentual de haber comprometido inicialmente por el prestatario, adoptándose como control índices medios de salarios militares pactados contractualmente a fin de lograr la automatización de esta norma.",
+     "Artículo 36: El prestatario, aun cuando se redujera su haber mensual de actividad, de retiro o pensión o cesara totalmente en el goce de aquél, podrá continuar con el crédito en vigor siempre que cumpla estrictamente y en término las obligaciones de éste, en la forma y tiempo establecidos por el instituto.",
+     "Artículo 37: Los servicios mensuales de los créditos que incluyen amortización, intereses, seguros y cargas administrativas, serán descontados de los haberes del prestatario por intermedio de los respectivos servicios administrativos de las Fuerzas Armadas y de la Gendarmería Nacional, en los casos de personal en actividad. Cuando se trate de personal en retiro y pensionistas, el descuento se efectuará con intervención del instituto o la Gendarmería Nacional según corresponda, debiendo ser abonados en la forma que disponga el instituto en aquellos casos en que técnicamente no fuera posible el descuento.",
+     "El servicio de la deuda establecido en este artículo gozará de privilegio de cobro por el instituto, a cuyos fines éste tendrá prioridad sobre cualquier otro cargo o descuento para la retención del importe de los haberes del prestatario.",
+     "Artículo 48: Facúltase al instituto a otorgar en favor del personal militar de las Fuerzas Armadas y del personal de Gendarmería Nacional con estado militar de gendarme, que se encuentren en actividad o en situación de retiro y a sus pensionistas, dentro de los límites y condiciones que se reglamenten, créditos personales o prendarios sin afectación especial de destino en todas sus modalidades.",
+     "Al servicio de la deuda le serán aplicables las prescripciones del artículo 37 de esta ley."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25659/2002) → 1 resultado; Ley 25659: aviso 7228585 (17/10/2002)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7228585/20021017 → PDF de 2 páginas (páginas 1 y 2 del Boletín); «Ley 25.659», «Sancionada: Setiembre 25 de 2002»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1235/2003",
+  "numero": "1235",
+  "id_norma": "85335",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7253071/20030522",
+  "version": "Boletín Oficial del 22/05/2003, aviso 7253071",
+  "archivo": "bo-85335/BO-2003-05-22-primera-aviso-7253071.pdf",
+  "sha256": "ce4139d37ec503c8984c7cc557b9fa172593488894b1b485bf2dcfae02f37c25",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 2 del Boletín)",
+    "texto": [
+     "Sustitúyese el primer párrafo del artículo 3° del Decreto N° 622/95, según texto del Decreto N° 391/95 por el siguiente: “La COMISION PERMANENTE NACIONAL DE HOMENAJE AL TENIENTE GENERAL JUAN DOMINGO PERON actuará como órgano consultivo del INSTITUTO NACIONAL JUAN DOMINGO PERON DE ESTUDIOS E INVESTIGACIONES HISTORICAS, SOCIALES Y POLITICAS y, como tal, coadyuvará al estudio, investigación y difusión de la vida y obra del ex Presidente de la Nación, Teniente General Juan Domingo PERON y del contexto histórico en que se desarrollaron. El INSTITUTO deberá:”."
+    ]
+   },
+   {
+    "articulo": "2",
+    "lectura": "texto del PDF, página 1 (página 2 del Boletín)",
+    "texto": [
+     "Sustitúyese el artículo 4° del Decreto N° 622/95, según texto del Decreto N° 391/95, por el siguiente: “La dirección y administración del INSTITUTO NACIONAL JUAN DOMINGO PERON DE ESTUDIOS E INVESTIGACIONES HISTORICAS, SOCIALES Y POLITICAS será ejercida por un Secretario General designado por el PODER EJECUTIVO NACIONAL de entre los integrantes de la COMISION PERMANENTE NACIONAL DE HOMENAJE AL TENIENTE GENERAL JUAN DOMINGO PERON, durará CUATRO (4) años en sus funciones y podrá ser designado nuevamente por períodos sucesivos. Tendrá rango y jerarquía de Secretario de la Presidencia de la Nación.",
+     "El Secretario General evaluará la eventual aplicación de las medidas que le proponga la COMISION PERMANENTE NACIONAL DE HOMENAJE AL TENIENTE GENERAL JUAN DOMINGO PERON.”"
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1235/2003) → 2 resultados; Decreto 1235/2003: avisos 7258614 (17/12/2003) y 7253071 (22/05/2003); elegido el aviso 7253071: coincide la fecha de publicación",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7253071/20030522 → PDF de 1 página (página 2 del Boletín); «Decreto 1235/2003», «Bs. As., 21/5/2003»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:25764",
+  "numero": "25764",
+  "id_norma": "87581",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7255259/20030813",
+  "version": "Boletín Oficial del 13/08/2003, aviso 7255259",
+  "archivo": "bo-87581/BO-2003-08-13-primera-aviso-7255259.pdf",
+  "sha256": "1fdf3798cbc7766cd48c3ff131134655ba6422358602969b52d6458c551b8f26",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 1 del Boletín)",
+    "texto": [
+     "Créase el Programa Nacional de Protección a Testigos e Imputados, destinado a la ejecución de las medidas que preserven la seguridad de imputados y testigos que se encontraren en una situación de peligro para su vida o integridad física, que hubieran colaborado de modo trascendente y eficiente en una investigación judicial de competencia federal relativa a los delitos previstos por los artículos 142 bis y 170 del Código Penal de la Nación y los previstos por las Leyes 23.737 y 25.241.",
+     "Sin perjuicio de ello, a requerimiento de la autoridad judicial, el ministro de Justicia, Seguridad y Derechos Humanos podrá incluir fundadamente otros casos no previstos en el párrafo anterior cuando se tratare de delitos vinculados con la delincuencia organizada o de violencia institucional y la trascendencia e interés político criminal de la investigación lo hagan aconsejable."
+    ]
+   },
+   {
+    "articulo": "8",
+    "lectura": "texto del PDF, página 2 (página 2 del Boletín)",
+    "texto": [
+     "El Programa Nacional de Protección a Testigos e Imputados funcionará en el ámbito del Ministerio de Justicia, Seguridad y Derechos Humanos, y será dirigido por un director nacional designado por el ministro de Justicia, Seguridad y Derechos Humanos."
+    ]
+   },
+   {
+    "articulo": "10",
+    "lectura": "texto del PDF, página 2 (página 2 del Boletín)",
+    "texto": [
+     "Facúltase al señor Ministro de Justicia, Seguridad y Derechos Humanos a dictar las resoluciones correspondientes a los fines de la adecuada y racional aplicación del Programa Nacional de Protección a Testigos e Imputados."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25764/2003) → 1 resultado; Ley 25764: aviso 7255259 (13/08/2003)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7255259/20030813 → PDF de 2 páginas (páginas 1 y 2 del Boletín); «Ley 25.764», «Sancionada: Julio 23 de 2003»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:25790",
+  "numero": "25790",
+  "id_norma": "89434",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7257047/20031022",
+  "version": "Boletín Oficial del 22/10/2003, aviso 7257047",
+  "archivo": "bo-89434/BO-2003-10-22-primera-aviso-7257047.pdf",
+  "sha256": "8fa53d87a205600e9d6df2516b50add8cf3630744cc0356edc6328fc10929abf",
+  "articulos": [
+   {
+    "articulo": "4",
+    "lectura": "texto del PDF, página 1 (página 2 del Boletín)",
+    "texto": [
+     "El Poder Ejecutivo nacional remitirá las propuestas de los acuerdos de renegociación al Honorable Congreso de la Nación, en cumplimiento de la intervención de la Comisión Bicameral de Seguimiento prevista por el artículo 20 de la Ley N° 25.561.",
+     "Corresponderá al Honorable Congreso de la Nación expedirse dentro del plazo de SESENTA (60) días corridos de recepcionada la propuesta. Cumplido dicho plazo sin que se haya expedido, se tendrá por aprobada la misma. En el supuesto de rechazo de la propuesta, el Poder Ejecutivo nacional deberá reanudar el proceso de renegociación del contrato respectivo."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (25790/2003) → 1 resultado; Ley 25790: aviso 7257047 (22/10/2003)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7257047/20031022 → PDF de 1 página (página 2 del Boletín); «Ley 25.790», «Sancionada: Octubre 1° de 2003»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:38/2004",
+  "numero": "38",
+  "id_norma": "91718",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7259227/20040112",
+  "version": "Boletín Oficial del 12/01/2004, aviso 7259227",
+  "archivo": "bo-91718/BO-2004-01-12-primera-aviso-7259227.pdf",
+  "sha256": "6dd127ea868666af0c5b8bdf7bd8195fc06f6dbe32f385a0352b86b1a451366d",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 4 del Boletín)",
+    "texto": [
+     "El certificado de discapacidad previsto por la Ley N° 22.431 y su modificatoria, la Ley N° 25.504, será documento válido para acceder al derecho de gratuidad para viajar en los distintos tipos de transporte colectivo terrestre, sometidos a contralor de la autoridad nacional, de corta, media y larga distancia, según lo establece la Ley N° 25.635.",
+     "La sola presentación del certificado de discapacidad, emitido por autoridad competente en la materia, tanto nacional, provincial o municipal, en los términos de la Ley N° 22.431, o provincial pertinente, juntamente con el documento nacional de identidad o cédula de identidad o libreta de enrolamiento o cívica, o bien, el pase para franquiciados vigente, será documento válido a los efectos de gozar del derecho contemplado en la Ley N° 25.635. Una vez reglamentada la Ley N° 25.504, los documentos indicados tendrán validez, hasta tanto las jurisdicciones responsables de la emisión de los certificados se ajusten a la nueva reglamentación.",
+     "Para el uso gratuito de servicios de transporte de larga distancia, la persona con discapacidad o su representante legal deberá solicitar ante la boletería de la prestataria su pasaje y el de un acompañante en caso de necesidad documentada, indicando la fecha de ida y regreso, horario, origen, destino y causa del viaje.",
+     "La solicitud descripta en el párrafo anterior deberá ser formulada con un plazo de antelación mayor a CUARENTA Y OCHO (48) horas a la realización del servicio, estando obligada la transportista a entregar un comprobante de recibo de dicho pedido, indicando fecha y hora en que se lo formula. Deberá constar también la firma y aclaración del empleado interviniente. Para recibir el pasaje solicitado, el requirente deberá entregar el comprobante de recibo del pedido antes mencionado.",
+     "Los trámites para la obtención de la orden de pasaje y el pasaje respectivo, serán gratuitos.",
+     "Se consideran causas de integración social, aquellas que permitan a la persona con discapacidad compartir situaciones familiares o comunitarias en un lugar distinto al de su domicilio.",
+     "Al momento de formular el pedido, el usuario podrá solicitar que las plazas a utilizar, él y su acompañante, si correspondiere, sean las más próximas a la puerta de ingreso a la unidad.",
+     "Las personas ciegas podrán viajar en los vehículos de transporte público de pasajeros por automotor de corta, media y larga distancia, sometidas al contralor de autoridad nacional, acompañadas de UN (1) perro guía, previa autorización que extenderá la Secretaría de Transporte del Ministerio de Planificación Federal, Inversión Pública y Servicios.",
+     "La inobservancia de las prescripciones establecidas en la presente reglamentación será sancionada de conformidad con el Régimen de Penalidades por Infracciones a las Disposiciones Legales y Reglamentarias en Materia de Transporte por Automotor de Jurisdicción Nacional, aprobado por el Decreto N° 253 del 3 de agosto de 1995 y su modificatorio N° 1395/98, o el que lo reemplace en el futuro."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (38/2004) → 21 resultados; Decreto 38/2004: aviso 7259227 (12/01/2004)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7259227/20040112 → PDF de 1 página (página 4 del Boletín); «Decreto 38/2004», «Bs. As., 9/1/2004»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1750/2005",
+  "numero": "1750",
+  "id_norma": "113045",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7283946/20060113",
+  "version": "Boletín Oficial del 13/01/2006, aviso 7283946",
+  "archivo": "bo-113045/BO-2006-01-13-primera-aviso-7283946.pdf",
+  "sha256": "ae8249728060c7013e4e26d8113192595255206a6e540e544d6d95b0d92b1418",
+  "articulos": [
+   {
+    "articulo": "4",
+    "lectura": "texto del PDF, página 2 (página 6 del Boletín)",
+    "texto": [
+     "Fíjase una remuneración para los vocales del DIRECTORIO del FONDO NACIONAL DE LAS ARTES de DOS MIL PESOS ($ 2.000.-) mensuales."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1750/2005) → 2 resultados; Decreto 1750/2005: aviso 7283946 (13/01/2006)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7283946/20060113 → PDF de 2 páginas (páginas 5 y 6 del Boletín); «Decreto 1750/2005», «Bs. As., 29/12/2005»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:138/2007",
+  "numero": "138",
+  "id_norma": "125402",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/9128466/20070220",
+  "version": "Boletín Oficial del 20/02/2007, aviso 9128466",
+  "archivo": "bo-125402/BO-2007-02-20-primera-aviso-9128466.pdf",
+  "sha256": "81c953b0620f297d830cfe8979c8bf2b5a59f3bb00331dc4259c0212f92c7eec",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 6 del Boletín)",
+    "texto": [
+     "Autorízase al COMITE FEDERAL DE RADIODIFUSION (COMFER), organismo descentralizado actuante en la órbita de la SECRETARIA GENERAL de la PRESIDENCIA DE LA NACION, a establecer un adicional remunerativo y bonificable, aplicable a los cargos docentes y bedeles que se desempeñan en el INSTITUTO SUPERIOR DE ENSEÑANZA RADIOFONICA (ISER), según se detalla a continuación:",
+     "Para la hora cátedra un adicional de PESOS CINCO CON CINCUENTA CENTAVOS ($ 5,50.-).",
+     "Para el cargo de bedel, un adicional de PESOS SETENTA Y CINCO ($ 75.-) por cargo."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (138/2007) → 8 resultados; Decreto 138/2007: avisos 9207634 (24/12/2007) y 9128466 (20/02/2007); elegido el aviso 9128466: coincide la fecha de publicación",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/9128466/20070220 → PDF de 1 página (página 6 del Boletín); «Decreto 138/2007», «Bs. As., 15/2/2007»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:78/2007",
+  "numero": "78",
+  "id_norma": "135953",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/9206837/20071220",
+  "version": "Boletín Oficial del 20/12/2007, aviso 9206837",
+  "archivo": "bo-135953/BO-2007-12-20-primera-aviso-9206837.pdf",
+  "sha256": "a4ce5cf87279d018583cc1940b8c753b362b8dfe7e1b8bfe5d6cd9377dcb993b",
+  "articulos": [
+   {
+    "articulo": "3",
+    "lectura": "texto del PDF, página 1 (página 26 del Boletín)",
+    "texto": [
+     "Sustitúyese el artículo 5º del Decreto Nº 357 de fecha 21 de febrero de 2002 por el siguiente:",
+     "“ARTICULO 5º - El CONSEJO NACIONAL DE COORDINACION DE POLITICAS SOCIALES estará integrado en forma permanente por los señores:",
+     "- MINISTRO DE DESARROLLO SOCIAL",
+     "- MINISTRO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL",
+     "- MINISTRO DE EDUCACION",
+     "- MINISTRO DE CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+     "- MINISTRO DE SALUD",
+     "- MINISTRO DE ECONOMIA Y PRODUCCION",
+     "- MINISTRO DE JUSTICIA, SEGURIDAD Y DERECHOS HUMANOS",
+     "- MINISTRO DE PLANIFICACION FEDERAL, INVERSION PUBLICA Y SERVICIOS",
+     "- SECRETARIA NACIONAL DE NIÑEZ, ADOLESCENCIA Y FAMILIA”."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (78/2007) → 27 resultados; Decreto 78/2007: aviso 9206837 (20/12/2007)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/9206837/20071220 → PDF de 3 páginas (páginas 26 a 28 del Boletín); «Decreto 78/2007», «Bs. As., 12/12/2007»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:686/2008",
+  "numero": "686",
+  "id_norma": "140013",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/9234429/20080428",
+  "version": "Boletín Oficial del 28/04/2008, aviso 9234429",
+  "archivo": "bo-140013/BO-2008-04-28-primera-aviso-9234429.pdf",
+  "sha256": "d534d77d9469a32574bc05c549a832750fdb80c63f7ab4fabaa33780ea42bfac",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1 (página 4 del Boletín); la tabla va con una fila por párrafo y « | » entre columnas",
+    "texto": [
+     "Los viáticos, definidos de conformidad con lo establecido en el Artículo 3º del REGIMEN DE COMPENSACIONES POR “VIATICOS”, “REINTEGRO DE GASTOS”, “MOVILIDAD”, “INDEMNIZACION POR TRASLADO”, “REINTEGRO POR GASTOS DE SEPELIO Y SUBSIDIO POR FALLECIMIENTO”, “SERVICIOS EXTRAORDINARIOS”, “GASTOS DE COMIDA” Y “ORDENES DE PASAJE Y CARGA” aprobado por el Decreto Nº 1343 del 30 de abril de 1974 y sus modificaciones, se liquidarán al personal del Servicio Exterior de la Nación y al personal que se desempeña en un cargo extraescalafonario de la Administración Pública Nacional de acuerdo con la zona en la que se desenvuelva la comisión de servicios y conforme los valores consignados en la siguiente tabla:",
+     "ZONA | PESOS",
+     "NOROESTE ARGENTINO (Provincias de JUJUY, SALTA, TUCUMAN, CATAMARCA y LA RIOJA) | 194",
+     "NORESTE ARGENTINO (Provincias de MISIONES, CORRIENTES, ENTRE RIOS, FORMOSA y CHACO) | 136",
+     "CUYO (Provincias de SAN JUAN, MENDOZA y SAN LUIS) | 194",
+     "CENTRO (Provincias de CORDOBA, SANTIAGO DEL ESTERO, SANTA FE y LA PAMPA) | 162",
+     "SUR (Provincias de NEUQUEN, RIO NEGRO, CHUBUT, SANTA CRUZ y TIERRA DEL FUEGO) | 238",
+     "REGION METROPOLITANA DE BUENOS AIRES (Provincia de BUENOS AIRES y CIUDAD AUTONOMA DE BUENOS AIRES) | 136",
+     "En el supuesto que los montos establecidos no fueran suficientes para atender los gastos en la localidad específica en la que se desenvuelva la comisión de servicios, el personal tendrá derecho al reintegro de los gastos efectivamente realizados mediante la rendición documentada del total de los mismos. En ningún caso se superará el VEINTE POR CIENTO (20%) de la suma establecida de conformidad con la zona en la que se desenvuelva la comisión."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (686/2008) → 3 resultados; Decreto 686/2008: aviso 9234429 (28/04/2008)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/9234429/20080428 → PDF de 1 página (página 4 del Boletín); «Decreto 686/2008», «Bs. As., 23/4/2008»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:1530/2009",
+  "numero": "1530",
+  "id_norma": "159262",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/9454339/20091027",
+  "version": "Boletín Oficial del 27/10/2009, aviso 9454339",
+  "archivo": "bo-159262/BO-2009-10-27-primera-aviso-9454339.pdf",
+  "sha256": "dc783f5455783b57b702849b33d92bb339993d60cee5059fafe4123f1ad43c00",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "texto del PDF, página 2 (página 7 del Boletín)",
+    "texto": [
+     "Fíjase la remuneración mensual correspondiente al cargo de Bedel del INSTITUTO SUPERIOR DE ENSEÑANZA RADIOFONICA (ISER) del COMITE FEDERAL DE RADIODIFUSION (COMFER) en PESOS SETECIENTOS SIETE CON CATORCE CENTAVOS ($ 707,14)."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "texto del PDF, página 2 (página 7 del Boletín)",
+    "texto": [
+     "Fíjase la remuneración mensual correspondiente a los cargos de Rector, de Regente y de Ayudante de Trabajos Prácticos de la ESCUELA NACIONAL DE BIBLIOTECARIOS de la BIBLIOTECA NACIONAL en PESOS UN MIL TRESCIENTOS VEINTINUEVE CON VEINTIDOS CENTAVOS ($ 1.329,22), PESOS UN MIL CIENTO SESENTA Y SIETE CON SESENTA Y SIETE CENTAVOS ($ 1.167,67) y PESOS SETECIENTOS DIEZ CON VEINTINUEVE CENTAVOS ($ 710,29), respectivamente."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (1530/2009) → 3 resultados; Decreto 1530/2009: aviso 9454339 (27/10/2009)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/9454339/20091027 → PDF de 2 páginas (páginas 6 y 7 del Boletín); «Decreto 1530/2009», «Bs. As., 21/10/2009»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:127/2011",
+  "numero": "127",
+  "id_norma": "179092",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/40036/20110211",
+  "version": "Boletín Oficial del 11/02/2011, aviso 40036",
+  "archivo": "bo-179092/BO-2011-02-11-primera-aviso-40036.pdf",
+  "sha256": "2c078f14416d983798aea09b7a6bb0ebe60dcb20d7d8a44cc5cb9015a79ed82f",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "texto del PDF, página 1 (página 3 del Boletín)",
+    "texto": [
+     "Sustitúyese el Artículo 1º del Decreto Nº 1840 del 10 de octubre de 1986 y sus modificatorios, por el siguiente:",
+     "“ARTICULO 1º.- Facúltase a los señores ministros y al señor Secretario General de la PRESIDENCIA DE LA NACION a compensar en sus respectivos ámbitos, los mayores gastos en que incurren los funcionarios que han sido convocados para cumplir funciones de nivel político en el ámbito del PODER EJECUTIVO NACIONAL y que tienen residencia permanente en el interior del país a una distancia superior a los CIEN KILOMETROS (100 km) de la sede de sus funciones. Dicha compensación consistirá en la suma mensual de PESOS DOS MIL SEISCIENTOS CUARENTA ($ 2.640).",
+     "En los casos que el Estado proporcionase al funcionario alojamiento, comida o ambos se aplicará a dicha compensación los porcentajes de reducción que para viáticos establece el Artículo 3º, apartado IV, inciso f) del régimen a que se refiere el Decreto Nº 1343 del 30 de abril de 1974 y sus modificatorios”."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (127/2011) → 19 resultados; Decreto 127/2011: avisos 62368 (12/12/2011) y 40036 (11/02/2011); elegido el aviso 40036: coincide la fecha de publicación",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/40036/20110211 → PDF de 1 página (página 3 del Boletín); «Decreto 127/2011», «Bs. As., 8/2/2011»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:27080",
+  "numero": "27080",
+  "id_norma": "241806",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/119946/20150209",
+  "version": "Boletín Oficial del 09/02/2015, aviso 119946",
+  "archivo": "bo-241806/BO-2015-02-09-primera-aviso-119946.pdf",
+  "sha256": "a82e878955dd4f6b2542b76077df0a1909f0598120fb66969ead160948c71a8b",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 1",
+    "texto": [
+     "Créase en el ámbito del Poder Judicial de la Nación, la Dirección de Control y Asistencia de Ejecución Penal, como auxiliar de la justicia federal y de la justicia nacional, cuya supervisión será ejercida por una Comisión conformada por los presidentes de la Cámara Federal de Casación Penal, de la Cámara Nacional de Casación en lo Criminal y Correccional de la Capital Federal, de la Cámara Nacional de Apelaciones en lo Criminal y Correccional Federal de la Capital Federal, de la Cámara Nacional de Apelaciones en lo Criminal y Correccional de la Capital Federal, y de la Cámara Nacional de Apelaciones en lo Penal Económico de la Capital Federal."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (27080/2014) → 0 resultados",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (27080/2015) → 0 resultados",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (27080 sin año) → 5 resultados; «Ley 27.080», publicada el 09/02/2015: aviso 119946",
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (texto «27.080», 09/02/2015) → 2 resultados; aviso 119946 (Ley 27.080) y aviso 119947 (Decreto 124/2015, que promulga la Ley 27.080)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/119946/20150209 → la página no trae el PDF",
+   "https://www.boletinoficial.gob.ar/pdf/download_aviso (aviso 119946, 09/02/2015) → PDF de 4 páginas; «Ley 27.080», «Sancionada: Diciembre 16 de 2014»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:157/2016",
+  "numero": "157",
+  "id_norma": "257823",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/140033/20160114",
+  "version": "Boletín Oficial del 14/01/2016, aviso 140033",
+  "archivo": "bo-257823/BO-2016-01-14-primera-aviso-140033.pdf",
+  "sha256": "4be3475dca79be59cb08a5a2d54f79f9017574f35fe214448fb8c60a7271c373",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, página 2",
+    "texto": [
+     "Modifícase el artículo 7° del Decreto N° 2507/02, el que quedará redactado a tenor del siguiente texto:",
+     "“Delégase en el SISTEMA FEDERAL DE MEDIOS Y CONTENIDOS PUBLICOS de la JEFATURA DE GABINETE DE MINISTROS, el ejercicio de los derechos societarios que le Correspondan al Estado Nacional por su participación en el capital accionario de TELAM SOCIEDAD DEL ESTADO”."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (157/2016) → 15 resultados; Decreto 157/2016: aviso 140033 (14/01/2016)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/140033/20160114 → la página no trae el PDF",
+   "https://www.boletinoficial.gob.ar/pdf/download_aviso (aviso 140033, 14/01/2016) → PDF de 2 páginas; «Decreto 157/2016», «Bs. As., 13/01/2016»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:92/2019",
+  "numero": "92",
+  "id_norma": "319384",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/200944/20190130",
+  "version": "Boletín Oficial del 30/01/2019, aviso 200944",
+  "archivo": "bo-319384/BO-2019-01-30-primera-aviso-200944.pdf",
+  "sha256": "43046fb76928d630e702904dcc5a119d222e60fd2d36757255a1e01d3d00e1a7",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "texto del PDF, páginas 2 a 6",
+    "texto": [
+     "Sustitúyese el Capítulo II de la Ley N° 20.655 y sus modificatorias, por el siguiente:",
+     "“CAPÍTULO II",
+     "Órgano de aplicación",
+     "ARTÍCULO 4°.- Créase, como organismo descentralizado y autárquico en el ámbito de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, la AGENCIA DE DEPORTE NACIONAL, que será el órgano de aplicación de la presente ley y tendrá a su cargo el diseño, coordinación y ejecución general de las políticas públicas en materia deportiva.",
+     "ARTÍCULO 5º.- La AGENCIA DE DEPORTE NACIONAL posee plena capacidad jurídica para actuar en los ámbitos del derecho público y privado y su patrimonio estará constituido por los bienes que se le transfieran en asignación y los que adquiera en el futuro por cualquier título a nombre del Estado Nacional. Tendrá su sede principal en la CIUDAD AUTÓNOMA DE BUENOS AIRES.",
+     "ARTÍCULO 6º.- La AGENCIA DE DEPORTE NACIONAL será continuadora, de conformidad con lo fijado en la presente ley, de la SECRETARÍA DE DEPORTES, dependiente de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN y del ENTE NACIONAL DE DESARROLLO DEPORTIVO.",
+     "ARTÍCULO 7º.- La conducción y administración de la AGENCIA DE DEPORTE NACIONAL estará a cargo de UN (1) Director Ejecutivo, con rango y jerarquía de Secretario, y UN (1) Subdirector Ejecutivo, ambos designados por el PODER EJECUTIVO NACIONAL.",
+     "ARTÍCULO 8°.- Para el cumplimiento de los fines establecidos en la presente ley, la AGENCIA DE DEPORTE NACIONAL, como órgano de aplicación, tendrá los siguientes objetivos:",
+     "1. Entender en la orientación, programación, promoción, coordinación, asistencia, ordenamiento y fiscalización de la actividad deportiva en todo el país en todas sus formas y modalidades, de conformidad con la legislación deportiva vigente, con excepción de la actividad deportiva de carácter educativo.",
+     "2. Intervenir en la elaboración de las normas que requiera la implementación de la legislación deportiva vigente y asesorar a los organismos públicos y privados en los aspectos relacionados con su aplicación y el cumplimiento de los objetivos propios de la actividad deportiva que desarrollen.",
+     "3. Entender en la asignación de recursos destinados al fomento del deporte a nivel nacional, provincial, municipal y de la CIUDAD AUTÓNOMA DE BUENOS AIRES, en el marco de su competencia específica.",
+     "4. Establecer los lineamientos para el desarrollo integral del deporte de alto rendimiento.",
+     "5. Integrar, como socio fundador, el ENTE NACIONAL DE ALTO RENDIMIENTO DEPORTIVO, creado por la Ley N° 26.573.",
+     "6. Entender en la asignación, administración y otorgamiento de becas -con excepción de las previstas en la Ley N° 26.573-, subsidios, subvenciones u otro instrumento similar estipulado para el fomento de la actividad deportiva, en la cancelación de dichos beneficios en caso de incumplimiento de las obligaciones a cargo de los beneficiarios, y en la inhabilitación de los mismos hasta su regularización, de acuerdo a los términos de la reglamentación correspondiente.",
+     "7. Entender en la elaboración de planes, programas y proyectos destinados al fomento y desarrollo del deporte y sus valores.",
+     "8. Participar en el ordenamiento normativo y administrativo de organismos de la Administración Pública Nacional con competencia en materia deportiva.",
+     "9. Entender en la planificación estratégica, promoción, gestión y desarrollo de las actividades deportivas en sus diversas manifestaciones.",
+     "10. Entender en la realización de juegos deportivos en el territorio de la Nación, incluyendo el Programa Social y Deportivo “Juegos Nacionales Evita”, previsto en la Ley N° 26.462, en coordinación con los organismos nacionales, provinciales, municipales y del Gobierno de la CIUDAD AUTÓNOMA DE BUENOS AIRES y entidades privadas, como así también en la promoción y fomento de juegos deportivos regionales e internacionales.",
+     "11. Instrumentar programas de formación, inclusión y desarrollo de temáticas de género en el deporte.",
+     "12. Intervenir en el diseño y ejecución de políticas de inclusión y desarrollo del deporte adaptado, en forma conjunta con los organismos de la Administración Pública Nacional con competencia en la materia.",
+     "13. Entender en la promoción del entrenamiento deportivo en todos sus niveles y del desarrollo de competencias, en coordinación con los organismos públicos o entidades privadas correspondientes.",
+     "14. Entender en la promoción de la investigación científica de los problemas técnicos relacionados con el deporte, así como en la asistencia al deportista, cualquiera sea su nivel competitivo, en el cuidado de su salud y en la mejora de su rendimiento, en la prevención del dopaje, en coordinación con los entes competentes en la materia.",
+     "15. Instrumentar, junto con la SECRETARÍA DE POLÍTICAS INTEGRALES SOBRE DROGAS DE LA NACIÓN ARGENTINA de la PRESIDENCIA DE LA NACIÓN la capacitación y prevención del uso de sustancias psicoactivas en el ámbito deportivo.",
+     "16. Promover la creación de bibliotecas, hemerotecas y museos especializados en deporte en general y de alto rendimiento deportivo en particular, organizar conferencias, cursos de capacitación y exposiciones vinculadas al fomento del deporte.",
+     "17. Participar, en coordinación con las autoridades educativas con competencia en la materia, en la elaboración de perfiles, condiciones y atributos requeridos para obtener títulos habilitantes para el ejercicio de profesiones vinculadas al deporte y otras especialidades afines.",
+     "18. Entender en el desarrollo de la iniciación deportiva en todo el territorio de la Nación, en coordinación con los organismos nacionales, provinciales, municipales, de la CIUDAD AUTÓNOMA DE BUENOS AIRES e instituciones privadas.",
+     "19. Colaborar, dentro de su ámbito de competencia específica, con las autoridades educativas competentes, para el desarrollo de las actividades deportivas.",
+     "20. Entender, en coordinación con los organismos con competencia específica, en la planificación, ejecución, implementación, desarrollo y supervisión de las obras de infraestructura deportiva a nivel nacional, incluyendo el desarrollo de centros regionales de alto y mediano rendimiento y de tecnología aplicada al deporte.",
+     "21. Arbitrar con el INSTITUTO NACIONAL DE ESTADÍSTICA Y CENSOS (INDEC), organismo desconcentrado del MINISTERIO DE HACIENDA, la realización del censo de instalaciones deportivas, actividades deportivas de alto rendimiento; de atletas federados/as, árbitros/as, técnicos/as y entrenadores/as e instituciones deportivas, entre otros, dentro del ámbito de la REPÚBLICA ARGENTINA.",
+     "22. Proponer y celebrar convenios, acuerdos o instrumentos, con entes públicos o privados, estatales y no estatales, internacionales, interjurisdiccionales, nacionales, provinciales o municipales, en el ámbito de su competencia.",
+     "23. Ejercer, en coordinación con el MINISTERIO DE RELACIONES EXTERIORES Y CULTO, la representación internacional del ESTADO NACIONAL, en materia de deporte y actividad física.",
+     "24. Entender en la administración y funcionamiento del Sistema de Información Deportiva y la Actividad Física.",
+     "ARTÍCULO 9º.- El Director Ejecutivo de la AGENCIA DE DEPORTE NACIONAL, organismo descentralizado en la órbita de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN, tendrá los siguientes deberes y atribuciones:",
+     "1. Administrar la AGENCIA DE DEPORTE NACIONAL.",
+     "2. Ejercer la representación y dirección general del organismo.",
+     "3. Aprobar el Plan Estratégico y los Planes Operativos Anuales del organismo.",
+     "4. Efectuar la gestión económica, financiera, patrimonial y contable y la administración de los recursos humanos del organismo.",
+     "5. Instrumentar el diseño y ejecución de planes, programas y proyectos, en el ámbito de competencia específica de la Agencia.",
+     "6. Instrumentar, junto con el ENTE NACIONAL DE ALTO RENDIMIENTO DEPORTIVO, el desarrollo de programas, fomento y actividades de capacitación vinculadas al deporte de alto rendimiento deportivo.",
+     "7. Promover y gestionar la obtención de recursos y fondos públicos para el cumplimiento de los objetivos del organismo.",
+     "8. Proveer la información pertinente para la confección del presupuesto del organismo, y elevar el anteproyecto correspondiente.",
+     "9. Aceptar herencias, legados, donaciones, subvenciones, contribuciones, cesiones, realizadas por personas humanas o jurídicas de bienes muebles e intervenir en las relacionadas con bienes inmuebles.",
+     "10. Confeccionar y publicar la Memoria Anual del organismo.",
+     "11. Suscribir convenios, acuerdos o instrumentos, con entes públicos o privados, estatales y no estatales, internacionales, interjurisdiccionales, nacionales, provinciales o municipales y de la CIUDAD AUTÓNOMA DE BUENOS AIRES, en el ámbito de su competencia.",
+     "12. Delegar en otros funcionarios jerárquicos del organismo, funciones administrativas destinadas a una mayor eficiencia y agilidad operativa de su competencia.",
+     "13. Administrar los bienes bajo su jurisdicción y fijar los aranceles de los servicios que preste a terceros”."
+    ]
+   },
+   {
+    "articulo": "4",
+    "lectura": "texto del PDF, página 7",
+    "texto": [
+     "Sustitúyese el artículo 15 de la Ley Nº 20.655 y sus modificatorias por el siguiente:",
+     "“ARTÍCULO 15.- Los recursos operativos de la AGENCIA DE DEPORTE NACIONAL son los siguientes:",
+     "a. Partidas presupuestarias asignadas por la Ley de Presupuesto o Leyes especiales.",
+     "b. Los aportes extraordinarios del Estado Nacional.",
+     "c. Ingresos directos provenientes de:",
+     "i. Recaudaciones que se obtengan por las actividades que se realicen en sus instalaciones.",
+     "ii. Las ventas, locaciones u otras formas de contratación de sus bienes muebles y servicios.",
+     "iii. El producido total o parcial de la organización de concursos, actividades deportivas y otros eventos análogos, conforme a la modalidad en que hayan sido convenidos.",
+     "iv. Recursos obtenidos, por la celebración por parte de la AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO, de contratos onerosos de concesión, permiso de uso, locación, derechos publicitarios y comercialización de espacios publicitarios de los bienes bajo su jurisdicción o custodia.",
+     "v. Los fondos provenientes de la explotación de bienes muebles y de los servicios arancelados.",
+     "vi. Los aranceles y tasas que perciba como retribución por servicios adicionales que preste.",
+     "vii. Las contribuciones, subsidios, cesiones, herencias, legados y donaciones de bienes muebles que reciba”."
+    ]
+   },
+   {
+    "articulo": "5",
+    "lectura": "texto del PDF, páginas 7 y 8; en el salto de la página 7 a la 8 no se distingue si «Los recursos se otorgarán…» abre párrafo: queda en el mismo párrafo",
+    "texto": [
+     "Sustitúyese el artículo 16 de la Ley Nº 20.655 y sus modificatorias por el siguiente:",
+     "“ARTÍCULO 16.- Los recursos previstos en el artículo 15 de la presente ley se destinarán a solventar los gastos de funcionamiento de la AGENCIA DE DEPORTE NACIONAL, a la construcción, ampliación y mantenimiento de instalaciones deportivas, a la asistencia del deporte en general, a la realización de juegos deportivos por sí o por intermedio de instituciones públicas provinciales, del Gobierno de la CIUDAD AUTÓNOMA DE BUENOS AIRES y/o municipales, al entrenamiento, preparación y capacitación de atletas, técnicos/as y entrenadores/as, profesionales especializados en medicina del deporte y profesionales especializados en las ciencias aplicadas al deporte y a la actividad física y al fomento de competiciones deportivas de carácter nacional e internacional.",
+     "Los sujetos de tales recursos podrán ser las asociaciones civiles deportivas previstas en la presente ley, los clubes de barrio y de pueblo previstos en la Ley Nº 27.098, las Provincias, la CIUDAD AUTÓNOMA DE BUENOS AIRES y los Municipios, los atletas, técnicos/as y entrenadores/as y demás profesionales previstos en la presente ley, que en todos los casos reúnan los requisitos formales y sustanciales establecidos en las disposiciones legales respectivas. Los recursos se otorgarán, entre otros, mediante las siguientes prestaciones públicas:",
+     "a) Subsidios: se entiende por subsidios a los efectos de la presente ley, a todas aquellas asignaciones y erogaciones extraordinarias o permanentes, con cargo de rendición de cuentas, recibidas por los sujetos comprendidos en este artículo, fundadas en razones de mérito u oportunidad, sin compensación, ni contraprestación económica o de otra especie, o que cuando éstas existan, fueren manifiestamente insuficientes o desproporcionadas al beneficio recibido.",
+     "b) Becas: se entiende por becas a los aportes en dinero, alimentarios, médico asistenciales, educacionales y/o en alojamiento, de carácter no remunerativo, que en virtud de la presente ley se asignen por una o más veces o en forma periódica a atletas, como apoyo para su entrenamiento y preparación, y a técnicos/as y entrenadores/as de los equipos, profesionales de la salud, auxiliares de los equipos y atletas de representación nacional, que actúen en el ámbito de las asociaciones civiles deportivas de representación nacional, sin perjuicio de las remuneraciones que estos últimos percibieran de las respectivas entidades, las cuales resultarán exclusivamente responsables por el cumplimiento de las obligaciones laborales, impositivas y previsionales que se encuentren a su cargo”."
+    ]
+   },
+   {
+    "articulo": "7",
+    "lectura": "texto del PDF, página 9",
+    "texto": [
+     "Sustitúyese el artículo 20 bis de la Ley Nº 20.655 y sus modificatorias por el siguiente:",
+     "“ARTÍCULO 20 bis.- Las listas que se presenten para la elección de los/las integrantes de la Comisión Directiva en las asociaciones civiles deportivas de primer grado del Sistema Institucional del Deporte y la Actividad Física, deben tener entre los candidatos a los cargos titulares a elegir, un mínimo de VEINTE POR CIENTO (20%), en conjunto, de mujeres y de personas jóvenes entre DIECIOCHO (18) y VEINTINUEVE (29) años de edad, que reúnan las condiciones propias del cargo para el cual se postulen y no estén comprendidos en alguna de las inhabilidades estatutarias. Dicha proporción debe mantenerse cuando se produzcan renovaciones parciales de los cargos titulares. El régimen electoral de las asociaciones civiles deportivas de primer grado del Sistema Institucional del Deporte y la Actividad Física debe asignar UNO (1) o más cargos titulares en la Comisión Directiva, para la primera minoría, siempre que reúna como mínimo, un número que represente el VEINTICINCO POR CIENTO (25%) de los votos emitidos, si los estatutos no fijaran una proporción menor”."
+    ]
+   },
+   {
+    "articulo": "8",
+    "lectura": "texto del PDF, página 9",
+    "texto": [
+     "Sustitúyese el artículo 21 de la Ley Nº 20.655 y sus modificatorias por el siguiente:",
+     "“ARTÍCULO 21.- Los presidentes de las asociaciones civiles deportivas de primer y segundo grado, de las asociaciones civiles deportivas de representación nacional y superiores del Sistema Institucional del Deporte y la Actividad Física, tendrán una duración máxima de CUATRO (4) años en sus mandatos, y un máximo de DOS (2) reelecciones inmediatas y consecutivas”."
+    ]
+   },
+   {
+    "articulo": "9",
+    "lectura": "texto del PDF, páginas 9 y 10",
+    "texto": [
+     "Sustitúyese el artículo 40 de la Ley N° 20.655 y sus modificatorias, por el siguiente:",
+     "“ARTÍCULO 40.- A los fines de la presente ley, se entiende por agente del deporte y la actividad física a las personas atletas, técnicos/as y a entrenadores/as, árbitros/as, auxiliares, profesionales de la salud y conductores/as de actividades deportivas definidos conforme a los siguientes caracteres:",
+     "a) Atleta: es cualquier persona que participa en un deporte bajo la autoridad de una organización deportiva, sujeto a las exigencias que le imponen la reglamentación y la moral deportiva;",
+     "b) Técnicos/as, entrenadores/as, auxiliares y profesionales de la salud: son las personas que intervienen en el proceso de formación por el que atraviesa la persona atleta, dirigen técnica y pedagógicamente el proceso de preparación y competencia de la persona atleta o los equipos, toman decisiones, preparan física, técnica, táctica y psicológicamente a las personas atletas, ayudan a conseguir el más alto nivel de su rendimiento, desarrollan el talento de las personas atletas para conseguir resultados exitosos a nivel nacional e internacional, aplican la metodología del entrenamiento deportivo y planifican y evalúan sistemáticamente el trabajo de la persona atleta.",
+     "Dichas personas, en caso de corresponder, deberán contar con título habilitante reconocido por el MINISTERIO DE EDUCACIÓN, CULTURA, CIENCIA Y TECNOLOGÍA o las asociaciones civiles deportivas de segundo grado o entidades superiores del deporte comprendidas en el artículo 20 de la presente ley;",
+     "c) Árbitros/as: son las personas encargadas del control y la dirección imparcial de los encuentros deportivos y de decidir las sanciones sobre el terreno. Dichas personas deberán contar con título habilitante reconocido por el MINISTERIO DE EDUCACIÓN, CULTURA, CIENCIA Y TECNOLOGÍA o las asociaciones civiles deportivas de segundo grado o entidades superiores del deporte comprendidas en el artículo 20 de la presente ley;",
+     "d) Son conductores/as de actividades deportivas: I) profesores/as de educación física, y II) instructores/as, que conducen la práctica de deportes o la realización de actividades físicas o de animación sociocultural para los asociados o usuarios de asociaciones civiles deportivas. Los/as instructores/as deberán contar con título habilitante reconocido por el MINISTERIO DE EDUCACIÓN, CULTURA, CIENCIA Y TECNOLOGÍA o entidades superiores del deporte comprendidas en el artículo 20 de la presente ley.",
+     "Mediante reglamentación se procederá a implementar la correcta aplicación de los beneficios promocionales contemplados en el presente Capítulo”."
+    ]
+   },
+   {
+    "articulo": "10",
+    "lectura": "texto del PDF, página 10",
+    "texto": [
+     "Deróganse los Capítulos III, artículos 10 y 11; Capítulo IV, artículos 12 y 13; Capítulo V, artículo 14; artículos 23, 29, 30, 31, 37 y 38; Capítulo XII, artículos 47, 48, 49 y 50 de la Ley Nº 20.655 y sus modificatorias."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (92/2019) → 18 resultados; Decreto 92/2019: avisos 224189 (28/12/2019) y 200944 (30/01/2019); elegido el aviso 200944: coincide la fecha de publicación",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/200944/20190130 → la página no trae el PDF",
+   "https://www.boletinoficial.gob.ar/pdf/download_aviso (aviso 200944, 30/01/2019) → PDF de 11 páginas; «Decreto 92/2019», «Ciudad de Buenos Aires, 29/01/2019»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Decreto:598/2020",
+  "numero": "598",
+  "id_norma": "339975",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/232149/20200717",
+  "version": "Boletín Oficial del 17/07/2020, aviso 232149",
+  "archivo": "bo-339975/BO-2020-07-17-primera-aviso-232149.pdf",
+  "sha256": "6ba5b5fda9da2aa330dab346413c26790729c7b3abe348299835d2c0823685f5",
+  "articulos": [
+   {
+    "articulo": "2",
+    "lectura": "texto del PDF, páginas 2 y 3",
+    "texto": [
+     "Incorpórase, como artículo 8º del Decreto Nº 357/02 el siguiente:",
+     "“ARTÍCULO 8º.- La Presidencia del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES tendrá las siguientes funciones:",
+     "1. Entender en el desarrollo de las funciones y cometidos a cargo del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "2. Intervenir, en el ámbito de su competencia, en las propuestas de presupuesto anual de finalidad social presentada por cada organismo con el fin de compatibilizarlas con las prioridades fijadas por el Consejo.",
+     "3. Coordinar y asistir en la elaboración y ejecución del PLAN ANUAL DE MONITOREO Y EVALUACIÓN DE POLÍTICAS Y PROGRAMAS SOCIALES.",
+     "4. Coordinar las actividades del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "5. Participar, en coordinación con las áreas competentes de la Administración Pública Nacional, en la definición de la planificación estratégica de políticas y programas sociales del ESTADO NACIONAL.",
+     "6. Colaborar en la coordinación y articulación de la gestión de los organismos responsables de la política social nacional.",
+     "7. Propiciar el diseño de mecanismos de articulación de programas sociales, en el marco de su competencia.",
+     "8. Diseñar estrategias para promover la participación de las Organizaciones No Gubernamentales de la sociedad civil y del sector privado en el desarrollo, fomento y auditoría de las políticas sociales.",
+     "9. Proponer criterios técnicos de asignación de recursos a provincias y municipios.",
+     "10. Diseñar, administrar y actualizar los sistemas de información tendientes a optimizar las políticas y planes sociales de la REPÚBLICA ARGENTINA, las Provincias, la CIUDAD AUTÓNOMA DE BUENOS AIRES y los Municipios, con resguardo de las normas que rigen en materia de protección de datos personales.",
+     "11. Realizar las acciones conducentes a la coordinación e implementación de la “Agenda 2030 para el Desarrollo Sostenible” aprobada por la Resolución Nº 70/1 de la Asamblea General de las Naciones Unidas, con intervención de las áreas competentes de la Administración Pública Nacional y Subnacional.",
+     "12. Participar en la definición de los grupos, poblaciones y problemas prioritarios a ser atendidos por programas sociales.",
+     "13. Diseñar, coordinar e implementar la capacitación y desarrollo para las áreas comprometidas en la implementación de planes y programas sociales Nacionales, Provinciales, de la CIUDAD AUTÓNOMA DE BUENOS AIRES y Municipales.",
+     "14. Propiciar la realización de auditorías sobre los programas sociales en ejecución, en el ámbito de su competencia.",
+     "15. Articular acciones en materia de Cooperación Internacional de financiamiento de los programas sociales.",
+     "16. Aprobar la ejecución presupuestaria del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "17. Intervenir en la celebración de convenios con organismos públicos y privados, nacionales e internacionales, referidos a las competencias del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "18. Intervenir en el diseño, gestión y evaluación de las políticas sociales tendientes a acompañar y proteger a los grupos especialmente vulnerables, a través de la implementación de programas que garanticen la protección contra el hambre.",
+     "19. Entender en la gestión económica financiera, patrimonial y contable, y en la administración de los recursos humanos del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "20. Articular las demandas de los Ministerios y Organismos Nacionales respecto de los requerimientos de información para la producción de estadísticas sociales.",
+     "21. Ejecutar los planes, programas y proyectos del área de su competencia, elaborados conforme las directivas que imparta el PODER EJECUTIVO NACIONAL.",
+     "22. Promover iniciativas y acciones para impulsar políticas integrales para erradicar el hambre y la malnutrición en la REPÚBLICA ARGENTINA, en coordinación con las áreas de la Administración Pública Nacional con competencia en la materia.",
+     "23. Diseñar, coordinar y ejecutar acciones tendientes a prevenir y/o revertir situaciones de vulnerabilidad social”."
+    ]
+   },
+   {
+    "articulo": "3",
+    "lectura": "texto del PDF, páginas 4 y 5",
+    "texto": [
+     "Sustitúyese el artículo 9° del Decreto Nº 357/02 por el siguiente:",
+     "“ARTÍCULO 9°.- El CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES tendrá los siguientes objetivos:",
+     "1. Brindar asistencia técnica a la JEFATURA DE GABINETE DE MINISTROS, Ministerios, Secretarías de la PRESIDENCIA DE LA NACIÓN y demás Organismos de la Administración Pública Nacional centralizada y descentralizada respecto a:",
+     "a) La definición de los grupos, poblaciones y problemas prioritarios a ser tenidos en cuenta para la definición de políticas, y su inclusión en programas, planes y proyectos sociales.",
+     "b) La priorización, la selección, la planificación y la gestión de políticas, programas, planes y proyectos sociales.",
+     "c) La coordinación de la gestión de las distintas Jurisdicciones y Entidades del PODER EJECUTIVO NACIONAL en materia de política social, diseñando los mecanismos de articulación entre las políticas, programas, planes y proyectos sociales.",
+     "d) La creación de nuevas estrategias de intervención, así como las modificaciones y adecuaciones que resultaren necesarias de políticas, programas, planes y proyectos sociales a ser incorporados en el Proyecto de Ley de Presupuesto Nacional.",
+     "e) La coordinación y definición de criterios para la asignación de recursos a los gobiernos provinciales y locales en materia social y obras prioritarias.",
+     "f) El diseño y la elaboración de una canasta básica saludable accesible a toda la población.",
+     "g) La elaboración de diagnósticos de las necesidades de protección contra el hambre y la malnutrición a nivel nacional.",
+     "h) El diseño de planes de educación alimentaria nutricional a nivel nacional.",
+     "i) La generación de estrategias, en el ámbito de su competencia específica, para aumentar los canales y mecanismos de comercialización de los alimentos, facilitando el acceso por parte de los trabajadores y las trabajadoras de la economía social y organizaciones de la sociedad civil.",
+     "j) La elaboración de diagnósticos y propuestas para la ampliación de la red de agua potable a los sectores de la población comprendidos en programas sociales creados a nivel nacional para erradicar el hambre y la malnutrición.",
+     "2. Elaborar el PLAN ANUAL DE MONITOREO Y EVALUACIÓN DE POLÍTICAS Y PROGRAMAS SOCIALES, previa aprobación por parte del JEFE DE GABINETE DE MINISTROS, y ejecutarlo.",
+     "3. Difundir las evaluaciones realizadas en el marco del PLAN ANUAL DE MONITOREO Y EVALUACIÓN DE POLÍTICAS Y PROGRAMAS SOCIALES.",
+     "4. Diseñar, administrar y actualizar los sistemas y registros vinculados a la materia de competencia del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES.",
+     "5. Asistir en la coordinación de políticas, programas, planes y proyectos sociales en materia de cooperación y financiamiento internacional.",
+     "6. Coordinar las acciones necesarias para la efectiva implementación de la “Agenda 2030 para el Desarrollo Sostenible” aprobada por la Resolución N° 70/1 de la Asamblea General de las Naciones Unidas, con la intervención de las áreas competentes de la Administración Pública Nacional.",
+     "7. Coordinar y asistir técnicamente a las distintas áreas de la Administración Pública Nacional centralizada y descentralizada y jurisdicciones subnacionales en la gestión de la información, monitoreo y evaluación de políticas, programas, planes y proyectos sociales.",
+     "8. Efectuar requerimientos de información a los Ministerios, Secretarías de la PRESIDENCIA DE LA NACIÓN y demás Organismos de la Administración Pública Nacional centralizada y descentralizada en los que se ejecuten políticas, programas, planes y proyectos sociales, con el fin de llevar a cabo las acciones previstas en el Plan Anual de Monitoreo y Evaluación de Políticas y Programas Sociales.",
+     "9. Entender en las funciones del CONSEJO NACIONAL DE COORDINACIÓN DE POLÍTICAS SOCIALES como organismo rector a nivel nacional en materia de registración y relevamiento de personas, hogares y asentamientos, beneficiarios potenciales y actuales de prestaciones sociales.",
+     "10. Establecer instrumentos de registro y/o relevamiento y fijar la metodología para su respectiva implementación, con resguardo de las normas que rigen en materia de protección de datos personales”."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.boletinoficial.gob.ar/busquedaAvanzada/realizarBusqueda (598/2020) → 9 resultados; Decreto 598/2020: aviso 232149 (17/07/2020)",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/232149/20200717 → la página no trae el PDF",
+   "https://www.boletinoficial.gob.ar/pdf/download_aviso (aviso 232149, 17/07/2020) → PDF de 6 páginas; «Decreto 598/2020», «Ciudad de Buenos Aires, 16/07/2020»"
+  ]
+ },
+ {
+  "alias": "AR:nacional:Ley:24808",
+  "numero": "24808",
+  "id_norma": "43319",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/7167528/19970520",
+  "version": "Boletín Oficial del 20/05/1997, aviso 7167528",
+  "archivo": "bo-43319/BO-1997-05-20-primera-aviso-7167528.pdf",
+  "sha256": "feeb439f70dc6e9162868e03139f4cd76f4a2c8d505089dfa9bf15c4dbb9298d",
+  "criterio": "cierre de citas, Boletín Oficial: argentina.gob.ar respondió 500 o 404",
+  "articulos": [
+   {
+    "articulo": "1",
+    "lectura": "imagen de la página 1 del PDF, sin capa de texto; lectura del recorte ampliado bo-43319/recorte-art1-pagina1.png, sha256 b3269b52418f097a827cdf42c71505b65dced9f1261eb573d7e155dcd5937fc2; OCR de control con tesseract",
+    "texto": [
+     "Incorpórase como artículo 29 bis de la Ley 23.091 el siguiente:",
+     "La disposición contenida en el artículo 8° resulta aplicable a los restantes destinos locativos previstos en la presente ley."
+    ]
+   }
+  ],
+  "fuentes_consultadas": [
+   "https://www.argentina.gob.ar/normativa/nacional/43319/texto → 500 o 404 en las rondas de descarga",
+   "https://biblioteca.afip.gob.ar/dcp/LEY_C_024808_1997_04_23 → página de error",
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/7167528/19970520 → PDF de 1 página sin capa de texto; «Ley N° 24.808», «Sancionada: Abril 23 de 1997», «Promulgada: Mayo 14 de 1997»"
+  ]
+ }
+]
