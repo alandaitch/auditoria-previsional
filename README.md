@@ -48,7 +48,7 @@ Para repetir una descarga de fuente viva, usá `--refresh` y registrá el nuevo 
 
 El sitio público está en https://auditoria-previsional.vercel.app.
 `armar_sitio.py` copia `index.html` y cada archivo que enlaza a `../sites/auditoria-previsional`.
-Esa carpeta es el repositorio privado `alandaitch/auditoria-previsional`.
+Esa carpeta es el repositorio público `alandaitch/auditoria-previsional`.
 Vercel publica cada push a su rama `main`.
 
 Para actualizar el sitio:
