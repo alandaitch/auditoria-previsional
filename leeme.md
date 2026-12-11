@@ -57,6 +57,10 @@ Para actualizar el sitio:
 2. Corré `python3 -I armar_sitio.py`.
 3. Hacé commit y push en `../sites/auditoria-previsional`.
 
+## Prompt para otro país
+
+[`prompt.md`](prompt.md) tiene el pedido a Claude Code para repetir la auditoría con otras leyes.
+
 ## Dossiers
 
 - [Acceso y PUAM](acceso.md) · [Pensiones e invalidez](sobrevivencia.md) · [Haber inicial y movilidad](movilidad.md).
