@@ -1,0 +1,95 @@
+"""Transcripción en Stone de las comparaciones de umbrales de `formales/reglas.json`.
+
+Cada par transcribe dos textos oficiales sobre el mismo objeto: la norma y la
+guía o ficha. Los valores, las fuentes y el alcance de cada comparación están
+en `formales/reglas.json`. `stone check stone/umbrales.stone` prueba que los
+dos textos responden igual para todo valor posible. Donde no coinciden, da el
+testigo solo. La revisión del texto oficial sigue siendo parte de la auditoría.
+"""
+
+# --- retiro-invalidez -------------------------------------------------------
+# Norma: Ley 24.241, art. 48(a), "66 % o más".
+# Guía: ficha del trámite de retiro por invalidez, "mayor al 66 %".
+
+def retiro_invalidez_norma(incapacidad: Percent) -> Bool:
+    """Ley 24.241, art. 48(a): una disminución del sesenta y seis por ciento (66 %) o más."""
+    return incapacidad >= 66%
+
+def retiro_invalidez_guia(incapacidad: Percent) -> Bool:
+    """Ficha oficial: en dos lugares pide «superior al 66 %»; otro párrafo de la misma ficha dice «total del 66% o más»."""
+    return incapacidad > 66%
+
+@expect("check-failed", "la norma incluye el 66 % exacto y la ficha lo excluye")
+test retiro_invalidez_coinciden(incapacidad: Percent):
+    assert retiro_invalidez_norma(incapacidad) == retiro_invalidez_guia(incapacidad)
+
+test "retiro por invalidez: con 66 % exacto cumple la norma y no la ficha":
+    assert retiro_invalidez_norma(66%) == True
+    assert retiro_invalidez_guia(66%) == False
+    assert retiro_invalidez_guia(67%) == True
+
+# --- ayuda-escolar-iaf ------------------------------------------------------
+# Norma: Decreto 433/2015, edad hasta 17 años para la liquidación inicial.
+# Guía: página del IAF, hasta 16 años.
+
+def ayuda_escolar_norma(edad: Int) -> Bool:
+    """Decreto 433/2015, art. 2: de CUATRO (4) a DIECISIETE (17) años inclusive."""
+    return edad >= 4 and edad <= 17
+
+def ayuda_escolar_guia(edad: Int) -> Bool:
+    """Página del IAF: de 4 a 16 años."""
+    return edad >= 4 and edad <= 16
+
+@expect("check-failed", "la norma llega a 17 años y la guía a 16")
+test ayuda_escolar_coinciden(edad: Int):
+    assert ayuda_escolar_norma(edad) == ayuda_escolar_guia(edad)
+
+test "ayuda escolar: a los 17 años cumple la norma y no la guía":
+    assert ayuda_escolar_norma(17) == True
+    assert ayuda_escolar_guia(17) == False
+    assert ayuda_escolar_guia(16) == True
+    assert ayuda_escolar_norma(3) == False
+    assert ayuda_escolar_norma(4) == True
+
+# --- asignacion-embarazo ----------------------------------------------------
+# Norma: Ley 24.714, hasta 9 períodos. Guía: hasta 6 períodos.
+
+def embarazo_norma(meses: Int) -> Bool:
+    """Ley 24.714, art. 14 quater: siempre que no exceda de nueve (9) mensualidades."""
+    return meses <= 9
+
+def embarazo_guia(meses: Int) -> Bool:
+    """Guía de trabajo infantil: hasta 6 mensualidades."""
+    return meses <= 6
+
+@expect("check-failed", "la norma cubre hasta 9 períodos y la guía hasta 6")
+test embarazo_coinciden(meses: Int):
+    assert embarazo_norma(meses) == embarazo_guia(meses)
+
+test "asignación por embarazo: el mes 7 cumple la norma y no la guía":
+    assert embarazo_norma(7) == True
+    assert embarazo_guia(7) == False
+    assert embarazo_guia(6) == True
+    assert embarazo_norma(9) == True
+    assert embarazo_norma(10) == False
+
+# --- pnc-invalidez-guia-en-revision -----------------------------------------
+# Norma: Decreto 432/1997, desde el 66 %. Guía en revisión: desde el 76 %.
+
+def pnc_invalidez_norma(incapacidad: Percent) -> Bool:
+    """Decreto 432/1997: pensión no contributiva por invalidez desde el 66 %."""
+    return incapacidad >= 66%
+
+def pnc_invalidez_guia(incapacidad: Percent) -> Bool:
+    """Folleto en revisión: exige desde el 76 %."""
+    return incapacidad >= 76%
+
+@expect("check-failed", "la norma presume incapacidad total desde 66 % y el folleto pide 76 %")
+test pnc_invalidez_coinciden(incapacidad: Percent):
+    assert pnc_invalidez_norma(incapacidad) == pnc_invalidez_guia(incapacidad)
+
+test "pensión no contributiva: con 66 % cumple la norma y no el folleto":
+    assert pnc_invalidez_norma(66%) == True
+    assert pnc_invalidez_guia(66%) == False
+    assert pnc_invalidez_guia(75%) == False
+    assert pnc_invalidez_guia(76%) == True
