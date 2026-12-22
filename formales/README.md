@@ -36,7 +36,7 @@ Las propiedades generales de `Motor.lean` se comprueban en el núcleo de Lean. L
 
 El reporte distingue el documento fuera del catálogo, el identificador ambiguo, el documento catalogado sin texto, la coordenada no indexada, la coordenada ambigua, la marca de derogación, la autorreferencia y el destino indexado. Una coordenada no indexada queda pendiente de comprobar en la fuente. Las posiciones de ubicación y párrafo cuentan desde cero. El desplazamiento dentro del párrafo cuenta caracteres Unicode desde cero.
 
-Para sumar una comparación de umbrales, editá `reglas.json` y ejecutá `lean formales/Reglas.lean`. Cada par declara fuente, objeto, grupo, unidad, intervalo de fechas, comparación y valor. Incluí al menos un ejemplo dentro del alcance que produzca respuestas opuestas. El campo `alcance` conserva lo que asumió la transcripción y la interpretación que queda por confirmar.
+Las mismas comparaciones de umbrales se escriben en Stone con testigo automático: ver [`stone/README.md`](../stone/README.md). Para sumar una comparación al chequeo de Lean, editá `reglas.json` y ejecutá `lean formales/Reglas.lean`. Cada par declara fuente, objeto, grupo, unidad, intervalo de fechas, comparación y valor. Incluí al menos un ejemplo dentro del alcance que produzca respuestas opuestas. El campo `alcance` conserva lo que asumió la transcripción y la interpretación que queda por confirmar.
 
 ## Incorporá otro sector
 

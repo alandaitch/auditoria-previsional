@@ -1,0 +1,15 @@
+expected check-failed in `retiro_invalidez_coinciden` (stone/umbrales.stone:24): la norma incluye el 66 % exacto y la ficha lo excluye
+  witness: incapacidad = 66%
+expected check-failed in `ayuda_escolar_coinciden` (stone/umbrales.stone:45): la norma llega a 17 años y la guía a 16
+  witness: edad = 17
+expected check-failed in `embarazo_coinciden` (stone/umbrales.stone:67): la norma cubre hasta 9 períodos y la guía hasta 6
+  witness: meses = 7
+expected check-failed in `pnc_invalidez_coinciden` (stone/umbrales.stone:89): la norma presume incapacidad total desde 66 % y el folleto pide 76 %
+  witness: incapacidad = 66%
+4 queries: 0 proved, 4 failed, 0 unknown; 4 expected, 0 unexpected
+PASS stone.umbrales "retiro por invalidez: con 66 % exacto cumple la norma y no la ficha"
+PASS stone.umbrales "ayuda escolar: a los 17 años cumple la norma y no la guía"
+PASS stone.umbrales "asignación por embarazo: el mes 7 cumple la norma y no la guía"
+PASS stone.umbrales "pensión no contributiva: con 66 % cumple la norma y no el folleto"
+4 passed, 0 failed
+ok: el test detectó el umbral movido (guía de 16 a 15 años)
